@@ -1,0 +1,9 @@
+faiss-cpu
+hdt
+joblib
+nltk
+numpy
+rank-bm25
+requests
+sentence-transformers
+torch
