@@ -61,6 +61,7 @@ def executar_pipeline(pergunta, recursos):
         prompt_extracao = PROMPT_EXTRACAO_TEMPLATE.format(pergunta=pergunta)
         resposta_bruta_1 = utils.chamar_llm(prompt_extracao, config["modelo_llm"])
         entidades_json = utils.extrair_json_seguro(resposta_bruta_1).get('entities', [])
+    entidades_json = utils.normalizar_entidades_extraidas(entidades_json)
 
 
     # --- ETAPA 2: RECUPERAÇÃO ---
@@ -102,7 +103,10 @@ def executar_pipeline(pergunta, recursos):
     log_item = {
         "pergunta": pergunta,
         "etapa_1_extracao": {"prompt_enviado": prompt_extracao, "resposta_bruta_llm": resposta_bruta_1, "entidades_geradas": entidades_json},
-        "etapa_2_faiss": {"lista_candidatos_recuperados": cand_entidades, "dicionario_contexto_corte": dicionario_corte},
+        "etapa_2_hibrida": {
+            "lista_candidatos_faiss_e_bm25": cand_entidades,
+            "dicionario_contexto_corte": dicionario_corte,
+        },
         "etapa_3_filtragem": {"prompt_enviado": prompt_filtragem, "resposta_bruta_llm": resposta_bruta_2, "uris_finais": uris_finais}
     }
     

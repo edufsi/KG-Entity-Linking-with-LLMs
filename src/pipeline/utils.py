@@ -31,10 +31,14 @@ def carregar_cache_extracoes(caminho_cache):
         return cache
 
     with open(caminho_cache, "r", encoding="utf-8") as arquivo:
-        for linha in arquivo:
+        for i, linha in enumerate(arquivo, start=1):
             if not linha.strip():
                 continue
-            item = json.loads(linha)
+            try:
+                item = json.loads(linha)
+            except json.JSONDecodeError:
+                print(f"Aviso: linha inválida no cache ({caminho_cache}:{i}), ignorando.")
+                continue
             if "pergunta" in item:
                 cache[item["pergunta"]] = item.get("etapa_1_extracao", {})
     return cache
@@ -114,6 +118,8 @@ def buscar_faiss(textos, index, lista_uris, encoder, top_k=15):
         for idx in linha:
             if idx == -1:
                 continue
+            if idx < 0 or idx >= len(lista_uris):
+                continue
             uri = lista_uris[idx]
             if uri not in uris_candidatas:
                 uris_candidatas.append(uri)
@@ -137,3 +143,19 @@ def extrair_uris_curta(texto, candidatos_validos=None):
         return uris
     candidatos_validos = set(candidatos_validos)
     return [uri for uri in uris if uri in candidatos_validos]
+
+
+def normalizar_entidades_extraidas(entidades_json):
+    if not isinstance(entidades_json, list):
+        return []
+
+    entidades = []
+    for item in entidades_json:
+        if not isinstance(item, dict):
+            continue
+        nome = str(item.get("name", "")).strip()
+        descricao = str(item.get("description", "")).strip()
+        if not nome and not descricao:
+            continue
+        entidades.append({"name": nome, "description": descricao})
+    return entidades

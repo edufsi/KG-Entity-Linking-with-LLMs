@@ -1,5 +1,6 @@
 faiss-cpu
-hdt
+pybind11
+wheel
 joblib
 nltk
 numpy

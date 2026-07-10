@@ -53,6 +53,7 @@ def executar_pipeline(pergunta, recursos):
         prompt_extracao = PROMPT_EXTRACAO_TEMPLATE.format(pergunta=pergunta)
         resposta_bruta_1 = utils.chamar_llm(prompt_extracao, config["modelo_llm"])
         entidades_json = utils.extrair_json_seguro(resposta_bruta_1).get('entities', [])
+    entidades_json = utils.normalizar_entidades_extraidas(entidades_json)
 
     # --- ETAPA 1.5: ESTRATÉGIA FAISS ---
     textos_busca_faiss = []

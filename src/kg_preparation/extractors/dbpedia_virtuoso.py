@@ -1,29 +1,60 @@
 import json
 import urllib.parse
 import urllib.request
+import urllib.error
 import nltk
+import time
+import os
 from nltk.tokenize import sent_tokenize
+from datetime import datetime
 
-def _query_sparql(endpoint_url, query):
-    """Envia a query via HTTP GET/POST para o Virtuoso."""
-    params = urllib.parse.urlencode({'query': query, 'format': 'application/json'})
-    url = f"{endpoint_url}?{params}"
+def _log(mensagem, nivel="INFO"):
+    timestamp = datetime.now().strftime("%H:%M:%S")
+    icones = {"INFO": "ℹ️", "AVISO": "⚠️", "ERRO": "❌", "SUCESSO": "✅", "TIMER": "⏱️"}
+    print(f"[{timestamp}] {icones.get(nivel, '')} {mensagem}", flush=True)
+
+def _query_sparql(endpoint_url, query, tentativas=3, timeout_segundos=180):
+    params = urllib.parse.urlencode({'query': query, 'format': 'application/json'}).encode('utf-8')
+    req = urllib.request.Request(endpoint_url, data=params, headers={
+        'Accept': 'application/json',
+        'Content-Type': 'application/x-www-form-urlencoded',
+        'User-Agent': 'KGQA-Extractor-DoubleIndex/1.0'
+    })
     
-    try:
-        req = urllib.request.Request(url)
-        with urllib.request.urlopen(req) as response:
-            res = json.loads(response.read().decode())
-            return res['results']['bindings']
-    except Exception as e:
-        print(f"❌ Erro na Query SPARQL: {e}")
-        return []
+    for tentativa in range(1, tentativas + 1):
+        inicio = time.time()
+        try:
+            with urllib.request.urlopen(req, timeout=timeout_segundos) as response:
+                tempo_gasto = round(time.time() - inicio, 2)
+                res = json.loads(response.read().decode('utf-8'))
+                bindings = res.get('results', {}).get('bindings', [])
+                _log(f"Lote recebido em {tempo_gasto}s ({len(bindings)} linhas)", "TIMER")
+                return bindings
+        except urllib.error.URLError as e:
+            tempo_gasto = round(time.time() - inicio, 2)
+            if "104" in str(e) or "reset by peer" in str(e).lower():
+                _log(f"[Tentativa {tentativa}/{tentativas}] Virtuoso redefiniu conexão (Possível Checkpoint). Aguardando...", "AVISO")
+            else:
+                _log(f"[Tentativa {tentativa}/{tentativas}] Falha de conexão após {tempo_gasto}s: {e.reason}", "AVISO")
+        except Exception as e:
+            tempo_gasto = round(time.time() - inicio, 2)
+            _log(f"[Tentativa {tentativa}/{tentativas}] Erro inesperado após {tempo_gasto}s: {e}", "AVISO")
+            
+        if tentativa < tentativas:
+            time.sleep(5 * tentativa)
+            
+    _log("❌ Falha definitiva ao consultar o Virtuoso após retentativas.", "ERRO")
+    return []
 
 def _extrair_sentencas(texto_abstract, max_sentencas=1, limite_seguranca_chars=500):
     if not texto_abstract: return ""
     try:
         sentencas = sent_tokenize(texto_abstract)
     except LookupError:
-        nltk.download('punkt')
+        try:
+            nltk.download('punkt')
+            nltk.download('punkt_tab', quiet=True)
+        except: pass
         sentencas = sent_tokenize(texto_abstract)
         
     texto_final = " ".join(sentencas[:max_sentencas])
@@ -31,86 +62,188 @@ def _extrair_sentencas(texto_abstract, max_sentencas=1, limite_seguranca_chars=5
         texto_final = texto_final[:limite_seguranca_chars].rsplit(' ', 1)[0] + "..."
     return texto_final
 
-def construct_dataset(source, output_path, max_chars=1000):
+def construct_dataset(source, output_prefix, max_chars=1000):
     """
-    Interface obrigatória do extrator.
-    :param source: URL do Endpoint SPARQL (Ex: http://localhost:8890/sparql)
-    :param output_path: Caminho para salvar o json de saída
+    Novo contrato: recebe output_prefix e gera automaticamente _entities.json e _relations.json
     """
     print(f"🌐 [Virtuoso Extractor] Conectando ao endpoint: {source}")
-    entidades_prontas = {}
     
-    # 1. Classes da Ontologia (dbo:)
-    print("🔍 [Virtuoso Extractor] Buscando Classes (dbo:)...")
+    dict_entidades = {}  # Recebe dbr: e dbo:Class (Maiúsculo)
+    dict_relacoes = {}   # Recebe dbo:prop (Minúsculo) e dbp:
+    
+    # 1. Classes da Ontologia -> VAI PARA ENTIDADES
+    _log("Buscando Classes da Ontologia (dbo: Maiúsculo)...", "INFO")
     query_classes = """
-        SELECT ?uri ?label ?comment
-        WHERE {
+        SELECT ?uri ?label ?comment WHERE {
             ?uri a <http://www.w3.org/2002/07/owl#Class> .
             ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
-            ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment .
-            FILTER (lang(?label) = 'en' && lang(?comment) = 'en')
+            OPTIONAL { ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment . FILTER(lang(?comment) = 'en') }
+            FILTER (lang(?label) = 'en')
             FILTER (STRSTARTS(STR(?uri), "http://dbpedia.org/ontology/"))
         }
     """
     for row in _query_sparql(source, query_classes):
         uri = row['uri']['value'].replace("http://dbpedia.org/ontology/", "dbo:")
-        if uri.replace("dbo:", "")[0].isupper(): # Regra de capitalização
-            entidades_prontas[uri] = {
-                "label": row['label']['value'],
-                "descricao": _extrair_sentencas(row['comment']['value'], 2, max_chars)
+        if uri.replace("dbo:", "")[0].isupper():
+            desc_bruta = row['comment']['value'] if 'comment' in row else ""
+            dict_entidades[uri] = {
+                "name": row['label']['value'],
+                "description": _extrair_sentencas(desc_bruta, 2, max_chars) if desc_bruta else ""
             }
             
-    # 2. Recursos (dbr:) com paginação
-    print("🔍 [Virtuoso Extractor] Buscando Recursos (dbr:) em lotes...")
-    limit = 200000
-    offset = 0
+    # 1.5. Propriedades e Relações (dbo: e dbp: - DIVIDIDO COM DISTINCT PARA EVITAR TRAVAMENTO)
+    _log("Buscando Propriedades e Relações da Ontologia (dbo: minúsculo)...", "INFO")
+    
+    # Query 1: Apenas propriedades do vocabulário da ontologia (dbo:)
+    query_props_dbo = """
+        SELECT DISTINCT ?uri ?label ?comment
+        WHERE {
+            ?uri a ?type .
+            FILTER (?type IN (<http://www.w3.org/1999/02/22-rdf-syntax-ns#Property>, <http://www.w3.org/2002/07/owl#ObjectProperty>, <http://www.w3.org/2002/07/owl#DatatypeProperty>))
+            FILTER (STRSTARTS(STR(?uri), "http://dbpedia.org/ontology/"))
+            ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
+            FILTER (lang(?label) = 'en')
+            OPTIONAL { ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment . FILTER(lang(?comment) = 'en') }
+        }
+    """
+    for row in _query_sparql(source, query_props_dbo):
+        uri = row['uri']['value'].replace("http://dbpedia.org/ontology/", "dbo:")
+        # Garante que capturamos apenas propriedades (letra minúscula na raiz)
+        if not uri.replace("dbo:", "")[0].isupper():
+            desc = row['comment']['value'] if 'comment' in row else "DBpedia ontology property."
+            dict_relacoes[uri] = {
+                "name": row['label']['value'],
+                "description": _extrair_sentencas(desc, 1, max_chars)
+            }
+
+    _log("Buscando Propriedades e Relações dos Infoboxes (dbp:)...", "INFO")
+    
+    # Query 2: Apenas propriedades brutas de infoboxes (dbp:)
+    query_props_dbp = """
+        SELECT DISTINCT ?uri ?label ?comment
+        WHERE {
+            ?uri a ?type .
+            FILTER (?type IN (<http://www.w3.org/1999/02/22-rdf-syntax-ns#Property>, <http://www.w3.org/2002/07/owl#ObjectProperty>, <http://www.w3.org/2002/07/owl#DatatypeProperty>))
+            FILTER (STRSTARTS(STR(?uri), "http://dbpedia.org/property/"))
+            ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
+            FILTER (lang(?label) = 'en')
+            OPTIONAL { ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment . FILTER(lang(?comment) = 'en') }
+        }
+    """
+    for row in _query_sparql(source, query_props_dbp):
+        uri = row['uri']['value'].replace("http://dbpedia.org/property/", "dbp:")
+        desc = row['comment']['value'] if 'comment' in row else "DBpedia infobox property."
+        dict_relacoes[uri] = {
+            "name": row['label']['value'],
+            "description": _extrair_sentencas(desc, 1, max_chars)
+        }
+        
+    _log(f"Propriedades estruturadas concluídas! Total de relações mapeadas: {len(dict_relacoes)}", "SUCESSO")
+
+# 3. Recursos (dbr:) via Keyset Pagination em 2 Etapas (Subquery PSO + Isolação de Texto)
+    _log("Buscando Recursos (dbr:) com ordenação alfabética isolada em Subquery...", "INFO")
+    limit_rec = 10000  
+    ultima_uri = ""
     total_recursos = 0
     
     while True:
-        print(f"   ⏳ Baixando lote: Offset {offset}...")
+        _log(f"Baixando lote após URI -> '...{ultima_uri[-30:] if ultima_uri else 'INÍCIO'}' | Acumulado: {len(dict_entidades)}", "INFO")
+        
+        filtro_cursor = f"FILTER (?uri > <{ultima_uri}>)" if ultima_uri else ""
+        
+        # 🚀 A ARQUITETURA DE DUAS ETAPAS (A única forma de rodar rápido com ORDER BY):
+        # 1. Subquery interna: Busca e ORDENA apenas os IDs leves (?uri). Roda em ~30ms no índice B-Tree!
+        # 2. Query externa: Faz o JOIN com o textão pesado (?abstract) APENAS para os 10k itens recortados!
         query_recursos = f"""
-            SELECT ?uri ?label ?abstract
-            WHERE {{
-                ?uri a <http://www.w3.org/2002/07/owl#Thing> .
-                ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
+            SELECT ?uri ?abstract WHERE {{
+                {{
+                    SELECT DISTINCT ?uri WHERE {{
+                        ?uri <http://dbpedia.org/ontology/abstract> ?dummy_id .
+                        {filtro_cursor}
+                    }}
+                    ORDER BY ?uri
+                    LIMIT {limit_rec}
+                }}
                 ?uri <http://dbpedia.org/ontology/abstract> ?abstract .
-                FILTER (lang(?label) = 'en' && lang(?abstract) = 'en')
-                FILTER (STRSTARTS(STR(?uri), "http://dbpedia.org/resource/"))
+                FILTER (lang(?abstract) = 'en')
             }}
-            OFFSET {offset}
-            LIMIT {limit}
         """
         resultados = _query_sparql(source, query_recursos)
         if not resultados:
-            break # Acabaram as páginas
+            _log("🏁 Fim absoluto dos recursos alcançado!", "SUCESSO")
+            break
             
-        for row in resultados:
-            uri = row['uri']['value'].replace("http://dbpedia.org/resource/", "dbr:")
-            entidades_prontas[uri] = {
-                "label": row['label']['value'],
-                "descricao": _extrair_sentencas(row['abstract']['value'], 1, max_chars)
+        for row in list(resultados):
+            uri_bruta = row['uri']['value']
+            
+            # Filtro no Python para garantir limpeza de namespace
+            if not uri_bruta.startswith("http://dbpedia.org/resource/"):
+                continue
+                
+            uri = uri_bruta.replace("http://dbpedia.org/resource/", "dbr:")
+            
+            # Extração instantânea do nome no Python sem sobrecarregar o SPARQL
+            nome_limpo = uri_bruta.split('/')[-1].replace('_', ' ')
+            
+            dict_entidades[uri] = {
+                "name": nome_limpo,
+                "description": _extrair_sentencas(row['abstract']['value'], 1, max_chars)
             }
             total_recursos += 1
             
-        offset += limit
-
-    # 3. Auditoria e Limpeza
-    print("🧹 [Virtuoso Extractor] Realizando auditoria de qualidade...")
-    entidades_finais = {}
-    stats_validas = 0
-
-    for uri, dados in entidades_prontas.items():
-        label = dados.get("label", "").strip()
-        descricao = dados.get("descricao", "").strip()
+        # O cursor assume estritamente o último ID alfabético desta página de 10k
+        ultima_uri = list(resultados)[-1]['uri']['value']
         
-        if not descricao or len(descricao) <= 3 or descricao.lower() == label.lower():
+        # Checkpoint incremental a cada 100.000 recursos
+        if total_recursos % 100000 == 0:
+            _log(f"Progresso: {total_recursos} recursos sequenciais salvos na RAM...", "INFO")
+            with open(f"{output_prefix}_entities.json.tmp", 'w', encoding='utf-8') as f:
+                json.dump(dict_entidades, f, ensure_ascii=False)
+
+    # 4. Auditoria, Enriquecimento e Limpeza Final
+    _log("Realizando auditoria de qualidade nos dois universos...", "INFO")
+    
+    # Auditoria de Entidades (Aplicando Enriquecimento A-Box -> T-Box)
+    entidades_finais = {}
+    for uri, dados in dict_entidades.items():
+        label = dados.get("name", "").strip()
+        descricao = dados.get("description", "").strip()
+        
+        if uri.startswith("dbo:") and (not descricao or len(descricao) <= 15):
+            uri_dbr = uri.replace("dbo:", "dbr:")
+            if uri_dbr in dict_entidades:
+                desc_dbr = dict_entidades[uri_dbr].get("description", "")
+                if desc_dbr and len(desc_dbr) > 15:
+                    descricao = f"[Ontology Class / Concept] {desc_dbr}"
+            if not descricao or len(descricao) <= 15:
+                descricao = f"[Ontology Class / Concept] DBpedia structural concept representing {label}."
+                
+        if not uri.startswith("dbo:") and (not descricao or len(descricao) <= 3 or descricao.lower() == label.lower()):
             continue
             
-        entidades_finais[uri] = f"{label}: {descricao}"
-        stats_validas += 1
+        entidades_finais[uri] = { "name": label, "description": descricao }
 
-    print(f"💾 [Virtuoso Extractor] Salvando {stats_validas} entidades validadas em {output_path}...")
-    with open(output_path, 'w', encoding='utf-8') as f:
+    # Auditoria de Relações
+    relacoes_finais = {}
+    for uri, dados in dict_relacoes.items():
+        label = dados.get("name", "").strip()
+        descricao = dados.get("description", "").strip()
+        if label:
+            relacoes_finais[uri] = { "name": label, "description": descricao }
+
+    # Salvando os arquivos independentes
+    caminho_entidades = f"{output_prefix}_entities.json"
+    caminho_relacoes = f"{output_prefix}_relations.json"
+    
+    _log(f"💾 Salvando {len(entidades_finais)} Entidades em: {caminho_entidades}", "SUCESSO")
+    with open(caminho_entidades, 'w', encoding='utf-8') as f:
         json.dump(entidades_finais, f, ensure_ascii=False, indent=2)
         
-    print("🚀 [Virtuoso Extractor] Concluído!")
+    _log(f"💾 Salvando {len(relacoes_finais)} Relações em: {caminho_relacoes}", "SUCESSO")
+    with open(caminho_relacoes, 'w', encoding='utf-8') as f:
+        json.dump(relacoes_finais, f, ensure_ascii=False, indent=2)
+        
+    if os.path.exists(f"{output_prefix}_entities.json.tmp"):
+        os.remove(f"{output_prefix}_entities.json.tmp")
+        
+    _log("🚀 [Virtuoso Extractor] Extração dupla finalizada com sucesso!", "SUCESSO")

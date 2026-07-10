@@ -20,8 +20,8 @@ def calcular_metricas(preditas, esperadas):
     return precision, recall, f1
 
 def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module_str):
-    print(f"🔌 Carregando Método: {metodo_module_str}")
-    print(f"🔌 Carregando Adaptador de Dataset: {dataset_module_str}")
+    print(f"Carregando Metodo: {metodo_module_str}")
+    print(f"Carregando Adaptador de Dataset: {dataset_module_str}")
     
     # 1. Criação do ambiente isolado do experimento
     dir_experimento = RESULTS_DIR / run_name
@@ -52,7 +52,13 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
     soma_f1_rel = soma_prec_rel = soma_rec_rel = 0.0
 
     total = len(dataset_formatado)
-    print(f"🚀 Iniciando avaliação de {total} perguntas na pasta '{dir_experimento}'...\n")
+    if total == 0:
+        raise ValueError(
+            f"Dataset vazio após adaptação: {caminho_dataset}. "
+            "Verifique o arquivo e o adaptador informado."
+        )
+
+    print(f"Iniciando avaliacao de {total} perguntas na pasta '{dir_experimento}'...\n")
     
     for i, item in enumerate(dataset_formatado):
         pergunta = item["pergunta"]
@@ -65,7 +71,8 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
             uris_preditas = metodo_el.executar_pipeline(pergunta, recursos)
             uris_preditas = [dataset_adapter.normalizar_uri(u) for u in uris_preditas]
         except Exception as e:
-            print(f"   ❌ Erro na pergunta {item['id']}: {e}")
+            item_id = item.get("id", i)
+            print(f"   Erro na pergunta {item_id}: {e}")
             uris_preditas = []
             
         pred_entidades = [u for u in uris_preditas if dataset_adapter.eh_entidade(u)]
@@ -80,7 +87,7 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
         soma_prec_rel += p_rel; soma_rec_rel += r_rel; soma_f1_rel += f1_rel
 
         resultados_detalhados.append({
-            "id": item["id"],
+            "id": item.get("id", i),
             "pergunta": pergunta,
             "metricas": {
                 "geral": {"precision": round(p_geral, 4), "recall": round(r_geral, 4), "f1": round(f1_geral, 4)},
@@ -129,7 +136,7 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
                 json.dump(relatorio, f_out, indent=4, ensure_ascii=False)
 
     print("\n" + "="*40)
-    print("📊 AVALIAÇÃO CONCLUÍDA!")
+    print("AVALIACAO CONCLUIDA!")
     print(f"Média Final F1 (Geral): {soma_f1_geral / total:.4f}")
     print(f"Resultados salvos em: {dir_experimento}/")
     print("="*40)

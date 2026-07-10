@@ -24,7 +24,7 @@ def describe_myself():
 # ==========================================
 def carregar_recursos():
     config = describe_myself()
-    print("☁️ Modo API Externa: Nenhum modelo local ou índice FAISS/BM25 precisa ser carregado.")
+    print("Modo API Externa: Nenhum modelo local ou indice FAISS/BM25 precisa ser carregado.")
     # Retornamos apenas o básico para manter o contrato com o seu utils
     return {
         "arquivo_log_atual": "log_falcon_baseline.jsonl",
@@ -64,11 +64,11 @@ def executar_pipeline(pergunta, recursos):
             uris_finais = extrair_uris_dbpedia(texto_json)
             
         else:
-            print(f"⚠️ Erro na API do Falcon: Status {response.status_code} para a pergunta: '{pergunta}'")
+            print(f"Erro na API do Falcon: Status {response.status_code} para a pergunta: '{pergunta}'")
             resposta_bruta_api = {"error": f"HTTP {response.status_code}", "body": response.text}
             
     except Exception as e:
-        print(f"❌ Falha de conexão com a API do Falcon: {e}")
+        print(f"Falha de conexao com a API do Falcon: {e}")
         resposta_bruta_api = {"error": str(e)}
 
     # --- LOG QUALITATIVO ---
@@ -102,9 +102,9 @@ if __name__ == "__main__":
     recursos = carregar_recursos()
     pergunta_teste = "Who is the wife of Barack Obama and who painted The Storm on the Sea of Galilee?"
     
-    print(f"\n🚀 Testando pergunta: '{pergunta_teste}'...")
+    print(f"\nTestando pergunta: '{pergunta_teste}'...")
     resultado = executar_pipeline(pergunta_teste, recursos)
     
-    print("\n✅ URIs Retornadas pelo Falcon 2.0:")
+    print("\nURIs Retornadas pelo Falcon 2.0:")
     for uri in resultado:
         print(f"  -> {uri}")

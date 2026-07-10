@@ -1,0 +1,1391 @@
+[
+    {
+        "id": "99",
+        "question": "What is the time zone of Salt Lake City?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Salt_Lake_City",
+            "http://dbpedia.org/ontology/timeZone"
+        ]
+    },
+    {
+        "id": "98",
+        "question": "Who killed Caesar?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:Assassins_of_Julius_Caesar",
+            "http://purl.org/dc/terms/subject"
+        ]
+    },
+    {
+        "id": "86",
+        "question": "What is the highest mountain in Germany?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Germany",
+            "http://dbpedia.org/ontology/Mountain",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/locatedInArea",
+            "http://dbpedia.org/ontology/elevation"
+        ]
+    },
+    {
+        "id": "84",
+        "question": "Which American presidents were in office during the Vietnam War?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:Presidents_of_the_United_States",
+            "http://dbpedia.org/resource/Vietnam_War",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/ontology/commander"
+        ]
+    },
+    {
+        "id": "81",
+        "question": "Butch Otter is the governor of which U.S. state?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Butch_Otter",
+            "http://dbpedia.org/class/yago/WikicatStatesOfTheUnitedStates",
+            "http://dbpedia.org/property/governor",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "73",
+        "question": "How many gold medals did Michael Phelps win at the 2008 Olympics?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/goldMedalist",
+            "http://dbpedia.org/resource/Michael_Phelps"
+        ]
+    },
+    {
+        "id": "66",
+        "question": "Which artists were born on the same date as Rachel Stevens?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Rachel_Stevens",
+            "http://dbpedia.org/ontology/Artist",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/birthDate"
+        ]
+    },
+    {
+        "id": "64",
+        "question": "What is the profession of Frank Herbert?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Frank_Herbert",
+            "http://dbpedia.org/property/occupation"
+        ]
+    },
+    {
+        "id": "6",
+        "question": "Are Taiko some kind of Japanese musical instrument?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Taiko",
+            "http://dbpedia.org/class/yago/WikicatJapaneseMusicalInstruments",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "56",
+        "question": "How many seats does the home stadium of FC Porto have?",
+        "target_uris": [
+            "http://dbpedia.org/property/capacity",
+            "http://dbpedia.org/ontology/capacity",
+            "http://dbpedia.org/resource/FC_Porto",
+            "http://dbpedia.org/ontology/ground"
+        ]
+    },
+    {
+        "id": "49",
+        "question": "Which frequent flyer program has the most airlines?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Airline",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/property/frequentFlyer"
+        ]
+    },
+    {
+        "id": "44",
+        "question": "Which European countries have a constitutional monarchy?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Constitutional_monarchy",
+            "http://dbpedia.org/ontology/governmentType",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/resource/Category:Countries_in_Europe"
+        ]
+    },
+    {
+        "id": "42",
+        "question": "Which countries have places with more than two caves?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Country",
+            "http://dbpedia.org/ontology/Cave",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/location"
+        ]
+    },
+    {
+        "id": "4",
+        "question": "Which airports are located in California, USA?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Airport",
+            "http://dbpedia.org/ontology/location",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/city",
+            "http://dbpedia.org/resource/California",
+            "http://dbpedia.org/ontology/isPartOf",
+            "http://dbpedia.org/ontology/operator"
+        ]
+    },
+    {
+        "id": "37",
+        "question": "What are the nicknames of San Francisco?",
+        "target_uris": [
+            "http://dbpedia.org/resource/San_Francisco",
+            "http://xmlns.com/foaf/0.1/nick"
+        ]
+    },
+    {
+        "id": "32",
+        "question": "What is Angela Merkel’s birth name?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Angela_Merkel",
+            "http://dbpedia.org/property/birthName"
+        ]
+    },
+    {
+        "id": "31",
+        "question": "Who is the mayor of Berlin?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Berlin",
+            "http://dbpedia.org/property/leader"
+        ]
+    },
+    {
+        "id": "29",
+        "question": "Which countries in the European Union adopted the Euro?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Euro",
+            "http://dbpedia.org/ontology/Country",
+            "http://dbpedia.org/ontology/currency",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/property/currencyCode"
+        ]
+    },
+    {
+        "id": "23",
+        "question": "Which software has been published by Mean Hamster Software?",
+        "target_uris": [
+            "http://dbpedia.org/property/publisher",
+            "http://dbpedia.org/resource/Mean_Hamster_Software",
+            "http://dbpedia.org/ontology/publisher",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/Software"
+        ]
+    },
+    {
+        "id": "68",
+        "question": "Which country was Bill Gates born in?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/resource/Bill_Gates",
+            "http://dbpedia.org/ontology/isPartOf",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "22",
+        "question": "How many grand-children did Jacques Cousteau have?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Jacques_Cousteau",
+            "http://dbpedia.org/ontology/child"
+        ]
+    },
+    {
+        "id": "214",
+        "question": "Give me all professional skateboarders from Sweden.",
+        "target_uris": [
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/resource/Skateboarder",
+            "http://dbpedia.org/resource/Sweden",
+            "http://dbpedia.org/ontology/occupation",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "210",
+        "question": "Which monarchs of the United Kingdom were married to a German?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Germany",
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/class/yago/WikicatMonarchsOfTheUnitedKingdom"
+        ]
+    },
+    {
+        "id": "199",
+        "question": "Give me all Argentine films.",
+        "target_uris": [
+            "http://dbpedia.org/class/yago/ArgentineFilms",
+            "http://dbpedia.org/property/country",
+            "http://dbpedia.org/ontology/Film",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/Argentina",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "203",
+        "question": "How did Michael Jackson die?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Michael_Jackson",
+            "http://dbpedia.org/property/deathCause"
+        ]
+    },
+    {
+        "id": "197",
+        "question": "Which U.S. state has been admitted latest?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:States_of_the_United_States",
+            "http://dbpedia.org/property/admittancedate",
+            "http://purl.org/dc/terms/subject"
+        ]
+    },
+    {
+        "id": "196",
+        "question": "Which classes does the Millepede belong to?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Millipede",
+            "http://dbpedia.org/property/taxon"
+        ]
+    },
+    {
+        "id": "188",
+        "question": "Give me the homepage of Forbes.",
+        "target_uris": [
+            "http://xmlns.com/foaf/0.1/homepage",
+            "http://dbpedia.org/resource/Forbes"
+        ]
+    },
+    {
+        "id": "187",
+        "question": "Who is the husband of Amanda Palmer?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/resource/Amanda_Palmer"
+        ]
+    },
+    {
+        "id": "176",
+        "question": "Who painted The Storm on the Sea of Galilee?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/author",
+            "http://dbpedia.org/resource/The_Storm_on_the_Sea_of_Galilee"
+        ]
+    },
+    {
+        "id": "62",
+        "question": "What is the highest place of Karakoram?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Karakoram",
+            "http://dbpedia.org/property/highest"
+        ]
+    },
+    {
+        "id": "173",
+        "question": "When did Finland join the EU?",
+        "target_uris": [
+            "http://dbpedia.org/property/accessioneudate",
+            "http://dbpedia.org/resource/Finland"
+        ]
+    },
+    {
+        "id": "168",
+        "question": "Which actors play in Big Bang Theory?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/starring",
+            "http://dbpedia.org/resource/The_Big_Bang_Theory"
+        ]
+    },
+    {
+        "id": "166",
+        "question": "Which computer scientist won an oscar?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Computer_science",
+            "http://dbpedia.org/ontology/award",
+            "http://dbpedia.org/resource/Academy_Award",
+            "http://dbpedia.org/ontology/field"
+        ]
+    },
+    {
+        "id": "160",
+        "question": "Who wrote Harry Potter?",
+        "target_uris": [
+            "http://dbpedia.org/property/author",
+            "http://dbpedia.org/resource/Harry_Potter"
+        ]
+    },
+    {
+        "id": "158",
+        "question": "Give me all writers that won the Nobel Prize in literature.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Nobel_Prize_in_Literature",
+            "http://dbpedia.org/ontology/award",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/Writer"
+        ]
+    },
+    {
+        "id": "157",
+        "question": "Give me English actors starring in Lovesick.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Lovesick_(1983_film)",
+            "http://dbpedia.org/resource/United_Kingdom",
+            "http://dbpedia.org/ontology/starring",
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "155",
+        "question": "What is the nick name of Baghdad?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Baghdad",
+            "http://xmlns.com/foaf/0.1/nick"
+        ]
+    },
+    {
+        "id": "150",
+        "question": "In which city was the president of Montenegro born?",
+        "target_uris": [
+            "http://dbpedia.org/property/title",
+            "http://dbpedia.org/resource/Capital_city",
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/ontology/type",
+            "http://dbpedia.org/resource/President_of_Montenegro"
+        ]
+    },
+    {
+        "id": "149",
+        "question": "Which U.S. state has the highest population density?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/capital",
+            "http://dbpedia.org/resource/United_States",
+            "http://dbpedia.org/property/densityrank",
+            "http://www.w3.org/2000/01/rdf-schema#label",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "25",
+        "question": "What is the longest river in China?",
+        "target_uris": [
+            "http://dbpedia.org/property/length",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/China",
+            "http://dbpedia.org/ontology/River",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "143",
+        "question": "What is the area code of Berlin?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Berlin",
+            "http://dbpedia.org/ontology/areaCode"
+        ]
+    },
+    {
+        "id": "140",
+        "question": "How many scientists graduated from an Ivy League university?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Scientist",
+            "http://dbpedia.org/ontology/almaMater",
+            "http://dbpedia.org/ontology/affiliation",
+            "http://dbpedia.org/ontology/University",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/Ivy_League"
+        ]
+    },
+    {
+        "id": "139",
+        "question": "Which professional surfers were born in Australia?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Surfer",
+            "http://dbpedia.org/resource/Australia",
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/ontology/occupation",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "137",
+        "question": "Give me all Dutch parties.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Netherlands",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/PoliticalParty",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "136",
+        "question": "How many moons does Mars have?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Mars",
+            "http://dbpedia.org/property/satellites"
+        ]
+    },
+    {
+        "id": "134",
+        "question": "What is Batman's real name?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Batman",
+            "http://xmlns.com/foaf/0.1/name"
+        ]
+    },
+    {
+        "id": "132",
+        "question": "What is Elon Musk famous for?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Elon_Musk",
+            "http://dbpedia.org/ontology/knownFor"
+        ]
+    },
+    {
+        "id": "128",
+        "question": "Who is the author of WikiLeaks?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/author",
+            "http://dbpedia.org/resource/WikiLeaks"
+        ]
+    },
+    {
+        "id": "126",
+        "question": "Sean Parnell was the governor of which U.S. state?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/region",
+            "http://dbpedia.org/resource/Sean_Parnell"
+        ]
+    },
+    {
+        "id": "125",
+        "question": "How many years was the Ford Model T manufactured?",
+        "target_uris": [
+            "http://www.w3.org/2001/XMLSchema#date",
+            "http://dbpedia.org/resource/Ford_Model_T",
+            "http://dbpedia.org/ontology/productionStartYear",
+            "http://dbpedia.org/ontology/productionEndYear"
+        ]
+    },
+    {
+        "id": "124",
+        "question": "When was Carlo Giuliani shot?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Death_of_Carlo_Giuliani",
+            "http://dbpedia.org/ontology/deathDate"
+        ]
+    },
+    {
+        "id": "123",
+        "question": "Give me all animals that are extinct.",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Animal",
+            "http://dbpedia.org/ontology/conservationStatus",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "122",
+        "question": "Who was the wife of President Lincoln?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/resource/Abraham_Lincoln"
+        ]
+    },
+    {
+        "id": "111",
+        "question": "How many awards has Bertrand Russell?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Bertrand_Russell",
+            "http://dbpedia.org/property/awards"
+        ]
+    },
+    {
+        "id": "117",
+        "question": "Is Pamela Anderson a vegan?",
+        "target_uris": [
+            "http://dbpedia.org/class/yago/WikicatAmericanVegans",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/Pamela_Anderson"
+        ]
+    },
+    {
+        "id": "59",
+        "question": "Which space probes were sent into orbit around the sun?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Satellite",
+            "http://dbpedia.org/ontology/ArtificialSatellite",
+            "http://purl.org/dc/terms/subject",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/Category:Missions_to_the_Sun"
+        ]
+    },
+    {
+        "id": "113",
+        "question": "Which German cities have more than 250000 inhabitants?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Town",
+            "http://dbpedia.org/resource/Germany",
+            "http://dbpedia.org/ontology/country",
+            "http://dbpedia.org/ontology/City",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/populationTotal"
+        ]
+    },
+    {
+        "id": "104",
+        "question": "Who is the daughter of Robert Kennedy married to?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/ontology/child",
+            "http://dbpedia.org/resource/Robert_F._Kennedy"
+        ]
+    },
+    {
+        "id": "10",
+        "question": "How many students does the Free University of Amsterdam have?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/numberOfStudents",
+            "http://dbpedia.org/resource/Vrije_Universiteit_Amsterdam"
+        ]
+    },
+    {
+        "id": "1",
+        "question": "What is the revenue of IBM?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/revenue",
+            "http://dbpedia.org/resource/IBM"
+        ]
+    },
+    {
+        "id": "178",
+        "question": "How many James Bond movies do exist?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:James_Bond_films",
+            "http://purl.org/dc/terms/subject"
+        ]
+    },
+    {
+        "id": "129",
+        "question": "Who does the voice of Bart Simpson?",
+        "target_uris": [
+            "http://dbpedia.org/property/voiceactor",
+            "http://dbpedia.org/resource/Bart_Simpson"
+        ]
+    },
+    {
+        "id": "183",
+        "question": "Who was Tom Hanks married to?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/resource/Tom_Hanks"
+        ]
+    },
+    {
+        "id": "181",
+        "question": "Through which countries does the Yenisei river flow?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Yenisei_River",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "7",
+        "question": "Give me all cars that are produced in Germany.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Germany",
+            "http://dbpedia.org/ontology/manufacturer",
+            "http://dbpedia.org/ontology/location",
+            "http://dbpedia.org/ontology/assembly",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/property/assembly",
+            "http://dbpedia.org/ontology/Automobile",
+            "http://dbpedia.org/ontology/locationCountry",
+            "http://dbpedia.org/property/manufacturer"
+        ]
+    },
+    {
+        "id": "135",
+        "question": "When did Michael Jackson die?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Michael_Jackson",
+            "http://dbpedia.org/ontology/deathDate"
+        ]
+    },
+    {
+        "id": "50",
+        "question": "What is the highest volcano in Africa?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Volcano",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/ontology/locatedInArea",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/Category:Countries_in_Africa",
+            "http://dbpedia.org/ontology/elevation"
+        ]
+    },
+    {
+        "id": "39",
+        "question": "Which poet wrote the most books?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Book",
+            "http://dbpedia.org/ontology/author",
+            "http://dbpedia.org/resource/Poet",
+            "http://dbpedia.org/ontology/occupation",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "83",
+        "question": "Give me all gangsters from the prohibition era.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:Prohibition-era_gangsters",
+            "http://dbpedia.org/ontology/occupation",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/resource/Gangster"
+        ]
+    },
+    {
+        "id": "71",
+        "question": "Give me all spacecrafts that flew to Mars.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:Mars_rovers",
+            "http://dbpedia.org/ontology/Satellite",
+            "http://dbpedia.org/ontology/ArtificialSatellite",
+            "http://purl.org/dc/terms/subject",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "213",
+        "question": "Show me all Czech movies.",
+        "target_uris": [
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/Film",
+            "http://dbpedia.org/resource/Czech_Republic",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "209",
+        "question": "Give me all taikonauts.",
+        "target_uris": [
+            "http://dbpedia.org/ontology/nationality",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/People's_Republic_of_China",
+            "http://dbpedia.org/resource/China",
+            "http://dbpedia.org/ontology/Astronaut"
+        ]
+    },
+    {
+        "id": "105",
+        "question": "Which countries have more than ten volcanoes?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Country",
+            "http://dbpedia.org/ontology/Volcano",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/locatedInArea"
+        ]
+    },
+    {
+        "id": "52",
+        "question": "Give me all movies with Tom Cruise.",
+        "target_uris": [
+            "http://dbpedia.org/ontology/starring",
+            "http://dbpedia.org/resource/Tom_Cruise",
+            "http://dbpedia.org/ontology/Film",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/property/starring",
+            "http://www.w3.org/2000/01/rdf-schema#label"
+        ]
+    },
+    {
+        "id": "102",
+        "question": "When did Dracula's creator die?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Count_Dracula",
+            "http://dbpedia.org/ontology/creator",
+            "http://dbpedia.org/ontology/deathDate"
+        ]
+    },
+    {
+        "id": "21",
+        "question": "Who created English Wikipedia?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/author",
+            "http://dbpedia.org/resource/Wikipedia"
+        ]
+    },
+    {
+        "id": "34",
+        "question": "Give me all female German chancellors.",
+        "target_uris": [
+            "http://dbpedia.org/property/incumbent",
+            "http://dbpedia.org/resource/Chancellor_of_Germany"
+        ]
+    },
+    {
+        "id": "145",
+        "question": "Who owns Aldi?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Aldi",
+            "http://dbpedia.org/property/founders"
+        ]
+    },
+    {
+        "id": "154",
+        "question": "Which books were written by Danielle Steel?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Danielle_Steel",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/author",
+            "http://dbpedia.org/ontology/Book"
+        ]
+    },
+    {
+        "id": "198",
+        "question": "Who was influenced by Socrates?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/influencedBy",
+            "http://dbpedia.org/resource/Socrates"
+        ]
+    },
+    {
+        "id": "162",
+        "question": "How deep is Lake Chiemsee?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/maximumDepth",
+            "http://dbpedia.org/resource/Chiemsee"
+        ]
+    },
+    {
+        "id": "212",
+        "question": "Which companies work in the aerospace industry as well as in medicine?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Company",
+            "http://dbpedia.org/resource/Medical",
+            "http://dbpedia.org/ontology/industry",
+            "http://dbpedia.org/resource/Aerospace",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "96",
+        "question": "Which professional surfers were born on the Philippines?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Surfer",
+            "http://dbpedia.org/ontology/occupation",
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/resource/Philippines"
+        ]
+    },
+    {
+        "id": "40",
+        "question": "Who were the parents of Queen Victoria?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Queen_Victoria",
+            "http://dbpedia.org/ontology/parent"
+        ]
+    },
+    {
+        "id": "79",
+        "question": "Are there any castles in the United States?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:Castles_in_the_United_States",
+            "http://purl.org/dc/terms/subject"
+        ]
+    },
+    {
+        "id": "141",
+        "question": "Which languages are spoken in Estonia?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Estonia",
+            "http://dbpedia.org/ontology/spokenIn"
+        ]
+    },
+    {
+        "id": "80",
+        "question": "Give me a list of all critically endangered birds.",
+        "target_uris": [
+            "http://dbpedia.org/ontology/conservationStatus",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/ontology/Bird",
+            "http://dbpedia.org/resource/Category:Critically_endangered_animals"
+        ]
+    },
+    {
+        "id": "159",
+        "question": "Which countries are connected by the Rhine?",
+        "target_uris": [
+            "http://dbpedia.org/property/country",
+            "http://dbpedia.org/resource/Rhine",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "107",
+        "question": "Who was the father of Queen Elizabeth II?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Elizabeth_II",
+            "http://dbpedia.org/ontology/parent",
+            "http://xmlns.com/foaf/0.1/gender"
+        ]
+    },
+    {
+        "id": "163",
+        "question": "Give me all chemical elements.",
+        "target_uris": [
+            "http://www.w3.org/2002/07/owl#Thing",
+            "http://dbpedia.org/resource/Category:Chemical_elements",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://purl.org/dc/terms/subject"
+        ]
+    },
+    {
+        "id": "211",
+        "question": "Give me all American presidents of the last 20 years.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Category:Presidents_of_the_United_States",
+            "http://dbpedia.org/ontology/Person",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/ontology/activeYearsEndDate"
+        ]
+    },
+    {
+        "id": "51",
+        "question": "When is the movie Worst Case Scenario going to be in cinemas in the Netherlands?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/releaseDate",
+            "http://dbpedia.org/resource/Worst_Case_Scenario_(film)"
+        ]
+    },
+    {
+        "id": "144",
+        "question": "Whom did Lance Bass marry?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/resource/Lance_Bass"
+        ]
+    },
+    {
+        "id": "167",
+        "question": "Which subsidiary of TUI Travel serves both Glasgow and Dublin?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/subsidiary",
+            "http://dbpedia.org/resource/Glasgow_International_Airport",
+            "http://dbpedia.org/resource/Dublin_Airport",
+            "http://dbpedia.org/resource/TUI_Travel",
+            "http://dbpedia.org/ontology/targetAirport"
+        ]
+    },
+    {
+        "id": "131",
+        "question": "What languages are spoken in Pakistan?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/language",
+            "http://dbpedia.org/resource/Pakistan"
+        ]
+    },
+    {
+        "id": "120",
+        "question": "Who is the daughter of Bill Clinton married to?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://www.w3.org/2000/01/rdf-schema#label",
+            "http://dbpedia.org/ontology/child",
+            "http://dbpedia.org/resource/Bill_Clinton"
+        ]
+    },
+    {
+        "id": "164",
+        "question": "Who was on the Apollo 11 mission?",
+        "target_uris": [
+            "http://dbpedia.org/property/crewMembers",
+            "http://dbpedia.org/resource/Apollo_11"
+        ]
+    },
+    {
+        "id": "88",
+        "question": "What is the wavelength of Indigo?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Indigo",
+            "http://dbpedia.org/ontology/wavelength"
+        ]
+    },
+    {
+        "id": "151",
+        "question": "Give me all B-sides of the Ramones.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Ramones",
+            "http://dbpedia.org/ontology/bSide",
+            "http://dbpedia.org/ontology/musicalArtist"
+        ]
+    },
+    {
+        "id": "63",
+        "question": "Who was called Scarface?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/alias"
+        ]
+    },
+    {
+        "id": "27",
+        "question": "Which rivers flow into the North Sea?",
+        "target_uris": [
+            "http://dbpedia.org/resource/North_Sea",
+            "http://dbpedia.org/ontology/riverMouth",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/River"
+        ]
+    },
+    {
+        "id": "156",
+        "question": "Where is Fort Knox located?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Place",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/location",
+            "http://dbpedia.org/resource/Fort_Knox"
+        ]
+    },
+    {
+        "id": "207",
+        "question": "Which daughters of British earls died at the same place they were born at?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/ontology/deathPlace",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/class/yago/WikicatDaughtersOfBritishEarls"
+        ]
+    },
+    {
+        "id": "24",
+        "question": "How many emperors did China have?",
+        "target_uris": [
+            "http://dbpedia.org/property/title",
+            "http://dbpedia.org/resource/Emperor_of_China"
+        ]
+    },
+    {
+        "id": "133",
+        "question": "What are the names of the Teenage Mutant Ninja Turtles?",
+        "target_uris": [
+            "http://dbpedia.org/property/members",
+            "http://xmlns.com/foaf/0.1/givenName",
+            "http://dbpedia.org/resource/Teenage_Mutant_Ninja_Turtles"
+        ]
+    },
+    {
+        "id": "103",
+        "question": "Where does Piccadilly start?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/routeStart",
+            "http://dbpedia.org/resource/Piccadilly"
+        ]
+    },
+    {
+        "id": "165",
+        "question": "What is the name of the university where Obama's wife studied?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/ontology/almaMater",
+            "http://dbpedia.org/resource/Barack_Obama"
+        ]
+    },
+    {
+        "id": "108",
+        "question": "When did Paraguay proclaim its independence?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/foundingDate",
+            "http://dbpedia.org/resource/Paraguay"
+        ]
+    },
+    {
+        "id": "15",
+        "question": "How short is the shortest active NBA player?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/BasketballPlayer",
+            "http://dbpedia.org/resource/National_Basketball_Association",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/activeYearsEndYear",
+            "http://dbpedia.org/ontology/height",
+            "http://dbpedia.org/ontology/league"
+        ]
+    },
+    {
+        "id": "45",
+        "question": "Where did Abraham Lincoln die?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/deathPlace",
+            "http://dbpedia.org/resource/Abraham_Lincoln"
+        ]
+    },
+    {
+        "id": "82",
+        "question": "When was Jack Wolfskin founded?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Jack_Wolfskin",
+            "http://dbpedia.org/ontology/foundingYear"
+        ]
+    },
+    {
+        "id": "9",
+        "question": "In which city is the headquarter of Air China?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Air_China",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/class/yago/City108524735",
+            "http://dbpedia.org/ontology/headquarter"
+        ]
+    },
+    {
+        "id": "201",
+        "question": "What is the founding year of the brewery that produces Pilsner Urquell?",
+        "target_uris": [
+            "http://dbpedia.org/property/brewery",
+            "http://dbpedia.org/ontology/foundingYear",
+            "http://dbpedia.org/resource/Pilsner_Urquell"
+        ]
+    },
+    {
+        "id": "171",
+        "question": "When did the Boston Tea Party take place?",
+        "target_uris": [
+            "http://dbpedia.org/property/date",
+            "http://dbpedia.org/resource/Boston_Tea_Party"
+        ]
+    },
+    {
+        "id": "182",
+        "question": "Which animals are critically endangered?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Animal",
+            "http://dbpedia.org/ontology/conservationStatus",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "13",
+        "question": "Which politicians were married to a German?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Germany",
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/ontology/birthPlace",
+            "http://dbpedia.org/ontology/Politician",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "114",
+        "question": "How big is the earth's diameter?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/meanRadius",
+            "http://dbpedia.org/resource/Earth"
+        ]
+    },
+    {
+        "id": "92",
+        "question": "Is the wife of President Obama called Michelle?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://www.w3.org/2000/01/rdf-schema#label",
+            "http://dbpedia.org/resource/Barack_Obama"
+        ]
+    },
+    {
+        "id": "194",
+        "question": "Which U.S. state has the abbreviation MN?",
+        "target_uris": [
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+            "http://dbpedia.org/property/postalabbreviation",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "175",
+        "question": "When did Muhammad die?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/deathDate",
+            "http://dbpedia.org/resource/Muhammad"
+        ]
+    },
+    {
+        "id": "26",
+        "question": "What is the atmosphere of the Moon composed of?",
+        "target_uris": [
+            "http://dbpedia.org/property/atmosphereComposition",
+            "http://dbpedia.org/resource/Moon"
+        ]
+    },
+    {
+        "id": "60",
+        "question": "Who is the governor of Texas?",
+        "target_uris": [
+            "http://dbpedia.org/property/governor",
+            "http://dbpedia.org/resource/Texas"
+        ]
+    },
+    {
+        "id": "110",
+        "question": "Which movies did Kurosawa direct?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Akira_Kurosawa",
+            "http://dbpedia.org/ontology/director",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/Film"
+        ]
+    },
+    {
+        "id": "206",
+        "question": "What was the name of the famous battle in 1836 in San Antonio?",
+        "target_uris": [
+            "http://dbpedia.org/resource/San_Antonio",
+            "http://dbpedia.org/ontology/MilitaryConflict",
+            "http://dbpedia.org/ontology/date",
+            "http://dbpedia.org/ontology/place",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        ]
+    },
+    {
+        "id": "97",
+        "question": "Give me the official websites of actors of the television show Charmed.",
+        "target_uris": [
+            "http://dbpedia.org/ontology/starring",
+            "http://dbpedia.org/resource/Charmed",
+            "http://xmlns.com/foaf/0.1/homepage"
+        ]
+    },
+    {
+        "id": "20",
+        "question": "How many calories does a baguette have?",
+        "target_uris": [
+            "http://dbpedia.org/property/calories",
+            "http://dbpedia.org/resource/Baguette"
+        ]
+    },
+    {
+        "id": "169",
+        "question": "Give me all libraries established before 1400.",
+        "target_uris": [
+            "http://dbpedia.org/property/established",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/Library"
+        ]
+    },
+    {
+        "id": "38",
+        "question": "Give me all Frisian islands that belong to the Netherlands.",
+        "target_uris": [
+            "http://dbpedia.org/resource/Netherlands",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/class/yago/WikicatFrisianIslands",
+            "http://dbpedia.org/ontology/country"
+        ]
+    },
+    {
+        "id": "192",
+        "question": "Which museum exhibits The Scream by Munch?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/museum",
+            "http://dbpedia.org/resource/The_Scream"
+        ]
+    },
+    {
+        "id": "78",
+        "question": "When was the De Beers company founded?",
+        "target_uris": [
+            "http://dbpedia.org/resource/De_Beers",
+            "http://dbpedia.org/ontology/foundingYear"
+        ]
+    },
+    {
+        "id": "19",
+        "question": "Who became president after JFK died?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Person",
+            "http://dbpedia.org/property/presidentStart",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/property/presidentEnd",
+            "http://dbpedia.org/resource/John_F._Kennedy"
+        ]
+    },
+    {
+        "id": "190",
+        "question": "Who are the parents of the wife of Juan Carlos I?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/spouse",
+            "http://dbpedia.org/ontology/parent",
+            "http://dbpedia.org/resource/Juan_Carlos_I_of_Spain"
+        ]
+    },
+    {
+        "id": "174",
+        "question": "Who is the novelist of the work a song of ice and fire?",
+        "target_uris": [
+            "http://dbpedia.org/property/author",
+            "http://dbpedia.org/resource/A_Song_of_Ice_and_Fire"
+        ]
+    },
+    {
+        "id": "189",
+        "question": "In which studio did the Beatles record their first album?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/artist",
+            "http://dbpedia.org/ontology/Album",
+            "http://dbpedia.org/ontology/releaseDate",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/property/studio",
+            "http://dbpedia.org/resource/The_Beatles"
+        ]
+    },
+    {
+        "id": "152",
+        "question": "Which beer brewing companies are located in North-Rhine Westphalia?",
+        "target_uris": [
+            "http://purl.org/dc/terms/subject",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/Category:Companies_based_in_North_Rhine-Westphalia",
+            "http://dbpedia.org/ontology/Brewery"
+        ]
+    },
+    {
+        "id": "94",
+        "question": "When did princess Diana die?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Diana,_Princess_of_Wales",
+            "http://dbpedia.org/ontology/deathDate"
+        ]
+    },
+    {
+        "id": "8",
+        "question": "Who founded Intel?",
+        "target_uris": [
+            "http://dbpedia.org/property/founders",
+            "http://dbpedia.org/resource/Intel"
+        ]
+    },
+    {
+        "id": "95",
+        "question": "Who is the youngest player in the Premier League?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Premier_League",
+            "http://dbpedia.org/ontology/league",
+            "http://dbpedia.org/ontology/birthDate",
+            "http://dbpedia.org/ontology/team"
+        ]
+    },
+    {
+        "id": "119",
+        "question": "Which instruments does Cat Stevens play?",
+        "target_uris": [
+            "http://dbpedia.org/resource/Cat_Stevens",
+            "http://dbpedia.org/ontology/instrument"
+        ]
+    },
+    {
+        "id": "115",
+        "question": "How many rivers and lakes are in South Carolina?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Lake",
+            "http://dbpedia.org/ontology/location",
+            "http://dbpedia.org/resource/South_Carolina",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/resource/Category:Rivers_and_streams_of_South_Carolina"
+        ]
+    },
+    {
+        "id": "116",
+        "question": "Who was called Rodzilla?",
+        "target_uris": [
+            "http://xmlns.com/foaf/0.1/nick"
+        ]
+    },
+    {
+        "id": "138",
+        "question": "Give me the capitals of all countries in Africa.",
+        "target_uris": [
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/ontology/capital",
+            "http://dbpedia.org/resource/Category:Countries_in_Africa"
+        ]
+    },
+    {
+        "id": "177",
+        "question": "Which bridges are of the same type as the Manhattan Bridge?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/type",
+            "http://dbpedia.org/resource/Manhattan_Bridge",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/Bridge"
+        ]
+    },
+    {
+        "id": "101",
+        "question": "How many companies were founded by the founder of Facebook?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/foundedBy",
+            "http://dbpedia.org/resource/Facebook"
+        ]
+    },
+    {
+        "id": "14",
+        "question": "Show me hiking trails in the Grand Canyon where there's no danger of flash floods.",
+        "target_uris": [
+            "http://dbpedia.org/property/trailheads",
+            "http://dbpedia.org/property/hazards",
+            "http://dbpedia.org/resource/Flash_flood",
+            "http://dbpedia.org/resource/Grand_Canyon"
+        ]
+    },
+    {
+        "id": "87",
+        "question": "Which book has the most pages?",
+        "target_uris": [
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/ontology/Book",
+            "http://dbpedia.org/ontology/numberOfPages"
+        ]
+    },
+    {
+        "id": "148",
+        "question": "What is the largest state in the United States?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/areaTotal",
+            "http://dbpedia.org/ontology/AdministrativeRegion",
+            "http://purl.org/dc/terms/subject",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://dbpedia.org/resource/Category:States_of_the_United_States"
+        ]
+    },
+    {
+        "id": "43",
+        "question": "Give me the websites of companies with more than 500000 employees.",
+        "target_uris": [
+            "http://xmlns.com/foaf/0.1/homepage",
+            "http://dbpedia.org/ontology/numberOfEmployees"
+        ]
+    },
+    {
+        "id": "179",
+        "question": "What were the names of the three ships by Columbus?",
+        "target_uris": [
+            "http://dbpedia.org/ontology/Ship",
+            "http://dbpedia.org/resource/Category:Exploration_ships",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "http://purl.org/dc/terms/subject",
+            "http://dbpedia.org/resource/Category:Christopher_Columbus"
+        ]
+    }
+]

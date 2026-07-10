@@ -40,7 +40,7 @@ def construir_e_salvar_bm25(dict_entidades, caminho_saida_bm25):
     { "http://...": {"name": "...", "description": "..."}, ... }
     OU uma lista de dicionários com chaves "uri"/"name"/"description".
     """
-    print(f"⚙️ Iniciando tokenização para o BM25 ({len(dict_entidades)} entidades)...")
+    print(f"Iniciando tokenizacao para o BM25 ({len(dict_entidades)} entidades)...")
     
     uris_ordenadas = []
     textos_corpus = []
@@ -68,7 +68,7 @@ def construir_e_salvar_bm25(dict_entidades, caminho_saida_bm25):
             uris_ordenadas.append(uri)
             textos_corpus.append(tokens)
             
-    print(f"🧠 Construindo estrutura matemática BM25Okapi...")
+    print("Construindo estrutura matematica BM25Okapi...")
     bm25_index = BM25Okapi(textos_corpus)
     
     # Empacotamos o índice E a ordem exata das URIs em um único pacote
@@ -78,12 +78,12 @@ def construir_e_salvar_bm25(dict_entidades, caminho_saida_bm25):
     }
     
     # Salva no disco usando compressão leve (rápido para ler/escrever)
-    print(f"💾 Salvando índice BM25 em: {caminho_saida_bm25}")
+    print(f"Salvando indice BM25 em: {caminho_saida_bm25}")
     pasta_saida = os.path.dirname(caminho_saida_bm25)
     if pasta_saida:
         os.makedirs(pasta_saida, exist_ok=True)
     joblib.dump(pacote_bm25, caminho_saida_bm25, compress=3)
-    print("✅ Índice BM25 salvo com sucesso!")
+    print("Indice BM25 salvo com sucesso!")
     
     return pacote_bm25
 
@@ -92,9 +92,9 @@ def carregar_indice_bm25(caminho_arquivo_bm25):
     Carrega o índice BM25 do disco em milissegundos.
     """
     if not os.path.exists(caminho_arquivo_bm25):
-        raise FileNotFoundError(f"❌ Índice BM25 não encontrado em: {caminho_arquivo_bm25}")
+        raise FileNotFoundError(f"Indice BM25 nao encontrado em: {caminho_arquivo_bm25}")
         
-    print(f"📂 Carregando índice BM25 de: {caminho_arquivo_bm25}...")
+    print(f"Carregando indice BM25 de: {caminho_arquivo_bm25}...")
     pacote = joblib.load(caminho_arquivo_bm25)
     return pacote["bm25_index"], pacote["uris_ordenadas"]
 
