@@ -19,7 +19,8 @@ Projeto experimental para investigar linkagem de entidades em perguntas sobre a 
 ## Avaliar um método
 
 ```powershell
-python scripts/avaliar_benchmark.py --dataset_path data/raw/lcquad-uris-test-purgado_local.json --dataset_module src.adapters.lcquad --method_module src.methods.falcon --run_name falcon_lcquad
+DBPEDIA_VERSION=2016_04 python scripts/avaliar_benchmark.py --dataset_path data/raw/dataset_validacao_ablacao.json --dataset_module src.adapters.lcquad --method_module src.methods.llm_hybrid_bm25 --r
+un_name lcquad_hybrid_bm25
 ```
 
 Para QALD-9, use:

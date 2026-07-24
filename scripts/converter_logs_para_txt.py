@@ -72,9 +72,10 @@ def processar_jsonl_para_txt(padrao_arquivos, caminho_dataset=None, dataset_modu
                     resposta_llm_1 = etapa_1.get("resposta_bruta_llm", "")
                     entidades_geradas = etapa_1.get("entidades_geradas", [])
                     
-                    etapa_2 = dados.get("etapa_2_faiss", {})
-                    candidatos = etapa_2.get("lista_candidatos_recuperados", [])
+                    etapa_2 = dados.get("etapa_2_faiss", dados.get("etapa_2_bm25", dados.get("etapa_2_hibrida", {})))
+                    candidatos = etapa_2.get("lista_candidatos_recuperados", etapa_2.get("lista_candidatos_faiss_e_bm25", []))
                     
+
                     etapa_3 = dados.get("etapa_3_filtragem", {})
                     uris_finais = etapa_3.get("uris_finais", [])
                     

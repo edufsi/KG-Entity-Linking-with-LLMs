@@ -6,7 +6,7 @@ import gc
 import torch
 import os
 from sentence_transformers import SentenceTransformer
-from config import BGE_MODEL_NAME
+from config_2016_10 import BGE_MODEL_NAME
 
 def construir_faiss_em_lotes(caminho_entrada, caminho_mapping, caminho_faiss, tamanho_lote=100000, batch_size=128):
     print(f"📂 1. Lendo os dados brutos de: {caminho_entrada}")
@@ -14,7 +14,7 @@ def construir_faiss_em_lotes(caminho_entrada, caminho_mapping, caminho_faiss, ta
         dados = json.load(f)
         
     uris = list(dados.keys())
-    textos = list(dados.values())
+    textos = [f"{v.get('name', '')}: {v.get('description', '')}" for v in dados.values()]
     total = len(uris)
     
     # 2. Salvar o mapping imediatamente (linha única)
@@ -38,6 +38,8 @@ def construir_faiss_em_lotes(caminho_entrada, caminho_mapping, caminho_faiss, ta
     print(f"\n🚀 4. Gerando embeddings em lotes seguros (Lotes de {tamanho_lote})...")
     inicio_tempo = time.time()
     
+    
+
     # Processa de 100k em 100k
     for i in range(0, total, tamanho_lote):
         fim = min(i + tamanho_lote, total)

@@ -1,18 +1,20 @@
-from pathlib import Path
+import os
+import importlib
 
+# 1. Lê a versão da variável de ambiente (usa "2016_10" como padrão se não for definida)
+versao_escolhida = os.environ.get("DBPEDIA_VERSION", "2016_10")
 
-ROOT_DIR = Path(__file__).resolve().parent
-DATA_DIR = ROOT_DIR / "data"
-RAW_DATA_DIR = DATA_DIR / "raw"
-CACHE_DIR = DATA_DIR / "cache"
-INDEX_DIR = DATA_DIR / "indexes"
-RESULTS_DIR = ROOT_DIR / "resultados"
+# 2. Monta o nome do arquivo que será importado (sem o .py)
+nome_do_modulo = f"config_{versao_escolhida}"
 
-DEFAULT_LLM_MODEL = "gemma3:12b"
-OLLAMA_URL = "http://localhost:11434/api/generate"
-BGE_MODEL_NAME = "BAAI/bge-base-en-v1.5"
+try:
+    # 3. Importa o módulo dinamicamente
+    config_module = importlib.import_module(nome_do_modulo)
+except ImportError:
+    raise ImportError(f"❌ Erro: O arquivo de configuração '{nome_do_modulo}.py' não foi encontrado.")
 
-DEFAULT_ENTITY_JSON = INDEX_DIR / "dbpedia_entities.json"
-DEFAULT_MAPPING_PATH = INDEX_DIR / "dbpedia_mapping.json"
-DEFAULT_FAISS_PATH = INDEX_DIR / "dbpedia_index.faiss"
-DEFAULT_BM25_PATH = INDEX_DIR / "dbpedia_index.bm25"
+# 4. A mágica: copia todas as variáveis (que não começam com '_') do módulo importado 
+# para o namespace global deste arquivo config.py
+globals().update({k: v for k, v in vars(config_module).items() if not k.startswith('_')})
+
+print(f"⚙️ Configuração carregada para a versão: {versao_escolhida.replace('_', '-')}")

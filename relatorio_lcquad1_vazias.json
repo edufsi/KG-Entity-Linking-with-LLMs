@@ -1,0 +1,506 @@
+[
+  {
+    "id": "987",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Peter_Piper_Pizza> <http://dbpedia.org/ontology/industry> <http://dbpedia.org/resource/Pizza> }"
+  },
+  {
+    "id": "3495",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/William_H._Blanchard> <http://dbpedia.org/property/placeofburial> <http://dbpedia.org/resource/Colorado> }"
+  },
+  {
+    "id": "4579",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Blue_Lagoon_Island> <http://dbpedia.org/ontology/archipelago> <http://dbpedia.org/resource/The_Bahamas> }"
+  },
+  {
+    "id": "2608",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/New_Way_(Israel)> <http://dbpedia.org/ontology/mergedIntoParty> <http://dbpedia.org/resource/One_Israel> }"
+  },
+  {
+    "id": "3701",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/USS_Marmora_(IX-189)> <http://dbpedia.org/property/shipBuilder> <http://dbpedia.org/resource/Seattle> }"
+  },
+  {
+    "id": "147",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Albania> <http://dbpedia.org/property/largestCity> <http://dbpedia.org/resource/Tirana> }"
+  },
+  {
+    "id": "62",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Ombla> <http://dbpedia.org/ontology/sourceMountain> <http://dbpedia.org/resource/Croatia> }"
+  },
+  {
+    "id": "24",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Sunrise_(How_I_Met_Your_Mother)> <http://dbpedia.org/property/guests> <http://dbpedia.org/resource/Tim_Gunn> }"
+  },
+  {
+    "id": "3208",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Don't_Bring_Me_Down> <http://dbpedia.org/property/recorded> <http://dbpedia.org/resource/West_Germany> }"
+  },
+  {
+    "id": "4021",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Henry_David_Thoreau> <http://dbpedia.org/property/mainInterests> <http://dbpedia.org/resource/Politics> }"
+  },
+  {
+    "id": "2935",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Ontario_International_Airport> <http://dbpedia.org/property/cityServed> <http://dbpedia.org/resource/Inland_Empire> }"
+  },
+  {
+    "id": "3531",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Iran> <http://dbpedia.org/property/languages> <http://dbpedia.org/resource/Semnani_languages> }"
+  },
+  {
+    "id": "4795",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Mount_Hoffmann> <http://dbpedia.org/ontology/firstAscentPerson> <http://dbpedia.org/resource/John_Muir> }"
+  },
+  {
+    "id": "2674",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/United_States_House_of_Representatives_elections_in_Ohio,_2010> <http://dbpedia.org/property/incumbent> <http://dbpedia.org/resource/John_Boehner> }"
+  },
+  {
+    "id": "477",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Hyundai_Lavita> <http://dbpedia.org/ontology/assembly> <http://dbpedia.org/resource/Malaysia> }"
+  },
+  {
+    "id": "3110",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Hyundai_Lavita> <http://dbpedia.org/property/assembly> <http://dbpedia.org/resource/Ulsan> }"
+  },
+  {
+    "id": "4033",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Fa'a'ā_International_Airport> <http://dbpedia.org/property/cityServed> <http://dbpedia.org/resource/Tahiti> }"
+  },
+  {
+    "id": "2026",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/United_Kingdom> <http://dbpedia.org/property/nationalAnthem> <http://dbpedia.org/resource/God_Save_the_Queen> }"
+  },
+  {
+    "id": "1828",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Christina_Crawford_(wrestler)> <http://dbpedia.org/property/trainer> <http://dbpedia.org/resource/Booker_T_(wrestler)> }"
+  },
+  {
+    "id": "2595",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Morrissey> <http://dbpedia.org/ontology/associatedBand> <http://dbpedia.org/resource/The_Smiths> }"
+  },
+  {
+    "id": "3517",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/True_Grit_(novel)> <http://dbpedia.org/ontology/literaryGenre> <http://dbpedia.org/resource/Western_(genre)> }"
+  },
+  {
+    "id": "1493",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Lorenzo_de'_Medici> <http://dbpedia.org/property/mother> <http://dbpedia.org/resource/Lucrezia_Tornabuoni> }"
+  },
+  {
+    "id": "2261",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Umkhonto_we_Sizwe> <http://dbpedia.org/property/notableCommanders> <http://dbpedia.org/resource/Nelson_Mandela> }"
+  },
+  {
+    "id": "4156",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Julia_Gillard> <http://dbpedia.org/ontology/primeMinister> <http://dbpedia.org/resource/Kevin_Rudd> }"
+  },
+  {
+    "id": "4042",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Jordan_River> <http://dbpedia.org/ontology/leftTributary> <http://dbpedia.org/resource/Dan_River_(Middle_East)> }"
+  },
+  {
+    "id": "2017",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Ethiopia> <http://dbpedia.org/ontology/officialLanguage> <http://dbpedia.org/resource/Amharic> }"
+  },
+  {
+    "id": "3981",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Love_Hurts> <http://dbpedia.org/property/album> <http://dbpedia.org/resource/Short_Cut_Draw_Blood> }"
+  },
+  {
+    "id": "2165",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/The_Buddha_and_His_Dhamma> <http://dbpedia.org/ontology/literaryGenre> <http://dbpedia.org/resource/Buddhism> }"
+  },
+  {
+    "id": "1574",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Jevan_Snead> <http://dbpedia.org/property/position> <http://dbpedia.org/resource/Quarterback> }"
+  },
+  {
+    "id": "716",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Cascade_Airways> <http://dbpedia.org/ontology/hubAirport> <http://dbpedia.org/resource/Seattle> }"
+  },
+  {
+    "id": "2756",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Noko> <http://dbpedia.org/ontology/associatedBand> <http://dbpedia.org/resource/James_Maker> }"
+  },
+  {
+    "id": "2000",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Jonas_Brothers> <http://dbpedia.org/property/pastMembers> <http://dbpedia.org/resource/Nick_Jonas> }"
+  },
+  {
+    "id": "1824",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Jim_Harbaugh> <http://dbpedia.org/property/currentteam> <http://dbpedia.org/resource/Michigan_Wolverines> }"
+  },
+  {
+    "id": "255",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/U.S._Route_281> <http://dbpedia.org/property/junction> <http://dbpedia.org/resource/San_Antonio> }"
+  },
+  {
+    "id": "1581",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/U.N.I.T.Y.> <http://dbpedia.org/ontology/musicalArtist> <http://dbpedia.org/resource/Queen_Latifah> }"
+  },
+  {
+    "id": "2508",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/The_Road_Ahead_(Bill_Gates_book)> <http://dbpedia.org/ontology/coverArtist> <http://dbpedia.org/resource/Annie_Leibovitz> }"
+  },
+  {
+    "id": "2745",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Marv_McFadden> <http://dbpedia.org/property/pastteams> <http://dbpedia.org/resource/Pittsburgh_Steelers> }"
+  },
+  {
+    "id": "4486",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Tennis_at_the_2012_Summer_Olympics_–_Women's_singles> <http://dbpedia.org/ontology/silverMedalist> <http://dbpedia.org/resource/Maria_Sharapova> }"
+  },
+  {
+    "id": "3709",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/James_Chadwick> <http://dbpedia.org/ontology/doctoralStudent> <http://dbpedia.org/resource/Charles_Drummond_Ellis> }"
+  },
+  {
+    "id": "510",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Saint_Lawrence_River> <http://dbpedia.org/ontology/sourceMountain> <http://dbpedia.org/resource/Kingston,_Ontario> }"
+  },
+  {
+    "id": "499",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Toronto_Maple_Leafs> <http://dbpedia.org/property/headCoach> <http://dbpedia.org/resource/Mike_Babcock> }"
+  },
+  {
+    "id": "2681",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "SELECT DISTINCT ?uri WHERE {?uri <http://dbpedia.org/ontology/mouthMountain> <http://dbpedia.org/resource/St._Louis> . ?uri <http://dbpedia.org/ontology/rightTributary> <http://dbpedia.org/resource/Madison_River>  . ?uri <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/University>}"
+  },
+  {
+    "id": "1156",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/6-18-67> <http://dbpedia.org/property/cinematography> <http://dbpedia.org/resource/George_Lucas> }"
+  },
+  {
+    "id": "2616",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Cathedral_Peak_(California)> <http://dbpedia.org/ontology/firstAscentPerson> <http://dbpedia.org/resource/John_Muir> }"
+  },
+  {
+    "id": "143",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/The_Broken_Code> <http://dbpedia.org/property/guests> <http://dbpedia.org/resource/Tim_Gunn> }"
+  },
+  {
+    "id": "3146",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/The_Smiths> <http://dbpedia.org/ontology/formerBandMember> <http://dbpedia.org/resource/Morrissey> }"
+  },
+  {
+    "id": "1516",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Phillippe_Cabot> <http://dbpedia.org/ontology/university> <http://dbpedia.org/resource/Columbia_University> }"
+  },
+  {
+    "id": "4000",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/American_Psycho> <http://dbpedia.org/property/coverArtist> <http://dbpedia.org/resource/Marshall_Arisman> }"
+  },
+  {
+    "id": "4592",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Egyptian_Arabic> <http://dbpedia.org/ontology/languageFamily> <http://dbpedia.org/resource/Central_Semitic_languages> }"
+  },
+  {
+    "id": "2816",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Francisco_Pizarro> <http://dbpedia.org/ontology/monarch> <http://dbpedia.org/resource/Charles_V,_Holy_Roman_Emperor> }"
+  },
+  {
+    "id": "3672",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Million_Dollar_Traders> <http://dbpedia.org/ontology/narrator> <http://dbpedia.org/resource/Andrew_Lincoln> }"
+  },
+  {
+    "id": "4146",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Hyundai_Lavita> <http://dbpedia.org/ontology/assembly> <http://dbpedia.org/resource/Kulim> }"
+  },
+  {
+    "id": "2774",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/West_Tilbury> <http://dbpedia.org/ontology/ceremonialCounty> <http://dbpedia.org/resource/Essex> }"
+  },
+  {
+    "id": "2950",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Mauritius> <http://dbpedia.org/property/governmentType> <http://dbpedia.org/resource/Parliamentary_republic> }"
+  },
+  {
+    "id": "3175",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Jerry_Rice> <http://dbpedia.org/property/highSchool> <http://dbpedia.org/resource/Oktoc,_Mississippi> }"
+  },
+  {
+    "id": "4057",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/North_Caucasian_Emirate> <http://dbpedia.org/ontology/governmentType> <http://dbpedia.org/resource/Islam> }"
+  },
+  {
+    "id": "2300",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Fox> <http://dbpedia.org/ontology/phylum> <http://dbpedia.org/resource/Chordate> }"
+  },
+  {
+    "id": "4780",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Continental_Artillery_Regiment> <http://dbpedia.org/ontology/notableCommander> <http://dbpedia.org/resource/Henry_Knox> }"
+  },
+  {
+    "id": "4276",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Baker's_Dozen_Donuts> <http://dbpedia.org/ontology/industry> <http://dbpedia.org/resource/Coffee> }"
+  },
+  {
+    "id": "16",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Stanislav_Morozov> <http://dbpedia.org/ontology/formerCoach> <http://dbpedia.org/resource/Nikolai_Morozov_(figure_skater)> }"
+  },
+  {
+    "id": "3120",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Alexandre_Tichonov> <http://dbpedia.org/property/university> <http://dbpedia.org/resource/Moscow> }"
+  },
+  {
+    "id": "3067",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Timothy_Morton> <http://dbpedia.org/property/mainInterests> <http://dbpedia.org/resource/Buddhism> }"
+  },
+  {
+    "id": "4199",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Monroe_station_(CTA_Blue_Line)> <http://dbpedia.org/property/owned> <http://dbpedia.org/resource/Chicago> }"
+  },
+  {
+    "id": "3191",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Andy_Warhol> <http://dbpedia.org/property/movement> <http://dbpedia.org/resource/Pop_art> }"
+  },
+  {
+    "id": "2049",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/The_Times_They_Are_a-Changin'_(musical)> <http://dbpedia.org/property/lyrics> <http://dbpedia.org/resource/Bob_Dylan> }"
+  },
+  {
+    "id": "4992",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Nick_Diaz> <http://dbpedia.org/ontology/trainer> <http://dbpedia.org/resource/Brazilian_jiu-jitsu> }"
+  },
+  {
+    "id": "1369",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Geneva> <http://dbpedia.org/property/neighboringMunicipalities> <http://dbpedia.org/resource/Cologny> }"
+  },
+  {
+    "id": "3272",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Raymond_Picard> <http://dbpedia.org/property/birthplace> <http://dbpedia.org/resource/Paris> }"
+  },
+  {
+    "id": "3582",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/1999–2000_Watford_F.C._season> <http://dbpedia.org/ontology/chairman> <http://dbpedia.org/resource/Elton_John> }"
+  },
+  {
+    "id": "766",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Metallica> <http://dbpedia.org/property/pastMembers> <http://dbpedia.org/resource/Cliff_Burton> }"
+  },
+  {
+    "id": "3696",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/StandBy_Records> <http://dbpedia.org/ontology/distributingLabel> <http://dbpedia.org/resource/Sony> }"
+  },
+  {
+    "id": "1853",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Emma_Frost> <http://dbpedia.org/property/creators> <http://dbpedia.org/resource/John_Byrne_(comics)> }"
+  },
+  {
+    "id": "3763",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Army_Group_Oberrhein_(Germany)> <http://dbpedia.org/property/notableCommanders> <http://dbpedia.org/resource/Heinrich_Himmler> }"
+  },
+  {
+    "id": "3242",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Greasy_Pop_Records> <http://dbpedia.org/ontology/distributingLabel> <http://dbpedia.org/resource/Festival_Records> }"
+  },
+  {
+    "id": "4191",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Sloth> <http://dbpedia.org/property/phylum> <http://dbpedia.org/resource/Chordate> }"
+  },
+  {
+    "id": "3104",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Albert_P._Clark> <http://dbpedia.org/property/placeofburial> <http://dbpedia.org/resource/Colorado> }"
+  },
+  {
+    "id": "4551",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/South_Island> <http://dbpedia.org/ontology/largestCity> <http://dbpedia.org/resource/Christchurch> }"
+  },
+  {
+    "id": "4798",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/AMC_Gremlin> <http://dbpedia.org/property/engine> <http://dbpedia.org/resource/Volkswagen> }"
+  },
+  {
+    "id": "2888",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Paris> <http://dbpedia.org/ontology/mayor> <http://dbpedia.org/resource/Anne_Hidalgo> }"
+  },
+  {
+    "id": "3890",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Vadodara_Junction_railway_station> <http://dbpedia.org/ontology/owningOrganisation> <http://dbpedia.org/resource/Ministry_of_Railways_(India)> }"
+  },
+  {
+    "id": "4658",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Sovereign_Military_Order_of_Malta> <http://dbpedia.org/ontology/officialLanguage> <http://dbpedia.org/resource/Latin> }"
+  },
+  {
+    "id": "1806",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Ford_Kansas_City_Assembly_Plant> <http://dbpedia.org/ontology/owningOrganisation> <http://dbpedia.org/resource/Ford_Motor_Company> }"
+  },
+  {
+    "id": "4843",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/Tales_of_Suspense> <http://dbpedia.org/property/writers> <http://dbpedia.org/resource/Stan_Lee> }"
+  },
+  {
+    "id": "3385",
+    "motivo": "Vazia",
+    "uris_fantasma": [],
+    "query": "ASK WHERE { <http://dbpedia.org/resource/United_States_Navy> <http://dbpedia.org/property/commandStructure> <http://dbpedia.org/resource/United_States_Department_of_Defense> }"
+  }
+]

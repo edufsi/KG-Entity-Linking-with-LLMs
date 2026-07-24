@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import requests
 
-from config import (
+from config_2016_10 import (
     BGE_MODEL_NAME,
     DEFAULT_ENTITY_JSON,
     DEFAULT_FAISS_PATH,

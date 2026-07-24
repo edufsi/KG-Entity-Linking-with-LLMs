@@ -1,4 +1,4 @@
-from src.methods import _dbo_variants as base
+from src.methods import dbo_variants as base
 
 
 def describe_myself():

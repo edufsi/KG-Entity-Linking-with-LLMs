@@ -3,7 +3,7 @@ import csv
 import os
 import re
 
-from recuperador_entidades import RecuperadorEntidades
+from legacy.data_prep.recuperador_entidades import RecuperadorEntidades
 #from recuperador_relacoes_faiss import RecuperadorRelacoesFAISS
 
 recuperador = RecuperadorEntidades("lcquad-uris-unificado-purgado_local.json")

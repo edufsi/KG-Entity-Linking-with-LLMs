@@ -1,0 +1,1358 @@
+{
+  "total_perguntas": 2000,
+  "cobertura_total_perguntas": 752,
+  "uris_avaliadas": 6482,
+  "uris_encontradas_no_indice": 4958,
+  "falhas_para_resgatar": [
+    {
+      "id": "1701",
+      "uri": "dbp:architect",
+      "question": "Which architect of Marine Corps Air Station Kaneohe Bay was also tenant of New Sanno hotel /'"
+    },
+    {
+      "id": "3293",
+      "uri": "dbp:international",
+      "question": "Which sects people are part of local political parties which fall under the International Muslim Brotherhood?"
+    },
+    {
+      "id": "2161",
+      "uri": "dbp:developer",
+      "question": "List common systems are developed by of the Google Videos and written by of the Google Web Toolkit ?"
+    },
+    {
+      "id": "2549",
+      "uri": "dbp:artist",
+      "question": "Name the artist who made Dream Dancing and is often associated with Joe Pass?"
+    },
+    {
+      "id": "193",
+      "uri": "dbp:deputy",
+      "question": "Who is the office holder with deputies as Neil Brown and Andrew Peacock?"
+    },
+    {
+      "id": "193",
+      "uri": "dbr:Andrew_Peacock",
+      "question": "Who is the office holder with deputies as Neil Brown and Andrew Peacock?"
+    },
+    {
+      "id": "3057",
+      "uri": "dbp:nationalOrigin",
+      "question": "Where did these popular aeroplanes - Focke Wulf 260 and Start+Flug H 101 originate?"
+    },
+    {
+      "id": "3246",
+      "uri": "dbp:producer",
+      "question": "Which television show 's producer is Stephen E. Ambrose and written by Erik Jendresen?"
+    },
+    {
+      "id": "3246",
+      "uri": "dbp:writer",
+      "question": "Which television show 's producer is Stephen E. Ambrose and written by Erik Jendresen?"
+    },
+    {
+      "id": "4702",
+      "uri": "dbp:battles",
+      "question": "How many other battles have the military person fought whose one of the battles is World War II ?"
+    },
+    {
+      "id": "3495",
+      "uri": "dbp:placeofburial",
+      "question": "Is William H Blanchard buried in Colorado?"
+    },
+    {
+      "id": "3215",
+      "uri": "dbp:genre",
+      "question": "Which cport of Vishwajyot High School is also the genere of Battle chess "
+    },
+    {
+      "id": "4938",
+      "uri": "dbp:mission",
+      "question": "Who was in the missions of Apollo 11 and Gemini 8?"
+    },
+    {
+      "id": "4448",
+      "uri": "dbp:location",
+      "question": "Where can one find the Dzogchen Ponolop Rinpoche?"
+    },
+    {
+      "id": "2332",
+      "uri": "dbp:operator",
+      "question": "Who is the stockholder of the road tunnels operated by the Massachusetts Department of Transportation?"
+    },
+    {
+      "id": "2332",
+      "uri": "dbp:owner",
+      "question": "Who is the stockholder of the road tunnels operated by the Massachusetts Department of Transportation?"
+    },
+    {
+      "id": "2717",
+      "uri": "dbp:awards",
+      "question": "What are the awards won by the film director of Saraband ?"
+    },
+    {
+      "id": "4383",
+      "uri": "dbp:branch",
+      "question": "What is the military branch of the William French Smith which is also the branch of Pierre R. Graham ?"
+    },
+    {
+      "id": "989",
+      "uri": "dbp:founder",
+      "question": "What is the religion of the person who founded the Emel magazine?"
+    },
+    {
+      "id": "3212",
+      "uri": "dbp:managerclubs",
+      "question": "Give the name of the  managers of England national under-20 football team and England national under-21 football team?"
+    },
+    {
+      "id": "1759",
+      "uri": "dbp:cities",
+      "question": "How many cities are around the sea in which the the fig tree bay meets?"
+    },
+    {
+      "id": "326",
+      "uri": "dbp:distributor",
+      "question": "Name the movies distributed by RKO Pictures and has music composer as Bernard Herrmann?"
+    },
+    {
+      "id": "1724",
+      "uri": "dbp:birthPlace",
+      "question": "Where are jockeys in Dubai World Cup from?"
+    },
+    {
+      "id": "2523",
+      "uri": "dbp:headquarters",
+      "question": "To which places do the flights go by airlines headquartered in the UK?"
+    },
+    {
+      "id": "2523",
+      "uri": "dbp:destinations",
+      "question": "To which places do the flights go by airlines headquartered in the UK?"
+    },
+    {
+      "id": "3701",
+      "uri": "dbp:shipBuilder",
+      "question": "Is Seattle the Ship builder of USS Marmora (IX-189)?"
+    },
+    {
+      "id": "147",
+      "uri": "dbp:largestCity",
+      "question": "Is Tirana the largest city of Albania?"
+    },
+    {
+      "id": "688",
+      "uri": "dbp:locationCity",
+      "question": "In which cities can the beverage related to Barq's be found?"
+    },
+    {
+      "id": "1107",
+      "uri": "dbp:education",
+      "question": "Count everyone who studied at an institute which are in Suburbs?"
+    },
+    {
+      "id": "848",
+      "uri": "dbp:debutteam",
+      "question": "Where did Whitney Wistert debut?"
+    },
+    {
+      "id": "966",
+      "uri": "dbp:majorShrine",
+      "question": "What is the major shrine of the monarchs whose successor is Dragimir of Travunia and Zachlumia?"
+    },
+    {
+      "id": "4727",
+      "uri": "dbp:channel",
+      "question": "How many television shows have  Fox Broadcasting Company as their channel?"
+    },
+    {
+      "id": "1492",
+      "uri": "dbp:mouthLocation",
+      "question": "What is the river whose mouth locations are Arctic Ocean and Laptev Sea?"
+    },
+    {
+      "id": "3953",
+      "uri": "dbp:primeminister",
+      "question": "What are some wars fought when Chung Il Kwon as the country's prime minister?"
+    },
+    {
+      "id": "2203",
+      "uri": "dbp:placeOfDeath",
+      "question": "Where was the person born who died in Bryn Mawr Hospital?"
+    },
+    {
+      "id": "2203",
+      "uri": "dbp:placeOfBirth",
+      "question": "Where was the person born who died in Bryn Mawr Hospital?"
+    },
+    {
+      "id": "2713",
+      "uri": "dbp:religiousAffiliation",
+      "question": "What is the faith of the Ajith Perera and religious affiliation of the Neungin High School?"
+    },
+    {
+      "id": "661",
+      "uri": "dbp:role",
+      "question": "Who was in military unit which played the role of Air interdiction?"
+    },
+    {
+      "id": "1002",
+      "uri": "dbp:currentMembers",
+      "question": "Who are the current members of Insects vs Robots?"
+    },
+    {
+      "id": "62",
+      "uri": "dbr:Croatia",
+      "question": "Is Ombla originate in Croatia?"
+    },
+    {
+      "id": "4706",
+      "uri": "dbp:nationalteam",
+      "question": "Name the nationalteam of Trn Vit Hng ?"
+    },
+    {
+      "id": "24",
+      "uri": "dbp:guests",
+      "question": "Did Timm Gunn guest in Sunrise (HIMYM)?"
+    },
+    {
+      "id": "762",
+      "uri": "dbp:nearestCity",
+      "question": "What cities are nearer to Fuountain Lake Farm?"
+    },
+    {
+      "id": "875",
+      "uri": "dbp:characters",
+      "question": "Who are the characters of Batman Live?"
+    },
+    {
+      "id": "4742",
+      "uri": "dbp:training",
+      "question": "Which artists trained in San Francisco Art Institute?"
+    },
+    {
+      "id": "2687",
+      "uri": "dbr:Aureus",
+      "question": "Name the country with currency as Aureus ?"
+    },
+    {
+      "id": "2394",
+      "uri": "dbp:network",
+      "question": "How many shows belong to the network one of whose sister station is Cartoonite?"
+    },
+    {
+      "id": "4124",
+      "uri": "dbp:associatedActs",
+      "question": "List the associates of bands which have a label by Motown ?"
+    },
+    {
+      "id": "4564",
+      "uri": "dbr:Emil_Dean_Zoghby",
+      "question": "Who wrote the musical whose composer is Emil Dean Zoghby?"
+    },
+    {
+      "id": "4370",
+      "uri": "dbp:relatives",
+      "question": "Who is  related to Kelly Osbourne & Ozzy Osbourne?"
+    },
+    {
+      "id": "4569",
+      "uri": "dbp:leaderTitle",
+      "question": "What are the houses of the legislature where the leader is called Pullaiahgaripalli ?"
+    },
+    {
+      "id": "4569",
+      "uri": "dbp:houses",
+      "question": "What are the houses of the legislature where the leader is called Pullaiahgaripalli ?"
+    },
+    {
+      "id": "536",
+      "uri": "dbp:recorded",
+      "question": "Which serving railway line of the Daund Junction railway station was also the place where 99 (2009 film) was recorded ?"
+    },
+    {
+      "id": "2291",
+      "uri": "dbp:ethnicity",
+      "question": "List the ethnicity of Riley Reid?"
+    },
+    {
+      "id": "4665",
+      "uri": "dbp:company",
+      "question": "Which shows are from a company whose subsidiary is Viacom Productions?"
+    },
+    {
+      "id": "3737",
+      "uri": "dbp:architecturalStyle",
+      "question": "How many religions are followed by the group whose architectural style can be seen on Sanggar Agung?"
+    },
+    {
+      "id": "4728",
+      "uri": "dbp:programmingLanguage",
+      "question": "How many things are written in C++?"
+    },
+    {
+      "id": "2360",
+      "uri": "dbp:garrison",
+      "question": "Name the garrison of the Western Naval Command and line of the Vadodara Junction railway station ?"
+    },
+    {
+      "id": "2360",
+      "uri": "dbp:line",
+      "question": "Name the garrison of the Western Naval Command and line of the Vadodara Junction railway station ?"
+    },
+    {
+      "id": "3507",
+      "uri": "dbp:currentclub",
+      "question": "Who are the shareholder of the soccer club for whom Steve Holland plays?"
+    },
+    {
+      "id": "201",
+      "uri": "dbp:stadium",
+      "question": "Which city located on Mediterranean Sea is also the stadium of Panionios G.S.S. season ?"
+    },
+    {
+      "id": "3016",
+      "uri": "dbp:party",
+      "question": "How many ideologies do the political party of Boonchu Rojanastien hold?"
+    },
+    {
+      "id": "3502",
+      "uri": "dbp:hubs",
+      "question": "What are the hubs of PLUS Helicopter Services, a highway helicopter unit of PLUS Expressways?"
+    },
+    {
+      "id": "2708",
+      "uri": "dbp:music",
+      "question": "Name the movies for which music was given by  Geoffrey Burgon and distributed by  Cinema International Corporation?"
+    },
+    {
+      "id": "4021",
+      "uri": "dbp:mainInterests",
+      "question": "Is Henry David Thoreau interested in Politics?"
+    },
+    {
+      "id": "1854",
+      "uri": "dbp:keyPeople",
+      "question": "Among the companies who has product named Chinook who has a key person as Dennis Muilenburg ?"
+    },
+    {
+      "id": "1854",
+      "uri": "dbp:products",
+      "question": "Among the companies who has product named Chinook who has a key person as Dennis Muilenburg ?"
+    },
+    {
+      "id": "1645",
+      "uri": "dbp:license",
+      "question": "Which license provider of MSX basic is also the designer of Language Integrated Query ?"
+    },
+    {
+      "id": "3476",
+      "uri": "dbp:type",
+      "question": "Who are the astronauts associated with NASA?"
+    },
+    {
+      "id": "1792",
+      "uri": "dbp:partner",
+      "question": "Who is the partner of Rob Patterson?"
+    },
+    {
+      "id": "3797",
+      "uri": "dbp:city",
+      "question": "How many politicians are there from the city of Ganges?"
+    },
+    {
+      "id": "3368",
+      "uri": "dbp:tenants",
+      "question": "To which american football teams does the Heinz Field serve as home stadium?"
+    },
+    {
+      "id": "3533",
+      "uri": "dbp:screenplay",
+      "question": "Which movies's screenplay is written by Akiva Goldsman"
+    },
+    {
+      "id": "126",
+      "uri": "dbp:voices",
+      "question": "Which television show's developer is Brian Graden and voices to the character is by Isaac Hayes?"
+    },
+    {
+      "id": "2935",
+      "uri": "dbp:cityServed",
+      "question": "Does the Ontario International Airport serve the Inland Empire?"
+    },
+    {
+      "id": "3531",
+      "uri": "dbp:languages",
+      "question": "Is semnani one of the languages spoken in Iran?"
+    },
+    {
+      "id": "2730",
+      "uri": "dbp:nickname",
+      "question": "What is the nickname of the home stadium of Angels Toru?"
+    },
+    {
+      "id": "984",
+      "uri": "dbp:doctoralStudents",
+      "question": "List all the doctoral student of the scientist who has advised john Bowlby ?"
+    },
+    {
+      "id": "2349",
+      "uri": "dbp:purpose",
+      "question": "What is the organisation whose purposes are Environmentalism and Peace?"
+    },
+    {
+      "id": "345",
+      "uri": "dbp:name",
+      "question": "Count the number of sports team members  which have player named Matt Williams ?"
+    },
+    {
+      "id": "345",
+      "uri": "dbr:Matt_Williams_(New_Zealand_footballer)",
+      "question": "Count the number of sports team members  which have player named Matt Williams ?"
+    },
+    {
+      "id": "3205",
+      "uri": "dbp:religion",
+      "question": "What religions do diplomats typically follow?"
+    },
+    {
+      "id": "3325",
+      "uri": "dbp:workInstitutions",
+      "question": "Which city is known for the people working in the western penn hospital?"
+    },
+    {
+      "id": "4106",
+      "uri": "dbp:country",
+      "question": "In which country does the publishing house exist which was cofounded by Panos Loannides?"
+    },
+    {
+      "id": "2116",
+      "uri": "dbp:firstTeam",
+      "question": "Name the team which is owned by Dafenham wind turbines and stood first in 1967 mexican Grand Prix ?"
+    },
+    {
+      "id": "2674",
+      "uri": "dbp:incumbent",
+      "question": "Was John Boehner the winner of the US House of Representatives elections in Ohio in 2010?"
+    },
+    {
+      "id": "2674",
+      "uri": "dbr:John_Boehner",
+      "question": "Was John Boehner the winner of the US House of Representatives elections in Ohio in 2010?"
+    },
+    {
+      "id": "2891",
+      "uri": "dbp:founded",
+      "question": "In which city of Pittsburg Steelers was the Congress of Inductrial Organization founded ?"
+    },
+    {
+      "id": "4149",
+      "uri": "dbp:outflow",
+      "question": "Name the sea into which Danish Straits flows and has Kaliningrad as one of the city on the shore ?"
+    },
+    {
+      "id": "1857",
+      "uri": "dbp:region",
+      "question": "Miluk and Cayuse are still spoken in which part of the world?"
+    },
+    {
+      "id": "2645",
+      "uri": "dbp:governor",
+      "question": "Which governer of Winston bryant is also the president of Carl Stokes ?"
+    },
+    {
+      "id": "2645",
+      "uri": "dbp:president",
+      "question": "Which governer of Winston bryant is also the president of Carl Stokes ?"
+    },
+    {
+      "id": "2243",
+      "uri": "dbp:athletics",
+      "question": "List the sports of PATTS College of Aeronautics which are of interest of Jon Speelman ?"
+    },
+    {
+      "id": "2336",
+      "uri": "dbp:coach",
+      "question": "What is the home stadium of the club coached by Justine Omojong?"
+    },
+    {
+      "id": "2336",
+      "uri": "dbr:Justine_Omojong",
+      "question": "What is the home stadium of the club coached by Justine Omojong?"
+    },
+    {
+      "id": "2336",
+      "uri": "dbp:homeStadium",
+      "question": "What is the home stadium of the club coached by Justine Omojong?"
+    },
+    {
+      "id": "950",
+      "uri": "dbp:related",
+      "question": "Which are the predecessors of the cars which are similar to the Oldsmobile 88?"
+    },
+    {
+      "id": "3068",
+      "uri": "dbp:spouse",
+      "question": "Name a queen whose parent is Ptolemy XII Auletes and consort is Ptolemy XIII Theos Philopator?"
+    },
+    {
+      "id": "1120",
+      "uri": "dbp:themeMusicComposer",
+      "question": "Which show's theme music was composed by Primus and voiced by Isaac Hayes?"
+    },
+    {
+      "id": "2597",
+      "uri": "dbp:chancellor",
+      "question": "Who is the chancellor of the university whose campus is in Woodlane, New Jersey ?"
+    },
+    {
+      "id": "4818",
+      "uri": "dbp:affiliation",
+      "question": "Whose mayors are affiliated with Christen-Democratisch en Vlaams?"
+    },
+    {
+      "id": "1970",
+      "uri": "dbp:citizenship",
+      "question": "What is the common nationality of Viveka Babajee anad Ronny Vencatachellum ?"
+    },
+    {
+      "id": "3110",
+      "uri": "dbp:assembly",
+      "question": "Is the Hyundai Lavita assembled in Ulsan?"
+    },
+    {
+      "id": "4018",
+      "uri": "dbp:leader",
+      "question": "Which party won the elections when Y.S. Rajasekhara Reddy was in power?"
+    },
+    {
+      "id": "3687",
+      "uri": "dbp:notableCommanders",
+      "question": "What are the notable commanders of the army  whose one of the notable commanders is Paul Hausser?"
+    },
+    {
+      "id": "2192",
+      "uri": "dbr:Indira_Gandhi",
+      "question": "What is the political party of Arun Chandra Guha and Indira Gandhi?"
+    },
+    {
+      "id": "2712",
+      "uri": "dbp:origin",
+      "question": "To which country is Svetlana Navasardyan from?"
+    },
+    {
+      "id": "2343",
+      "uri": "dbp:label",
+      "question": "Who is the owner of the website which has the label Seed Eight ?"
+    },
+    {
+      "id": "2898",
+      "uri": "dbp:currency",
+      "question": "What currencies are used in the country whose capital is Podgorica?"
+    },
+    {
+      "id": "872",
+      "uri": "dbp:composer",
+      "question": "Which composer of Motorpsycho Nitemare has also composed The time are A-Changing ?"
+    },
+    {
+      "id": "3850",
+      "uri": "dbp:sourceLocation",
+      "question": "What river is it whose source is Dowra?"
+    },
+    {
+      "id": "2560",
+      "uri": "dbp:almaMater",
+      "question": "What religion do the politicians follow, who graduated from the Yokkohama Nationaal University?"
+    },
+    {
+      "id": "4896",
+      "uri": "dbp:narrated",
+      "question": "Who is the narrator of The Incredible Hulk , 1982 TV series ?"
+    },
+    {
+      "id": "1908",
+      "uri": "dbp:area",
+      "question": "What is the area of the Tar Heel Sports Network which is  official residence of the Michael Nichols (photographer) ?"
+    },
+    {
+      "id": "4332",
+      "uri": "dbp:neighboringMunicipalities",
+      "question": "Cologny and Lancy are the neighboring municipalities of which place ?"
+    },
+    {
+      "id": "4379",
+      "uri": "dbp:museum",
+      "question": "How many artists have their works in the Sao Paolo Museum of Art?"
+    },
+    {
+      "id": "1118",
+      "uri": "dbp:membership",
+      "question": "Give me the total number of membership of the organisations which have memebers as  Azerbaijan?"
+    },
+    {
+      "id": "4864",
+      "uri": "dbp:creators",
+      "question": "Which comic characters were created by Paul Dini?"
+    },
+    {
+      "id": "320",
+      "uri": "dbp:governingBody",
+      "question": "What are some companies which are founded in Dallas Jurisdiction?"
+    },
+    {
+      "id": "1673",
+      "uri": "dbp:restingplace",
+      "question": "What is the city of the Maine School of Science and Mathematics is also the resting place of Charles A. Boutelle ?"
+    },
+    {
+      "id": "260",
+      "uri": "dbp:placeOfBurial",
+      "question": "Give me a count of royalties buried in Rome ?"
+    },
+    {
+      "id": "4417",
+      "uri": "dbp:title",
+      "question": "In how many places are Marjas found?"
+    },
+    {
+      "id": "4417",
+      "uri": "dbo:Location",
+      "question": "In how many places are Marjas found?"
+    },
+    {
+      "id": "2039",
+      "uri": "dbp:ground",
+      "question": "List the soccer players whose current team has the ground Stoke-on-Trent."
+    },
+    {
+      "id": "2026",
+      "uri": "dbp:nationalAnthem",
+      "question": "Is God Save the Queen the national anthem of United Kingdom?"
+    },
+    {
+      "id": "1917",
+      "uri": "dbp:language",
+      "question": "List few Swedish language movies ?"
+    },
+    {
+      "id": "4208",
+      "uri": "dbp:leaderName",
+      "question": "Whose shrines are in a place governed by Justin Trudeau?"
+    },
+    {
+      "id": "224",
+      "uri": "dbp:pastMembers",
+      "question": "What are the academic interests of the past members of Senser?"
+    },
+    {
+      "id": "1141",
+      "uri": "dbp:successor",
+      "question": "Where was the successor of Hank Brown born?"
+    },
+    {
+      "id": "2762",
+      "uri": "dbp:constituency",
+      "question": "Name the constituency of Jonas Gahr where Sverre Krogh was born ?"
+    },
+    {
+      "id": "2928",
+      "uri": "dbp:manufacturer",
+      "question": "Where was the engineer born who manufactured EP R.E.P. 1?"
+    },
+    {
+      "id": "4170",
+      "uri": "dbp:judges",
+      "question": "Name the tv show with judges Randy Jackson and Jennifer Lopez?"
+    },
+    {
+      "id": "5",
+      "uri": "dbp:mother",
+      "question": "Which royalty was married to ptolemy XIII Theos Philopator and had mother named Cleopatra V ?"
+    },
+    {
+      "id": "2590",
+      "uri": "dbr:Refriango",
+      "question": "Where did the beverages sold by Refriango originate?"
+    },
+    {
+      "id": "3735",
+      "uri": "dbp:creator",
+      "question": "What is the radio show created by Timoteo Jeffries, about?"
+    },
+    {
+      "id": "3735",
+      "uri": "dbr:Timoteo_Jeffries",
+      "question": "What is the radio show created by Timoteo Jeffries, about?"
+    },
+    {
+      "id": "3735",
+      "uri": "dbp:format",
+      "question": "What is the radio show created by Timoteo Jeffries, about?"
+    },
+    {
+      "id": "1605",
+      "uri": "dbp:restingPlace",
+      "question": "Which office holder's resting place is in  Palo Alto, California and was succeeded by Adrian A. Basora ?"
+    },
+    {
+      "id": "1312",
+      "uri": "dbp:buildingType",
+      "question": "What are some cities which have a Ferris wheel?"
+    },
+    {
+      "id": "1312",
+      "uri": "dbp:locationTown",
+      "question": "What are some cities which have a Ferris wheel?"
+    },
+    {
+      "id": "3448",
+      "uri": "dbp:editing",
+      "question": "Name the movie who has screenplay by Akiva Goldsman and is edited by Mark Stevens ?"
+    },
+    {
+      "id": "2362",
+      "uri": "dbp:services",
+      "question": "Which cloud platform of Google cloud connect also provides services to 21Vianet ?"
+    },
+    {
+      "id": "4844",
+      "uri": "dbp:club",
+      "question": "Who is the head coach of the teams in Middlesbrough FC?"
+    },
+    {
+      "id": "4516",
+      "uri": "dbp:allegiance",
+      "question": "To which nation did David Animle Hanses owe his allegiance?"
+    },
+    {
+      "id": "232",
+      "uri": "dbp:starring",
+      "question": "What is the alma mater of the actors of The God Who Wasn't There ?"
+    },
+    {
+      "id": "66",
+      "uri": "dbp:notableInstruments",
+      "question": "List some musicians associated with famous guitar players?"
+    },
+    {
+      "id": "3283",
+      "uri": "dbp:parentCompany",
+      "question": "Which company's cars are assembled in Colombia?"
+    },
+    {
+      "id": "3086",
+      "uri": "dbp:rival",
+      "question": "What is the mascot of the rival school of Sullivan Central High?"
+    },
+    {
+      "id": "3086",
+      "uri": "dbp:mascot",
+      "question": "What is the mascot of the rival school of Sullivan Central High?"
+    },
+    {
+      "id": "3345",
+      "uri": "dbp:birthName",
+      "question": "What is the birth name  of Putri Raemawasti ?"
+    },
+    {
+      "id": "4464",
+      "uri": "dbp:children",
+      "question": "What is the party of the politicians whose children is Sanjay Gandhi ?"
+    },
+    {
+      "id": "2797",
+      "uri": "dbp:draftTeam",
+      "question": "Name the tenants of MAsterCard center wich is also the draft team of Antoine Bibeau?"
+    },
+    {
+      "id": "55",
+      "uri": "dbp:poleDriver",
+      "question": "Who started at the pole position in both 1997 canadian grand prix and the 94 spanish one?"
+    },
+    {
+      "id": "4143",
+      "uri": "dbp:field",
+      "question": "What are some famous veterinary physicians known for?"
+    },
+    {
+      "id": "4143",
+      "uri": "dbp:knownFor",
+      "question": "What are some famous veterinary physicians known for?"
+    },
+    {
+      "id": "3117",
+      "uri": "dbp:album",
+      "question": "Who is the producer of album which has the song Money?"
+    },
+    {
+      "id": "4156",
+      "uri": "dbr:Julia_Gillard",
+      "question": "Was Kevin Rudd the PM of Julia Gillard?"
+    },
+    {
+      "id": "4156",
+      "uri": "dbr:Kevin_Rudd",
+      "question": "Was Kevin Rudd the PM of Julia Gillard?"
+    },
+    {
+      "id": "1969",
+      "uri": "dbp:state",
+      "question": "Daniel L D Granger and Job Durfee have based their political career in which US state?"
+    },
+    {
+      "id": "3266",
+      "uri": "dbp:doctoralAdvisor",
+      "question": "Name the scientist whose supervisor also supervised Mary Ainsworth?"
+    },
+    {
+      "id": "3579",
+      "uri": "dbp:series",
+      "question": "To which series does Lost special belong to ?"
+    },
+    {
+      "id": "4367",
+      "uri": "dbp:sourceRegion",
+      "question": "Which rivers have source origins asnorth western, Zambia ?"
+    },
+    {
+      "id": "1331",
+      "uri": "dbp:university",
+      "question": "Alexander Magleby, a rugby player is alma mater to which university?"
+    },
+    {
+      "id": "1358",
+      "uri": "dbp:publisher",
+      "question": "List the products of the company which published Tweenies: Game Time."
+    },
+    {
+      "id": "1848",
+      "uri": "dbp:youthclubs",
+      "question": "What teams did the ex teamplayers of lighthouse boy club start their career with?"
+    },
+    {
+      "id": "3037",
+      "uri": "dbp:bodyDiscovered",
+      "question": "Where was the deadbody discovered of one of the alumni of General Educational Development?"
+    },
+    {
+      "id": "388",
+      "uri": "dbr:Oddamavadi",
+      "question": "Who designed the bridge in Oddamavadi?"
+    },
+    {
+      "id": "388",
+      "uri": "dbp:designer",
+      "question": "Who designed the bridge in Oddamavadi?"
+    },
+    {
+      "id": "1574",
+      "uri": "dbp:position",
+      "question": "Does Jevan Snead play as Quarterback?"
+    },
+    {
+      "id": "2081",
+      "uri": "dbp:director",
+      "question": "Directors of which movies are buried in Ronda?"
+    },
+    {
+      "id": "4668",
+      "uri": "dbp:editor",
+      "question": "Who edited  British Gazette ?"
+    },
+    {
+      "id": "4178",
+      "uri": "dbr:Divertis",
+      "question": "What acts and artists are associated with people who have worked with Divertis?"
+    },
+    {
+      "id": "2724",
+      "uri": "dbp:notableworks",
+      "question": "What are the notableworks of Russell T Davies?"
+    },
+    {
+      "id": "1460",
+      "uri": "dbp:operatingSystem",
+      "question": "Who all have developed softwares for Unix Like OSes?"
+    },
+    {
+      "id": "2756",
+      "uri": "dbr:James_Maker",
+      "question": "Was James maker in the band Noko?"
+    },
+    {
+      "id": "2152",
+      "uri": "dbp:league",
+      "question": "Name all the soccer players who played in a under 18 club for La Liga?"
+    },
+    {
+      "id": "4586",
+      "uri": "dbp:chairman",
+      "question": "Who are the players whose current clubs have Ferran Soriano as chairman?"
+    },
+    {
+      "id": "1824",
+      "uri": "dbp:currentteam",
+      "question": "Is jim harbaugh currently in the Michigan Wolverines?"
+    },
+    {
+      "id": "9",
+      "uri": "dbr:ASC_Creative_Services",
+      "question": "Which person designed the cars which has been designed by ASC Creative Services?"
+    },
+    {
+      "id": "255",
+      "uri": "dbp:junction",
+      "question": "Does the US route 281 have a junction at San Antonio?"
+    },
+    {
+      "id": "4136",
+      "uri": "dbp:team",
+      "question": "For whom did Michael Springer palyed for which is also had a former student named Donald Brooks ?"
+    },
+    {
+      "id": "2745",
+      "uri": "dbp:pastteams",
+      "question": "Is Pittsburgh Steelers the former team of Marv McFadden?"
+    },
+    {
+      "id": "357",
+      "uri": "dbr:Harvest_Christian_Center",
+      "question": "Which sports are played in schools affiliated with the Harvest Christian Center?"
+    },
+    {
+      "id": "1396",
+      "uri": "dbp:engine",
+      "question": "Who is the maker of the engine of Ford F-Series first generation ?"
+    },
+    {
+      "id": "1256",
+      "uri": "dbp:owners",
+      "question": "Who is the owner of the South end ?"
+    },
+    {
+      "id": "1250",
+      "uri": "dbp:playedFor",
+      "question": "For how many other teams have the members of Atlant Moscow Oblast played?"
+    },
+    {
+      "id": "1531",
+      "uri": "dbp:manager",
+      "question": "What is the baseball team whose club manager is Chip Hale?"
+    },
+    {
+      "id": "3072",
+      "uri": "dbp:deathPlace",
+      "question": "Which area operataed by the South Side Elevated Railroad is also the palce of death of the Sakari Suzuki ?"
+    },
+    {
+      "id": "4134",
+      "uri": "dbp:fields",
+      "question": "In which fields have people born in Lausanne worked?"
+    },
+    {
+      "id": "713",
+      "uri": "dbp:presenter",
+      "question": "Name a show hosted by Brian Dunkleman and judged by Harry Connick, Jr.?"
+    },
+    {
+      "id": "2214",
+      "uri": "dbp:mainIngredient",
+      "question": "In which country's cuisine, ham is an important part?"
+    },
+    {
+      "id": "3141",
+      "uri": "dbp:class",
+      "question": "Give me the list of cars which are the predecessor of Full Sized Cars?"
+    },
+    {
+      "id": "1827",
+      "uri": "dbp:predecessor",
+      "question": "List the people with final resting place as Plymouth, Vermont and has Samuel W. McCall as predecessor?"
+    },
+    {
+      "id": "499",
+      "uri": "dbp:headCoach",
+      "question": "Is Mike Babcock the head coach of Toronto Maple Leafs?"
+    },
+    {
+      "id": "1156",
+      "uri": "dbp:cinematography",
+      "question": "Is George Lucas the cinematographer of 6-18-67?"
+    },
+    {
+      "id": "717",
+      "uri": "dbr:Fighting_Tiger",
+      "question": "Who did their highschool from a school whose mascot was a fighting tiger?"
+    },
+    {
+      "id": "2502",
+      "uri": "dbp:result",
+      "question": "name the region served by Jerusalem Institue of Justice which was also the conflict region in GazaIsrael ?"
+    },
+    {
+      "id": "4171",
+      "uri": "dbp:deathCause",
+      "question": "What is the total number of professions in which someone who has suicided worked?"
+    },
+    {
+      "id": "2914",
+      "uri": "dbp:locationCountry",
+      "question": "What is the location country of Teperberg 1870 ?"
+    },
+    {
+      "id": "3766",
+      "uri": "dbp:instruments",
+      "question": "What is the stylistic origin of the music genres where the Bass guitar is important?"
+    },
+    {
+      "id": "1571",
+      "uri": "dbp:combatant",
+      "question": "Who were involved in the wars where Jonathan Haskell battled?"
+    },
+    {
+      "id": "728",
+      "uri": "dbp:affiliations",
+      "question": "Name the university located in Indiana and has affiliations with Kaplan, Inc.?"
+    },
+    {
+      "id": "3267",
+      "uri": "dbp:style",
+      "question": "By what style was Providence Chapel, Charlwood made?"
+    },
+    {
+      "id": "4185",
+      "uri": "dbp:writers",
+      "question": "List all the writers of the comics which has Robert Bernstein as one of the writer ?"
+    },
+    {
+      "id": "4671",
+      "uri": "dbr:Russia",
+      "question": "Count the total number  of hometown of the gymnasts whose one of the hometown in Russia ?"
+    },
+    {
+      "id": "2546",
+      "uri": "dbp:prizes",
+      "question": "Count the PhD students whose thesis are supervised by National Medal of Science winners?"
+    },
+    {
+      "id": "1066",
+      "uri": "dbp:flagbearer",
+      "question": "Which athlete was the flag bearer for Switzerland in 2004 and 2008 summer Olympics ?"
+    },
+    {
+      "id": "4000",
+      "uri": "dbp:coverArtist",
+      "question": "Was Marshall Arisman the cover artist in american psycho?"
+    },
+    {
+      "id": "1568",
+      "uri": "dbp:birthplace",
+      "question": "Which birthplace of Liliya Lobanova is also the location of the Snake Island ?"
+    },
+    {
+      "id": "1015",
+      "uri": "dbp:governmentType",
+      "question": "Which owner of the national Herald india is the leader of Kumta ?"
+    },
+    {
+      "id": "3730",
+      "uri": "dbr:Karinga_Bay",
+      "question": "Horses sired by Karinga Bay have participated in which races?"
+    },
+    {
+      "id": "4452",
+      "uri": "dbp:hairColor",
+      "question": "Where do beauty queens with brown hair reside?"
+    },
+    {
+      "id": "4882",
+      "uri": "dbp:divisions",
+      "question": "List the television shows one of whose distributor's divisions is Warner Bros. Animation."
+    },
+    {
+      "id": "2479",
+      "uri": "dbp:appointer",
+      "question": "Name the appointer of William Clark ?"
+    },
+    {
+      "id": "2141",
+      "uri": "dbp:foundation",
+      "question": "Name the company founded in New Mexico and provides Outlook.com as services ?"
+    },
+    {
+      "id": "1931",
+      "uri": "dbp:firstDriver",
+      "question": "List the driver of SA MArino Grand Prix is also the Pole driver of Canadian Grand Proix ?"
+    },
+    {
+      "id": "1150",
+      "uri": "dbp:office",
+      "question": "Where does John A Danaher III work?"
+    },
+    {
+      "id": "3736",
+      "uri": "dbr:Africa_'70_(band)",
+      "question": "Who is associated  with the musical artists from Africa '70 (band) and Tony Allen ?"
+    },
+    {
+      "id": "3847",
+      "uri": "dbp:river",
+      "question": "Which river flows through Hudson Highlands State park and also through Troy, New york ?"
+    },
+    {
+      "id": "2455",
+      "uri": "dbp:residence",
+      "question": "What is the birthplace of Ludovic Boi which is also the residence of Fernando Augustin?"
+    },
+    {
+      "id": "784",
+      "uri": "dbp:design",
+      "question": "Cable stayed bridges have been used to cross over how many things?"
+    },
+    {
+      "id": "784",
+      "uri": "dbp:crosses",
+      "question": "Cable stayed bridges have been used to cross over how many things?"
+    },
+    {
+      "id": "2537",
+      "uri": "dbp:influences",
+      "question": "Who influenced the author of The Shooting of Dan McGrew ?"
+    },
+    {
+      "id": "2901",
+      "uri": "dbp:settlementType",
+      "question": "Which rivers start from the Provinces of Zambia?"
+    },
+    {
+      "id": "2065",
+      "uri": "dbp:employer",
+      "question": "Name a person who works in Open Society Foundation and has wife named Susan Weber Soros ?"
+    },
+    {
+      "id": "127",
+      "uri": "dbp:carries",
+      "question": "How many things are crossed over by bridges which can carry cars?"
+    },
+    {
+      "id": "3327",
+      "uri": "dbp:champion",
+      "question": "Which team won the American Football League?"
+    },
+    {
+      "id": "3420",
+      "uri": "dbp:family",
+      "question": "Who is the fictional character whose family member is Padme Amidala?"
+    },
+    {
+      "id": "2205",
+      "uri": "dbp:firstAired",
+      "question": "Where was Ne daj se, Nina first aired ?"
+    },
+    {
+      "id": "4903",
+      "uri": "dbp:parent",
+      "question": "Who owns the company that made the Edsel Villager?"
+    },
+    {
+      "id": "3987",
+      "uri": "dbp:place",
+      "question": "Count the writers whose work has been played in NY?"
+    },
+    {
+      "id": "1300",
+      "uri": "dbp:highschool",
+      "question": "Where did the graduates of Memphis, Tenessee continue their education?"
+    },
+    {
+      "id": "253",
+      "uri": "dbp:occupation",
+      "question": "What is the craft of the Ralph Flanders which is also the profession of  Claiborne Pell ?"
+    },
+    {
+      "id": "4199",
+      "uri": "dbp:owned",
+      "question": "Does Chicago own the Monroe Station?"
+    },
+    {
+      "id": "1648",
+      "uri": "dbr:Ellen_Lundström",
+      "question": "What are the awards received by spouse of Ellen Lundstrom?"
+    },
+    {
+      "id": "3191",
+      "uri": "dbp:movement",
+      "question": "Was andy warhol a part of Pop Art movement?"
+    },
+    {
+      "id": "3723",
+      "uri": "dbp:capital",
+      "question": "How many universities are there whose country's capital is Oslo?"
+    },
+    {
+      "id": "2049",
+      "uri": "dbp:lyrics",
+      "question": "Did Bob Dylan write the lyrics of the times they are a changin'?"
+    },
+    {
+      "id": "3369",
+      "uri": "dbp:officialName",
+      "question": "What is the official name of Colorado wine ?"
+    },
+    {
+      "id": "202",
+      "uri": "dbr:Cowombat_Flat",
+      "question": "What is the river whose source is Cowombat  Flat and has it's mouth located in Murray Mouth?"
+    },
+    {
+      "id": "3474",
+      "uri": "dbp:commander",
+      "question": "Who commanded the invasion of Buwat and made Fatima bint Sa'd famous?"
+    },
+    {
+      "id": "854",
+      "uri": "dbr:Caio_Zanardi",
+      "question": "What is the home ground of the clubs managed by Ciao Zanardi?"
+    },
+    {
+      "id": "2237",
+      "uri": "dbp:inflow",
+      "question": "Count the water bodies that flow into the North Sea?"
+    },
+    {
+      "id": "1529",
+      "uri": "dbp:sisterStations",
+      "question": "Where is the sister station of Al Arabiya 99 located?"
+    },
+    {
+      "id": "1529",
+      "uri": "dbr:Al_Arabiya_99",
+      "question": "Where is the sister station of Al Arabiya 99 located?"
+    },
+    {
+      "id": "1663",
+      "uri": "dbr:Graham_Richardson",
+      "question": "Which common prime minister did Graham Richardson and Bon McMullan serve ?"
+    },
+    {
+      "id": "2729",
+      "uri": "dbr:Sundridge_(horse)",
+      "question": "Horses grandsired by Sundridge  have won which awards?"
+    },
+    {
+      "id": "4191",
+      "uri": "dbp:phylum",
+      "question": "Is Sloth in the Chordate phylum?"
+    },
+    {
+      "id": "1484",
+      "uri": "dbp:sisterNames",
+      "question": "List the television shows whose network's sister names is N-tv."
+    },
+    {
+      "id": "1028",
+      "uri": "dbp:beatifiedBy",
+      "question": "In how many different places have people beatified by Pope Pius X died?"
+    },
+    {
+      "id": "1570",
+      "uri": "dbp:nationality",
+      "question": "What is the nationality of Aishath Saffa ?"
+    },
+    {
+      "id": "804",
+      "uri": "dbp:subject",
+      "question": "On what subjects was Broca's Brain written?"
+    },
+    {
+      "id": "2568",
+      "uri": "dbp:archipelago",
+      "question": "Name the islands that belong to the archipelago whose largest city is Papeete?"
+    },
+    {
+      "id": "3884",
+      "uri": "dbp:province",
+      "question": "List the settlements area whose province is Metropolitan City of Venice ?"
+    },
+    {
+      "id": "1076",
+      "uri": "dbr:Henry_Clay",
+      "question": "What is the order of the Henry Clay and profession of the William Luther Hill?"
+    },
+    {
+      "id": "1076",
+      "uri": "dbp:order",
+      "question": "What is the order of the Henry Clay and profession of the William Luther Hill?"
+    },
+    {
+      "id": "1981",
+      "uri": "dbp:characterName",
+      "question": "Give me the count of all the names of characters created by Frank Miller"
+    },
+    {
+      "id": "1500",
+      "uri": "dbp:narrator",
+      "question": "Name the movie with narrator as Trevor Peacock and music composer  as Christophe Beck?"
+    },
+    {
+      "id": "3073",
+      "uri": "dbp:address",
+      "question": "Which venues are located at places governed by John Roberts?"
+    },
+    {
+      "id": "2556",
+      "uri": "dbp:jurisdiction",
+      "question": "How many people have led agencies in German occupied Europe?"
+    },
+    {
+      "id": "1363",
+      "uri": "dbr:Simon_Ferro",
+      "question": "Under which president did the predecessor of Simon Ferro work?"
+    },
+    {
+      "id": "2363",
+      "uri": "dbp:nextAlbum",
+      "question": "Who wrote the album coming right before Dead Man's Chest's OST?"
+    },
+    {
+      "id": "1528",
+      "uri": "dbp:succeeded",
+      "question": "Which models were featured in Playboy Playmates 1954?"
+    },
+    {
+      "id": "3005",
+      "uri": "dbr:Blanche_Bruce",
+      "question": "Where do the politicians, Blanche Bruce and John Franklin Miller work?"
+    },
+    {
+      "id": "189",
+      "uri": "dbr:Ikelenge_District",
+      "question": "Name a  river with source country as Zambia and source location as Ikelenge  District?"
+    },
+    {
+      "id": "3385",
+      "uri": "dbp:commandStructure",
+      "question": "does the US navy have the structure of command of us department of defence?"
+    },
+    {
+      "id": "4555",
+      "uri": "dbp:author",
+      "question": "Name books with publisher as Francisco de Robles and writer as Miguel de Cervantes ?"
+    },
+    {
+      "id": "130",
+      "uri": "dbp:arena",
+      "question": "Which arena of WPC Dynamo Moscow is death location of Tigran Petrosian >"
+    },
+    {
+      "id": "3171",
+      "uri": "dbr:Choi_Tu-son",
+      "question": "Which wars were fought when the commanders involved served under PM Choi Tu Son?"
+    },
+    {
+      "id": "3444",
+      "uri": "dbp:meaning",
+      "question": "Who is the meaning of Isa  ?"
+    }
+  ]
+}

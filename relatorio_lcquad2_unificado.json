@@ -1,0 +1,788 @@
+{
+  "total_perguntas": 30226,
+  "cobertura_total_perguntas": 30026,
+  "uris_avaliadas": 43191,
+  "uris_encontradas_no_indice": 42987,
+  "falhas_para_resgatar": [
+    {
+      "id": "18599",
+      "uri": "http://www.wikidata.org/entity/Q61868538",
+      "question": "Is the number of blank votes in the Rio Grande municipal election, 2016 for Councillor equal to 7170?"
+    },
+    {
+      "id": "18234",
+      "uri": "http://www.wikidata.org/entity/Q61933389",
+      "question": "DOES THE SPECIFIC AGE INSIDE FICTIONAL UNIVERSE OF THE DR.LANYON EQUALS 50"
+    },
+    {
+      "id": "22154",
+      "uri": "http://www.wikidata.org/entity/Q60539481",
+      "question": "What is the negative emotion associated with a medical condition that is treated with phenol?"
+    },
+    {
+      "id": "18566",
+      "uri": "http://www.wikidata.org/entity/Q61868532",
+      "question": "Is the number of blank votes of the Ipatinga municipal election, 2016 for Cauncillor equal to 6248"
+    },
+    {
+      "id": "18826",
+      "uri": "http://www.wikidata.org/entity/Q61868534",
+      "question": "Is the number of abstentions of the Altamira minicipal election, 2016 for councillor greater than 19848?"
+    },
+    {
+      "id": "2850",
+      "uri": "http://www.wikidata.org/entity/Q47371077",
+      "question": "What is the largest set of numbers that include negative integers?"
+    },
+    {
+      "id": "18916",
+      "uri": "http://www.wikidata.org/entity/Q62707823",
+      "question": "Is the specific age inside fictional universe of the Lilith equal to 27?"
+    },
+    {
+      "id": "19494",
+      "uri": "http://www.wikidata.org/entity/Q61675352",
+      "question": "Is the specific rotation of Eu(hfc)3 greater than 189.6?"
+    },
+    {
+      "id": "18746",
+      "uri": "http://www.wikidata.org/entity/Q61702923",
+      "question": "Is it true that the duration of the 2079-2080 one-year-period equals to 1?"
+    },
+    {
+      "id": "9081",
+      "uri": "http://www.wikidata.org/entity/Q55438132",
+      "question": null
+    },
+    {
+      "id": "19343",
+      "uri": "http://www.wikidata.org/entity/Q61868595",
+      "question": "Is the number of spoilt votes for the 2016 Sinop municipal election for Councillor fewer than 2129.6?"
+    },
+    {
+      "id": "5812",
+      "uri": "http://www.wikidata.org/entity/Q18683398",
+      "question": null
+    },
+    {
+      "id": "24858",
+      "uri": "http://www.wikidata.org/entity/Q443814",
+      "question": "what are realm of the death which start with the letter s"
+    },
+    {
+      "id": "4315",
+      "uri": "http://www.wikidata.org/entity/Q13205130",
+      "question": null
+    },
+    {
+      "id": "19496",
+      "uri": "http://www.wikidata.org/entity/Q60379013",
+      "question": "Is it true that the literate population of Bishnubati equals to 0?"
+    },
+    {
+      "id": "23955",
+      "uri": "http://www.wikidata.org/entity/Q13418847",
+      "question": "TELL ME HISTORICAL EVENT WHOSE NAME HAS THE WORD WAR IN IT."
+    },
+    {
+      "id": "3178",
+      "uri": "http://www.wikidata.org/entity/Q30127558",
+      "question": "What state in Germany has the least amount of vehicles per capita?"
+    },
+    {
+      "id": "2734",
+      "uri": "http://www.wikidata.org/entity/Q21073026",
+      "question": "Which flammable gas has the highest solubility?"
+    },
+    {
+      "id": "24114",
+      "uri": "http://www.wikidata.org/entity/Q60054001",
+      "question": "What are the space program which start with the letter s"
+    },
+    {
+      "id": "24339",
+      "uri": "http://www.wikidata.org/entity/Q60029820",
+      "question": "What FFH habitat starts with \"v\"?"
+    },
+    {
+      "id": "5052",
+      "uri": "http://www.wikidata.org/entity/Q18155970",
+      "question": null
+    },
+    {
+      "id": "4815",
+      "uri": "http://www.wikidata.org/entity/Q1095574",
+      "question": null
+    },
+    {
+      "id": "18367",
+      "uri": "http://www.wikidata.org/entity/Q60040058",
+      "question": "Is the vertical depth of the CHairburun equal to 0?"
+    },
+    {
+      "id": "3546",
+      "uri": "http://www.wikidata.org/entity/Q41217612",
+      "question": "Give the swiss federal popular initiative with the lowest votes received whose significant event is ERROR1?"
+    },
+    {
+      "id": "8307",
+      "uri": "http://www.wikidata.org/entity/Q55000968",
+      "question": null
+    },
+    {
+      "id": "3299",
+      "uri": "http://www.wikidata.org/entity/Q42721651",
+      "question": "Name the secular state with lowest exports whose permanent duplicated item is ERROR1?"
+    },
+    {
+      "id": "25322",
+      "uri": "http://www.wikidata.org/entity/Q62078547",
+      "question": "Name a public research university that starts with letter M"
+    },
+    {
+      "id": "9052",
+      "uri": "http://www.wikidata.org/entity/Q4322516",
+      "question": null
+    },
+    {
+      "id": "3611",
+      "uri": "http://www.wikidata.org/entity/Q28664827",
+      "question": null
+    },
+    {
+      "id": "4697",
+      "uri": "http://www.wikidata.org/entity/Q987962",
+      "question": null
+    },
+    {
+      "id": "21762",
+      "uri": "http://www.wikidata.org/entity/Q11790203",
+      "question": "Which is the branch of chemistry that is the opposite of the organic chemisty?"
+    },
+    {
+      "id": "22203",
+      "uri": "http://www.wikidata.org/entity/Q60589804",
+      "question": "When was Emmanuel Macron campaigning for the presidency?"
+    },
+    {
+      "id": "6036",
+      "uri": "http://www.wikidata.org/entity/Q27929102",
+      "question": null
+    },
+    {
+      "id": "19131",
+      "uri": "http://www.wikidata.org/entity/Q62012441",
+      "question": "Is the volume as quantity of Pn - 5 equal to 0.006?"
+    },
+    {
+      "id": "3439",
+      "uri": "http://www.wikidata.org/entity/Q29949596",
+      "question": "Which military cemetery has the smallest number of graves with \"error1\"?"
+    },
+    {
+      "id": "24056",
+      "uri": "http://www.wikidata.org/entity/Q60680430",
+      "question": "which branch of psychology starts with p"
+    },
+    {
+      "id": "18588",
+      "uri": "http://www.wikidata.org/entity/Q61729686",
+      "question": "Is it true that the maximum age of the Comparison of Treadmill and Whole Body Vibration Training in Children with Attention Deficit Hyperactivity Disorder equals to 11?"
+    },
+    {
+      "id": "25156",
+      "uri": "http://www.wikidata.org/entity/Q62900839",
+      "question": "Tell me the female beauty pageant that operates in all countries and contains the word model in it's name?"
+    },
+    {
+      "id": "25156",
+      "uri": "http://www.wikidata.org/entity/Q58863414",
+      "question": "Tell me the female beauty pageant that operates in all countries and contains the word model in it's name?"
+    },
+    {
+      "id": "18487",
+      "uri": "http://www.wikidata.org/entity/Q60298462",
+      "question": "Does St. Peters Junior School maximum age equal to 11?"
+    },
+    {
+      "id": "20880",
+      "uri": "http://www.wikidata.org/entity/Q9212979",
+      "question": "Mention the musical related work highlighting the work of Sasha Grey."
+    },
+    {
+      "id": "8521",
+      "uri": "http://www.wikidata.org/entity/Q1310157",
+      "question": null
+    },
+    {
+      "id": "8201",
+      "uri": "http://www.wikidata.org/entity/Q2705788",
+      "question": null
+    },
+    {
+      "id": "9124",
+      "uri": "http://www.wikidata.org/entity/Q2319455",
+      "question": null
+    },
+    {
+      "id": "19534",
+      "uri": "http://www.wikidata.org/entity/Q60383142",
+      "question": "DOES THE LITERATE POPULATION OF DHARAMPUR EQUALS 0"
+    },
+    {
+      "id": "5012",
+      "uri": "http://www.wikidata.org/entity/Q4221842",
+      "question": null
+    },
+    {
+      "id": "5224",
+      "uri": "http://www.wikidata.org/entity/Q2874492",
+      "question": null
+    },
+    {
+      "id": "25252",
+      "uri": "http://www.wikidata.org/entity/Q1188436",
+      "question": "Name the listed Salzburg town monuments containing the word Salzburg in their name."
+    },
+    {
+      "id": "19099",
+      "uri": "http://www.wikidata.org/entity/Q61235737",
+      "question": "Does the rate of fire of the VAP submachine gun equals to 1200.0?"
+    },
+    {
+      "id": "23805",
+      "uri": "http://www.wikidata.org/entity/Q669102",
+      "question": "Tell me an arithmetic calendar that has the word calendar in it's name."
+    },
+    {
+      "id": "21564",
+      "uri": "http://www.wikidata.org/entity/Q61702557",
+      "question": "What is the name of Jupiter's youngest moon?"
+    },
+    {
+      "id": "2624",
+      "uri": "http://www.wikidata.org/entity/Q10751953",
+      "question": "Which unit of pressure has maximum conversion to standard unit?"
+    },
+    {
+      "id": "22189",
+      "uri": "http://www.wikidata.org/entity/Q59859818",
+      "question": "What is the data controller (GDPR) for Facebook?"
+    },
+    {
+      "id": "20311",
+      "uri": "http://www.wikidata.org/entity/Q60075825",
+      "question": "During what Christian holy day was Joseph present in work?"
+    },
+    {
+      "id": "18130",
+      "uri": "http://www.wikidata.org/entity/Q55867126",
+      "question": "Are the number of words in the Lettres (Musset)/01 equal to 1200?"
+    },
+    {
+      "id": "19566",
+      "uri": "http://www.wikidata.org/entity/Q1923663",
+      "question": "IS THE SLOPE OF THE BLACK RUN EQAULS TO 50"
+    },
+    {
+      "id": "21436",
+      "uri": "http://www.wikidata.org/entity/Q25446819",
+      "question": "What political conspiracy was Guy Fawkes the leader of?"
+    },
+    {
+      "id": "9153",
+      "uri": "http://www.wikidata.org/entity/Q26271738",
+      "question": null
+    },
+    {
+      "id": "19573",
+      "uri": "http://www.wikidata.org/entity/Q62012350",
+      "question": "Is it true that the volume as quantity of Barragem Canrobert 1 equals to 0.0056?"
+    },
+    {
+      "id": "3394",
+      "uri": "http://www.wikidata.org/entity/Q24837468",
+      "question": "What is the open source hardware with the lowest voltage whose connector is USB Micro-B?"
+    },
+    {
+      "id": "19477",
+      "uri": "http://www.wikidata.org/entity/Q61868913",
+      "question": "Is the number of spoilt votes of the Passo Fundo mayoral election, 2016 3968?"
+    },
+    {
+      "id": "18103",
+      "uri": "http://www.wikidata.org/entity/Q60040067",
+      "question": "Is the vertical depth of Midenata peshtera equal to 0?"
+    },
+    {
+      "id": "19172",
+      "uri": "http://www.wikidata.org/entity/Q59927275",
+      "question": "Does the collection or exhibition size of the Central Classified Flies equal 0?"
+    },
+    {
+      "id": "6240",
+      "uri": "http://www.wikidata.org/entity/Q22704106",
+      "question": null
+    },
+    {
+      "id": "18357",
+      "uri": "http://www.wikidata.org/entity/Q16346016",
+      "question": "Are there no households in Vidvathkumaryachasamudram?"
+    },
+    {
+      "id": "6421",
+      "uri": "http://www.wikidata.org/entity/Q44722148",
+      "question": null
+    },
+    {
+      "id": "18520",
+      "uri": "http://www.wikidata.org/entity/Q60376426",
+      "question": "Does the illiterate population of the Asanbani equal 0?"
+    },
+    {
+      "id": "18910",
+      "uri": "http://www.wikidata.org/entity/Q61870762",
+      "question": "does the lenth of provartenka equal to 0?"
+    },
+    {
+      "id": "9446",
+      "uri": "http://www.wikidata.org/entity/Q4290494",
+      "question": null
+    },
+    {
+      "id": "5798",
+      "uri": "http://www.wikidata.org/entity/Q11666781",
+      "question": null
+    },
+    {
+      "id": "6891",
+      "uri": "http://www.wikidata.org/entity/Q12566173",
+      "question": null
+    },
+    {
+      "id": "30196",
+      "uri": "http://www.wikidata.org/entity/Q61961377",
+      "question": "Name the mesopotamian deity in Hittites culture."
+    },
+    {
+      "id": "19623",
+      "uri": "http://www.wikidata.org/entity/Q59927304",
+      "question": "Does the collection or exhibition size of William S. soule photographs of Arapaho , Cheyenna,Kiowa,Comanche, and Apache indians equal to 0?"
+    },
+    {
+      "id": "8930",
+      "uri": "http://www.wikidata.org/entity/Q239675",
+      "question": null
+    },
+    {
+      "id": "4800",
+      "uri": "http://www.wikidata.org/entity/Q6354142",
+      "question": null
+    },
+    {
+      "id": "3223",
+      "uri": "http://www.wikidata.org/entity/Q5882177",
+      "question": "Name the reservoir with the lowest hydraulic head whose tributary is ERROR1."
+    },
+    {
+      "id": "8108",
+      "uri": "http://www.wikidata.org/entity/Q17622324",
+      "question": null
+    },
+    {
+      "id": "2930",
+      "uri": "http://www.wikidata.org/entity/Q46992264",
+      "question": "which river has the steepest tributary"
+    },
+    {
+      "id": "23109",
+      "uri": "http://www.wikidata.org/entity/Q60158614",
+      "question": "What are thebookkeeping system which start with the letter stathmography"
+    },
+    {
+      "id": "8804",
+      "uri": "http://www.wikidata.org/entity/Q30731389",
+      "question": null
+    },
+    {
+      "id": "18002",
+      "uri": "http://www.wikidata.org/entity/Q60379965",
+      "question": "Is the literate population of Matukpur equals 0?"
+    },
+    {
+      "id": "19202",
+      "uri": "http://www.wikidata.org/entity/Q61702903",
+      "question": "Is the duration of 2064-2065 one-year-period equal to 1.2?"
+    },
+    {
+      "id": "19401",
+      "uri": "http://www.wikidata.org/entity/Q659425",
+      "question": "Is the maximum gradient of Chiemsee-Bahn equal to 2.5?"
+    },
+    {
+      "id": "25157",
+      "uri": "http://www.wikidata.org/entity/Q62469935",
+      "question": "Which is the Fibonacci number in the translated edition of Lexicon Forestale that contains the number 1 in it's name?"
+    },
+    {
+      "id": "19321",
+      "uri": "http://www.wikidata.org/entity/Q61707499",
+      "question": "Is the maximum duration of antimicrobial therapy for pediatric pneumonia 12"
+    },
+    {
+      "id": "19182",
+      "uri": "http://www.wikidata.org/entity/Q62545285",
+      "question": "Is Steve's specific age inside the fictional universe 18?"
+    },
+    {
+      "id": "3254",
+      "uri": "http://www.wikidata.org/entity/Q52634190",
+      "question": "What is the oxide relation to MIN(heat capacity) whose permanent duplicated item is ERROR1?"
+    },
+    {
+      "id": "5846",
+      "uri": "http://www.wikidata.org/entity/Q4342422",
+      "question": null
+    },
+    {
+      "id": "19133",
+      "uri": "http://www.wikidata.org/entity/Q13012283",
+      "question": "Does 1 E2 has a lower limit equal to 100?"
+    },
+    {
+      "id": "21652",
+      "uri": "http://www.wikidata.org/entity/Q60754876",
+      "question": "What award did Clint Eastwood recieve"
+    },
+    {
+      "id": "7187",
+      "uri": "http://www.wikidata.org/entity/Q21970149",
+      "question": null
+    },
+    {
+      "id": "18399",
+      "uri": "http://www.wikidata.org/entity/Q60311957",
+      "question": "Were there 0 missing people after the 2018 Magnitogorsk building collapse?"
+    },
+    {
+      "id": "18157",
+      "uri": "http://www.wikidata.org/entity/Q61702894",
+      "question": "Is the duration of the 2058-2059 one-year-period greater than 1.2?"
+    },
+    {
+      "id": "18112",
+      "uri": "http://www.wikidata.org/entity/Q62396934",
+      "question": "Is the compression ratio of Gipsy Major IF more than 6.3?"
+    },
+    {
+      "id": "6625",
+      "uri": "http://www.wikidata.org/entity/Q50368846",
+      "question": null
+    },
+    {
+      "id": "6745",
+      "uri": "http://www.wikidata.org/entity/Q12114696",
+      "question": null
+    },
+    {
+      "id": "11950",
+      "uri": "http://www.wikidata.org/entity/Q4366383",
+      "question": "\"What is  place of dip, that has {precedes} is {water surface} ?\""
+    },
+    {
+      "id": "6849",
+      "uri": "http://www.wikidata.org/entity/Q12624838",
+      "question": null
+    },
+    {
+      "id": "5483",
+      "uri": "http://www.wikidata.org/entity/Q2039165",
+      "question": null
+    },
+    {
+      "id": "4304",
+      "uri": "http://www.wikidata.org/entity/Q795752",
+      "question": null
+    },
+    {
+      "id": "19190",
+      "uri": "http://www.wikidata.org/entity/Q61868088",
+      "question": "Is it correct that the number of abstentions in the Paulo Afonso municipal election (2016 for Councillor) was 17,405?"
+    },
+    {
+      "id": "3003",
+      "uri": "http://www.wikidata.org/entity/Q16691582",
+      "question": "Which bank has the most total equity?"
+    },
+    {
+      "id": "18899",
+      "uri": "http://www.wikidata.org/entity/Q61868549",
+      "question": "Is it true that the number of abstentions of Japeri municipal election, 2016 for Councillor is greater than 16410?"
+    },
+    {
+      "id": "19121",
+      "uri": "http://www.wikidata.org/entity/Q10739816",
+      "question": "is the number of house holds of Bhumanahalli equal to 0?"
+    },
+    {
+      "id": "7046",
+      "uri": "http://www.wikidata.org/entity/Q11745762",
+      "question": null
+    },
+    {
+      "id": "19478",
+      "uri": "http://www.wikidata.org/entity/Q48756837",
+      "question": "Are there 260 prisoners in the Justizvollzugsanstalt Chemnitz?"
+    },
+    {
+      "id": "18984",
+      "uri": "http://www.wikidata.org/entity/Q10740586",
+      "question": "Is the female population of Bommadasanahalli less than 0.0?"
+    },
+    {
+      "id": "25227",
+      "uri": "http://www.wikidata.org/entity/Q61058590",
+      "question": "What data controller contains the word \"uber\" in its name ?"
+    },
+    {
+      "id": "5014",
+      "uri": "http://www.wikidata.org/entity/Q5109506",
+      "question": "when did Jair Bolsonaro's term end at the"
+    },
+    {
+      "id": "3623",
+      "uri": "http://www.wikidata.org/entity/Q47514562",
+      "question": "Who is the member of Monsterrat who held an associate member role?"
+    },
+    {
+      "id": "18956",
+      "uri": "http://www.wikidata.org/entity/Q60378450",
+      "question": "Is the illiterate population of Shyamsundarpur equal to 0?"
+    },
+    {
+      "id": "3466",
+      "uri": "http://www.wikidata.org/entity/Q25553650",
+      "question": "Which house from error1 is the shortest"
+    },
+    {
+      "id": "18397",
+      "uri": "http://www.wikidata.org/entity/Q60376606",
+      "question": "Is the illiterate population of Nischintapur 0?"
+    },
+    {
+      "id": "7754",
+      "uri": "http://www.wikidata.org/entity/Q4390499",
+      "question": null
+    },
+    {
+      "id": "18082",
+      "uri": "http://www.wikidata.org/entity/Q60791023",
+      "question": "IS THE BOILER PRESSURE OF LNWR 18 INCH TANK CLASS EQUALS TO 120.0"
+    },
+    {
+      "id": "20210",
+      "uri": "http://www.wikidata.org/entity/Q60310061",
+      "question": "What branch of theology was studied by the Old Testament?"
+    },
+    {
+      "id": "7874",
+      "uri": "http://www.wikidata.org/entity/Q16676650",
+      "question": null
+    },
+    {
+      "id": "19225",
+      "uri": "http://www.wikidata.org/entity/Q61890789",
+      "question": "Is Kiva Andru's specific age inside fictional universe under 20?"
+    },
+    {
+      "id": "3421",
+      "uri": "http://www.wikidata.org/entity/Q22665590",
+      "question": "What is the taxonomic group with the lowest reproduction rate whose permanent duplicated item is error1?"
+    },
+    {
+      "id": "18849",
+      "uri": "http://www.wikidata.org/entity/Q60379780",
+      "question": "Is the literate population of Parsal 0?"
+    },
+    {
+      "id": "9341",
+      "uri": "http://www.wikidata.org/entity/Q1204815",
+      "question": null
+    },
+    {
+      "id": "30150",
+      "uri": "http://www.wikidata.org/entity/Q61220733",
+      "question": "Stephen Hawking was a character of which Star Trek episode ?"
+    },
+    {
+      "id": "24933",
+      "uri": "http://www.wikidata.org/entity/Q60674980",
+      "question": "Tell me the literary work of the edition of The thousand and one nights, commonly called, in England as the Arabian night's entertainments and that contains the word nights in it's name?"
+    },
+    {
+      "id": "19143",
+      "uri": "http://www.wikidata.org/entity/Q61870750",
+      "question": "Is it true that the length of Kutelo is 0"
+    },
+    {
+      "id": "30003",
+      "uri": "http://www.wikidata.org/entity/Q60172605",
+      "question": "When did æstel for country of Kingdom of Wessex?"
+    },
+    {
+      "id": "18383",
+      "uri": "http://www.wikidata.org/entity/Q61870722",
+      "question": "Is  0 the length of the Kulin kamik?"
+    },
+    {
+      "id": "17095",
+      "uri": "http://www.wikidata.org/entity/Q217599",
+      "question": "Who gave the{total area} of {place of foundation} of {Carrefour} ?"
+    },
+    {
+      "id": "24805",
+      "uri": "http://www.wikidata.org/entity/Q60539479",
+      "question": "What positive emotion starts with the letter \"t\"?"
+    },
+    {
+      "id": "18201",
+      "uri": "http://www.wikidata.org/entity/Q61868928",
+      "question": "DOES THE NUMBER OF SPOILT VOTES OF ARIQUEMES MAYORAL ELECTION 2016 GREATER THAN 2168.0"
+    },
+    {
+      "id": "19039",
+      "uri": "http://www.wikidata.org/entity/Q60998244",
+      "question": "IS THE NUMBER OF MISSING OF BRUMADINHO DAM DISASTER EQUALS 84"
+    },
+    {
+      "id": "6867",
+      "uri": "http://www.wikidata.org/entity/Q16010714",
+      "question": "When did Mark Antony and Antonia Hybrida Minor get a divorce?"
+    },
+    {
+      "id": "19645",
+      "uri": "http://www.wikidata.org/entity/Q60675965",
+      "question": "Is the number of  blank votes of the Volta Redonda mayoral election of 2016 less than 5163.2"
+    },
+    {
+      "id": "19696",
+      "uri": "http://www.wikidata.org/entity/Q62500932",
+      "question": "What digital humanities project is part of Brown University?"
+    },
+    {
+      "id": "18214",
+      "uri": "http://www.wikidata.org/entity/Q61868922",
+      "question": "IS THE NUMBER OF SPOILT VOTES OF THE SANTA CRUZ DO SUL MAYORAL ELECTION 2016 EQUALS 4342.8"
+    },
+    {
+      "id": "4651",
+      "uri": "http://www.wikidata.org/entity/Q11862866",
+      "question": null
+    },
+    {
+      "id": "19249",
+      "uri": "http://www.wikidata.org/entity/Q60376560",
+      "question": "Is the illiterate population of Shirsha 0?"
+    },
+    {
+      "id": "2895",
+      "uri": "http://www.wikidata.org/entity/Q1487246",
+      "question": "Which tram-train, with the maximum capacity, is normally used as ERROR1?"
+    },
+    {
+      "id": "6565",
+      "uri": "http://www.wikidata.org/entity/Q53337653",
+      "question": null
+    },
+    {
+      "id": "23796",
+      "uri": "http://www.wikidata.org/entity/Q60644899",
+      "question": "What are the film studio which start with the letter s"
+    },
+    {
+      "id": "19302",
+      "uri": "http://www.wikidata.org/entity/Q60675995",
+      "question": "Is it true that the number of blank votes in the Volta Redonda mayoral election, 2016 - first round equaled to 6454?"
+    },
+    {
+      "id": "4431",
+      "uri": "http://www.wikidata.org/entity/Q4127537",
+      "question": null
+    },
+    {
+      "id": "25431",
+      "uri": "http://www.wikidata.org/entity/Q62908818",
+      "question": "Name a music genre that starts with letter M"
+    },
+    {
+      "id": "3146",
+      "uri": "http://www.wikidata.org/entity/Q48769471",
+      "question": "Name the Duplex stainless steel that is used in the food industry and has the most amount of Young's modulus?"
+    },
+    {
+      "id": "5638",
+      "uri": "http://www.wikidata.org/entity/Q1204819",
+      "question": null
+    },
+    {
+      "id": "22418",
+      "uri": "http://www.wikidata.org/entity/Q15783967",
+      "question": "Who was the horse of Napoleon?"
+    },
+    {
+      "id": "8733",
+      "uri": "http://www.wikidata.org/entity/Q10683773",
+      "question": null
+    },
+    {
+      "id": "5566",
+      "uri": "http://www.wikidata.org/entity/Q27016924",
+      "question": null
+    },
+    {
+      "id": "19197",
+      "uri": "http://www.wikidata.org/entity/Q59927276",
+      "question": "Is the collection or exhibition size Employment Applications for Civilian Conservation Corps - Indian Division (CCC-ID) Enrollees less than 0?"
+    },
+    {
+      "id": "19544",
+      "uri": "http://www.wikidata.org/entity/Q61907295",
+      "question": "Is the minimum age for the Use of Mometasone Eluting Stent in Choanal Atresia equal to 8.0?"
+    },
+    {
+      "id": "8385",
+      "uri": "http://www.wikidata.org/entity/Q11065738",
+      "question": null
+    },
+    {
+      "id": "18106",
+      "uri": "http://www.wikidata.org/entity/Q61588198",
+      "question": "Is the size of the team at finish for the women's doubles less than 1.6?"
+    },
+    {
+      "id": "25502",
+      "uri": "http://www.wikidata.org/entity/Q5730865",
+      "question": "What what ismunicipality of Spain contains settlement Bobadilla and also which that starts with g"
+    },
+    {
+      "id": "18686",
+      "uri": "http://www.wikidata.org/entity/Q1205324",
+      "question": "Is it true that the quantity buried of the Insterburg German military cemetery equals to 6930?"
+    },
+    {
+      "id": "17992",
+      "uri": "http://www.wikidata.org/entity/Q16345181",
+      "question": "Is it true that the number of household of the vadlavanipalle is equal to 0.0?"
+    },
+    {
+      "id": "19560",
+      "uri": "http://www.wikidata.org/entity/Q59927299",
+      "question": "Is the collection or exhibition size of the Schedule of Sales of Townsite Lots less than 0.0?"
+    },
+    {
+      "id": "19553",
+      "uri": "http://www.wikidata.org/entity/Q61868561",
+      "question": "Does the Parintins municipal election, 2016 for Councillor abstentions equal 16041.6?"
+    }
+  ]
+}

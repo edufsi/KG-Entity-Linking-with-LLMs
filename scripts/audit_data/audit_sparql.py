@@ -66,6 +66,7 @@ def main():
                                     .replace("http://dbpedia.org/property/", "dbp:")
             
             if uri_curta in todas_extraidas:
+                print(f"✅ [QID {id_pergunta}] URI encontrada no índice: {uri_curta}")
                 stats["uris_ok"] += 1
             else:
                 pergunta_completa = False
@@ -103,3 +104,14 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# TESTE
+"""
+python3 scripts/audit_data/audit_sparql.py --benchmark lcquad-uris-test-data.json --prefix /mnt/d/data/indexes/2016-04/dbpedia_2016_04_virtuoso --endpoint http://localhost:8890/sparql --output relatorio_sparql_lcquad_test.json
+"""
+
+# TREINO
+"""
+python3 scripts/audit_data/audit_sparql.py --benchmark lcquad-uris-train-data.json --prefix /mnt/d/data/indexes/2016-04/dbpedia_2016_04_virtuoso --endpoint http://localhost:8890/sparql --output relatorio_sparql_lcquad_train.json
+"""

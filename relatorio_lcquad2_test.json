@@ -1,0 +1,208 @@
+{
+  "total_perguntas": 6046,
+  "cobertura_total_perguntas": 6006,
+  "uris_avaliadas": 8646,
+  "uris_encontradas_no_indice": 8606,
+  "falha_extracao": [
+    {
+      "id": "18599",
+      "uri": "http://www.wikidata.org/entity/Q61868538",
+      "question": "Is the number of blank votes in the Rio Grande municipal election, 2016 for Councillor equal to 7170?"
+    },
+    {
+      "id": "18234",
+      "uri": "http://www.wikidata.org/entity/Q61933389",
+      "question": "DOES THE SPECIFIC AGE INSIDE FICTIONAL UNIVERSE OF THE DR.LANYON EQUALS 50"
+    },
+    {
+      "id": "22154",
+      "uri": "http://www.wikidata.org/entity/Q60539481",
+      "question": "What is the negative emotion associated with a medical condition that is treated with phenol?"
+    },
+    {
+      "id": "18566",
+      "uri": "http://www.wikidata.org/entity/Q61868532",
+      "question": "Is the number of blank votes of the Ipatinga municipal election, 2016 for Cauncillor equal to 6248"
+    },
+    {
+      "id": "18826",
+      "uri": "http://www.wikidata.org/entity/Q61868534",
+      "question": "Is the number of abstentions of the Altamira minicipal election, 2016 for councillor greater than 19848?"
+    },
+    {
+      "id": "2850",
+      "uri": "http://www.wikidata.org/entity/Q47371077",
+      "question": "What is the largest set of numbers that include negative integers?"
+    },
+    {
+      "id": "18916",
+      "uri": "http://www.wikidata.org/entity/Q62707823",
+      "question": "Is the specific age inside fictional universe of the Lilith equal to 27?"
+    },
+    {
+      "id": "19494",
+      "uri": "http://www.wikidata.org/entity/Q61675352",
+      "question": "Is the specific rotation of Eu(hfc)3 greater than 189.6?"
+    },
+    {
+      "id": "18746",
+      "uri": "http://www.wikidata.org/entity/Q61702923",
+      "question": "Is it true that the duration of the 2079-2080 one-year-period equals to 1?"
+    },
+    {
+      "id": "9081",
+      "uri": "http://www.wikidata.org/entity/Q55438132",
+      "question": null
+    },
+    {
+      "id": "19343",
+      "uri": "http://www.wikidata.org/entity/Q61868595",
+      "question": "Is the number of spoilt votes for the 2016 Sinop municipal election for Councillor fewer than 2129.6?"
+    },
+    {
+      "id": "5812",
+      "uri": "http://www.wikidata.org/entity/Q18683398",
+      "question": null
+    },
+    {
+      "id": "24858",
+      "uri": "http://www.wikidata.org/entity/Q443814",
+      "question": "what are realm of the death which start with the letter s"
+    },
+    {
+      "id": "23746",
+      "uri": "http://www.wikidata.org/entity/Q60539481",
+      "question": "tell me about negative emotion that contains the word worry in their name"
+    },
+    {
+      "id": "4315",
+      "uri": "http://www.wikidata.org/entity/Q13205130",
+      "question": null
+    },
+    {
+      "id": "19496",
+      "uri": "http://www.wikidata.org/entity/Q60379013",
+      "question": "Is it true that the literate population of Bishnubati equals to 0?"
+    },
+    {
+      "id": "23955",
+      "uri": "http://www.wikidata.org/entity/Q13418847",
+      "question": "TELL ME HISTORICAL EVENT WHOSE NAME HAS THE WORD WAR IN IT."
+    },
+    {
+      "id": "3178",
+      "uri": "http://www.wikidata.org/entity/Q30127558",
+      "question": "What state in Germany has the least amount of vehicles per capita?"
+    },
+    {
+      "id": "2734",
+      "uri": "http://www.wikidata.org/entity/Q21073026",
+      "question": "Which flammable gas has the highest solubility?"
+    },
+    {
+      "id": "24114",
+      "uri": "http://www.wikidata.org/entity/Q60054001",
+      "question": "What are the space program which start with the letter s"
+    },
+    {
+      "id": "24339",
+      "uri": "http://www.wikidata.org/entity/Q60029820",
+      "question": "What FFH habitat starts with \"v\"?"
+    },
+    {
+      "id": "5052",
+      "uri": "http://www.wikidata.org/entity/Q18155970",
+      "question": null
+    },
+    {
+      "id": "19778",
+      "uri": "http://www.wikidata.org/entity/Q60539481",
+      "question": "What emotional side effect can be caused by aspirin ?"
+    },
+    {
+      "id": "4815",
+      "uri": "http://www.wikidata.org/entity/Q1095574",
+      "question": null
+    },
+    {
+      "id": "18367",
+      "uri": "http://www.wikidata.org/entity/Q60040058",
+      "question": "Is the vertical depth of the CHairburun equal to 0?"
+    },
+    {
+      "id": "3546",
+      "uri": "http://www.wikidata.org/entity/Q41217612",
+      "question": "Give the swiss federal popular initiative with the lowest votes received whose significant event is ERROR1?"
+    },
+    {
+      "id": "8307",
+      "uri": "http://www.wikidata.org/entity/Q55000968",
+      "question": null
+    },
+    {
+      "id": "3299",
+      "uri": "http://www.wikidata.org/entity/Q42721651",
+      "question": "Name the secular state with lowest exports whose permanent duplicated item is ERROR1?"
+    },
+    {
+      "id": "25322",
+      "uri": "http://www.wikidata.org/entity/Q62078547",
+      "question": "Name a public research university that starts with letter M"
+    },
+    {
+      "id": "9052",
+      "uri": "http://www.wikidata.org/entity/Q4322516",
+      "question": null
+    },
+    {
+      "id": "3611",
+      "uri": "http://www.wikidata.org/entity/Q28664827",
+      "question": null
+    },
+    {
+      "id": "19874",
+      "uri": "http://www.wikidata.org/entity/Q60539481",
+      "question": "who  is the negative emotion for drug used for treatment of cocaine?"
+    },
+    {
+      "id": "4697",
+      "uri": "http://www.wikidata.org/entity/Q987962",
+      "question": null
+    },
+    {
+      "id": "21762",
+      "uri": "http://www.wikidata.org/entity/Q11790203",
+      "question": "Which is the branch of chemistry that is the opposite of the organic chemisty?"
+    },
+    {
+      "id": "22203",
+      "uri": "http://www.wikidata.org/entity/Q60589804",
+      "question": "When was Emmanuel Macron campaigning for the presidency?"
+    },
+    {
+      "id": "6036",
+      "uri": "http://www.wikidata.org/entity/Q27929102",
+      "question": null
+    },
+    {
+      "id": "19131",
+      "uri": "http://www.wikidata.org/entity/Q62012441",
+      "question": "Is the volume as quantity of Pn - 5 equal to 0.006?"
+    },
+    {
+      "id": "3439",
+      "uri": "http://www.wikidata.org/entity/Q29949596",
+      "question": "Which military cemetery has the smallest number of graves with \"error1\"?"
+    },
+    {
+      "id": "24056",
+      "uri": "http://www.wikidata.org/entity/Q60680430",
+      "question": "which branch of psychology starts with p"
+    },
+    {
+      "id": "18588",
+      "uri": "http://www.wikidata.org/entity/Q61729686",
+      "question": "Is it true that the maximum age of the Comparison of Treadmill and Whole Body Vibration Training in Children with Attention Deficit Hyperactivity Disorder equals to 11?"
+    }
+  ]
+}

@@ -3,19 +3,26 @@ import argparse
 from hdt import HDTDocument
 
 def check_uri_in_hdt(documento_hdt, uri):
-    """Verifica se a URI existe como sujeito, predicado ou objeto no arquivo HDT."""
-    # 1. Checa como sujeito
-    triplas, _ = documento_hdt.search_triples(uri, "", "")
-    if len(list(triplas)) > 0: return True
+    """Verifica se a URI existe como sujeito, objeto ou predicado de forma O(1)."""
     
-    # 2. Checa como objeto
-    triplas, _ = documento_hdt.search_triples("", "", uri)
-    if len(list(triplas)) > 0: return True
+    # Vamos iterar sobre os 3 padrões de busca (Sujeito, Objeto, Predicado)
+    padroes = [
+        (uri, "", ""),  # 1. Checa como sujeito
+        ("", "", uri),  # 2. Checa como objeto
+        ("", uri, "")   # 3. Checa como predicado
+    ]
     
-    # 3. Checa como predicado (relação)
-    triplas, _ = documento_hdt.search_triples("", uri, "")
-    if len(list(triplas)) > 0: return True
-    
+    for s, p, o in padroes:
+        triplas, cardinalidade = documento_hdt.search_triples(s, p, o)
+        
+        # Se o índice do HDT já sabe que tem mais de 0, retorna instantaneamente
+        if cardinalidade > 0:
+            return True
+            
+        # Fallback de segurança (caso o índice de cardinalidade falhe, tentamos pegar APENAS o 1º elemento)
+        if next(triplas, None) is not None:
+            return True
+            
     return False
 
 def main():
@@ -52,7 +59,11 @@ def main():
     }
     
     print("\n🔍 Executando auditoria via HDT...")
+
+    dataset = dataset if isinstance(dataset, list) else dataset.get("questions", [])
+
     for idx, item in enumerate(dataset):
+        print(item)
         id_pergunta = item.get("id", str(idx))
         target_uris = item.get("target_uris", [])
         
@@ -101,3 +112,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# TREINO
+"""
+python3 scripts/audit_data/audit_hdt.py --benchmark qald-9-train.json --prefix /mnt/d/data/indexes/2016-10/dbpedia_2016_10_hdt --hdt /mnt/d/dbpedia2016-10.hdt --output relatorio_hdt_qald9_train.json
+"""
+
+# TESTE
+"""
+python3 scripts/audit_data/audit_hdt.py --benchmark qald-9-test.json --prefix /mnt/d/data/indexes/2016-10/dbpedia_2016_10_hdt --hdt /mnt/d/dbpedia2016-10.hdt --output relatorio_hdt_qald9_test.json
+"""

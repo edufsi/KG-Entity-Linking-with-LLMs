@@ -1,0 +1,153 @@
+{
+  "total_perguntas": 558,
+  "cobertura_total_perguntas": 525,
+  "uris_avaliadas": 1532,
+  "uris_encontradas_no_indice": 1498,
+  "falhas_para_resgatar": [
+    {
+      "id": "214",
+      "uri": "dbr:Skateboarder",
+      "question": "Give me all professional skateboarders from Sweden."
+    },
+    {
+      "id": "166",
+      "uri": "dbr:Academy_Award",
+      "question": "Which computer scientist won an oscar?"
+    },
+    {
+      "id": "139",
+      "uri": "dbr:Surfer",
+      "question": "Which professional surfers were born in Australia?"
+    },
+    {
+      "id": "125",
+      "uri": "http://www.w3.org/2001/XMLSchema#date",
+      "question": "How many years was the Ford Model T manufactured?"
+    },
+    {
+      "id": "209",
+      "uri": "dbr:People's_Republic_of_China",
+      "question": "Give me all taikonauts."
+    },
+    {
+      "id": "212",
+      "uri": "dbr:Medical",
+      "question": "Which companies work in the aerospace industry as well as in medicine?"
+    },
+    {
+      "id": "107",
+      "uri": "http://xmlns.com/foaf/0.1/gender",
+      "question": "Who was the father of Queen Elizabeth II?"
+    },
+    {
+      "id": "163",
+      "uri": "http://www.w3.org/2002/07/owl#Thing",
+      "question": "Give me all chemical elements."
+    },
+    {
+      "id": "167",
+      "uri": "dbr:Glasgow_International_Airport",
+      "question": "Which subsidiary of TUI Travel serves both Glasgow and Dublin?"
+    },
+    {
+      "id": "9",
+      "uri": "http://dbpedia.org/class/yago/City108524735",
+      "question": "In which city is the headquarter of Air China?"
+    },
+    {
+      "id": "194",
+      "uri": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+      "question": "Which U.S. state has the abbreviation MN?"
+    },
+    {
+      "id": "81",
+      "uri": "http://dbpedia.org/class/yago/WikicatStatesOfTheUnitedStates",
+      "question": "Butch Otter is the governor of which U.S. state?"
+    },
+    {
+      "id": "6",
+      "uri": "http://dbpedia.org/class/yago/WikicatJapaneseMusicalInstruments",
+      "question": "Are Taiko some kind of Japanese musical instrument?"
+    },
+    {
+      "id": "210",
+      "uri": "http://dbpedia.org/class/yago/WikicatMonarchsOfTheUnitedKingdom",
+      "question": "Which monarchs of the United Kingdom were married to a German?"
+    },
+    {
+      "id": "199",
+      "uri": "http://dbpedia.org/class/yago/ArgentineFilms",
+      "question": "Give me all Argentine films."
+    },
+    {
+      "id": "117",
+      "uri": "http://dbpedia.org/class/yago/WikicatAmericanVegans",
+      "question": "Is Pamela Anderson a vegan?"
+    },
+    {
+      "id": "207",
+      "uri": "http://dbpedia.org/class/yago/WikicatDaughtersOfBritishEarls",
+      "question": "Which daughters of British earls died at the same place they were born at?"
+    },
+    {
+      "id": "38",
+      "uri": "http://dbpedia.org/class/yago/WikicatFrisianIslands",
+      "question": "Give me all Frisian islands that belong to the Netherlands."
+    },
+    {
+      "id": "115",
+      "uri": "dbr:Category:Rivers_and_streams_of_South_Carolina",
+      "question": "How many rivers and lakes are in South Carolina?"
+    },
+    {
+      "id": "115",
+      "uri": "dbr:Mount_McKinley",
+      "question": "In which U.S. state is Mount McKinley located?"
+    },
+    {
+      "id": "229",
+      "uri": "dbr:8th_President_of_the_United_States",
+      "question": "Who is 8th president of US?"
+    },
+    {
+      "id": "316",
+      "uri": "dbr:Slovenia",
+      "question": "How many ethnic groups live in Slovenia?"
+    },
+    {
+      "id": "103",
+      "uri": "http://dbpedia.org/class/yago/WikicatEatingDisorders",
+      "question": "Give me all types of eating disorders."
+    },
+    {
+      "id": "116",
+      "uri": "dbo:Alliance",
+      "question": "What airlines are part of the SkyTeam alliance?"
+    },
+    {
+      "id": "143",
+      "uri": "http://dbpedia.org/class/yago/LakesOfDenmark",
+      "question": "Give me a list of all lakes in Denmark."
+    },
+    {
+      "id": "160",
+      "uri": "dbr:Battlestar_Galactica_%281978_TV_series%29",
+      "question": "Does the new Battlestar Galactica series have more episodes than the old one?"
+    },
+    {
+      "id": "160",
+      "uri": "dbr:Battlestar_Galactica_%282004_TV_series%29",
+      "question": "Does the new Battlestar Galactica series have more episodes than the old one?"
+    },
+    {
+      "id": "219",
+      "uri": "http://dbpedia.org/class/yago/WikicatEnglishMonarchs",
+      "question": "Who was the first King of England?"
+    },
+    {
+      "id": "374",
+      "uri": "dbo:website",
+      "question": "Does Abraham Lincoln's death place have a website?"
+    }
+  ]
+}

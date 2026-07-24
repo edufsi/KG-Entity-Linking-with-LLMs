@@ -1,0 +1,118 @@
+{
+  "dbr:Battlestar_Galactica_%281978_TV_series%29": {
+    "name": "Battlestar Galactica %281978 TV series%29",
+    "description": "Battlestar Galactica %281978 TV series%29"
+  },
+  "http://dbpedia.org/class/yago/WikicatMonarchsOfTheUnitedKingdom": {
+    "name": "Wikicat Monarchs Of The United Kingdom",
+    "description": "Wikicat Monarchs Of The United Kingdom"
+  },
+  "http://dbpedia.org/class/yago/WikicatEnglishMonarchs": {
+    "name": "Wikicat English Monarchs",
+    "description": "Wikicat English Monarchs"
+  },
+  "http://dbpedia.org/ontology/Alliance": {
+    "name": "Alliance",
+    "description": "Alliance"
+  },
+  "http://www.w3.org/2002/07/owl#Thing": {
+    "name": "Thing",
+    "description": "Thing"
+  },
+  "dbr:Mount_McKinley": {
+    "name": "Mount Mc Kinley",
+    "description": "Mount Mc Kinley"
+  },
+  "http://dbpedia.org/class/yago/WikicatFrisianIslands": {
+    "name": "Wikicat Frisian Islands",
+    "description": "Wikicat Frisian Islands"
+  },
+  "http://dbpedia.org/class/yago/LakesOfDenmark": {
+    "name": "Lakes Of Denmark",
+    "description": "Lakes Of Denmark"
+  },
+  "http://dbpedia.org/class/yago/WikicatDaughtersOfBritishEarls": {
+    "name": "Wikicat Daughters Of British Earls",
+    "description": "Wikicat Daughters Of British Earls"
+  },
+  "dbr:8th_President_of_the_United_States": {
+    "name": "8th President of the United States",
+    "description": "8th President of the United States"
+  },
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString": {
+    "name": "rdf:langString",
+    "description": "rdf:langString"
+  },
+  "dbr:Category:Rivers_and_streams_of_South_Carolina": {
+    "name": "Category:Rivers and streams of South Carolina",
+    "description": "Category:Rivers and streams of South Carolina"
+  },
+  "http://xmlns.com/foaf/0.1/gender": {
+    "name": "gender",
+    "description": "gender"
+  },
+  "http://dbpedia.org/class/yago/WikicatStatesOfTheUnitedStates": {
+    "name": "Wikicat States Of The United States",
+    "description": "Wikicat States Of The United States"
+  },
+  "dbr:People's_Republic_of_China": {
+    "name": "People's Republic of China",
+    "description": "People's Republic of China"
+  },
+  "http://dbpedia.org/ontology/website": {
+    "name": "website",
+    "description": "website"
+  },
+  "dbr:Academy_Award": {
+    "name": "Academy Award",
+    "description": "Academy Award"
+  },
+  "dbr:Medical": {
+    "name": "Medical",
+    "description": "Medical"
+  },
+  "dbr:Battlestar_Galactica_%282004_TV_series%29": {
+    "name": "Battlestar Galactica %282004 TV series%29",
+    "description": "Battlestar Galactica %282004 TV series%29"
+  },
+  "http://dbpedia.org/class/yago/WikicatAmericanVegans": {
+    "name": "Wikicat American Vegans",
+    "description": "Wikicat American Vegans"
+  },
+  "http://www.w3.org/2001/XMLSchema#date": {
+    "name": "xsd:date",
+    "description": "xsd:date"
+  },
+  "dbr:Slovenia": {
+    "name": "Slovenia",
+    "description": "Slovenia"
+  },
+  "dbr:Skateboarder": {
+    "name": "Skateboarder",
+    "description": "Skateboarder"
+  },
+  "dbr:Surfer": {
+    "name": "Surfer",
+    "description": "Surfer"
+  },
+  "http://dbpedia.org/class/yago/ArgentineFilms": {
+    "name": "Argentine Films",
+    "description": "Argentine Films"
+  },
+  "http://dbpedia.org/class/yago/City108524735": {
+    "name": "City108524735",
+    "description": "City108524735"
+  },
+  "http://dbpedia.org/class/yago/WikicatEatingDisorders": {
+    "name": "Wikicat Eating Disorders",
+    "description": "Wikicat Eating Disorders"
+  },
+  "dbr:Glasgow_International_Airport": {
+    "name": "Glasgow International Airport",
+    "description": "Glasgow International Airport"
+  },
+  "http://dbpedia.org/class/yago/WikicatJapaneseMusicalInstruments": {
+    "name": "Wikicat Japanese Musical Instruments",
+    "description": "Wikicat Japanese Musical Instruments"
+  }
+}

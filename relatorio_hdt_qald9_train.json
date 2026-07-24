@@ -1,0 +1,80 @@
+{
+  "total_perguntas": 408,
+  "cobertura_total_perguntas": 395,
+  "uris_avaliadas": 1095,
+  "uris_encontradas_no_indice": 1081,
+  "falha_extracao (existe no HDT)": [
+    {
+      "id": "115",
+      "uri": "dbr:Mount_McKinley",
+      "question": "In which U.S. state is Mount McKinley located?"
+    },
+    {
+      "id": "229",
+      "uri": "dbr:8th_President_of_the_United_States",
+      "question": "Who is 8th president of US?"
+    },
+    {
+      "id": "316",
+      "uri": "dbr:Slovenia",
+      "question": "How many ethnic groups live in Slovenia?"
+    }
+  ],
+  "falha_base (nao existe no HDT)": [
+    {
+      "id": "16",
+      "uri": "http://dbpedia.org/class/yago/WikicatStatesOfTheUnitedStates",
+      "question": "Which state of the USA has the highest population density?"
+    },
+    {
+      "id": "25",
+      "uri": "http://dbpedia.org/class/yago/WikicatStatesOfTheUnitedStates",
+      "question": "Which U.S. states are in the same timezone as Utah?"
+    },
+    {
+      "id": "26",
+      "uri": "http://dbpedia.org/class/yago/WikicatStatesOfTheUnitedStates",
+      "question": "Which U.S. states possess gold minerals?"
+    },
+    {
+      "id": "103",
+      "uri": "http://dbpedia.org/class/yago/WikicatEatingDisorders",
+      "question": "Give me all types of eating disorders."
+    },
+    {
+      "id": "108",
+      "uri": "http://dbpedia.org/class/yago/WikicatStatesOfTheUnitedStates",
+      "question": "Which U.S. states are in the same time zone as Utah?"
+    },
+    {
+      "id": "116",
+      "uri": "dbo:Alliance",
+      "question": "What airlines are part of the SkyTeam alliance?"
+    },
+    {
+      "id": "143",
+      "uri": "http://dbpedia.org/class/yago/LakesOfDenmark",
+      "question": "Give me a list of all lakes in Denmark."
+    },
+    {
+      "id": "160",
+      "uri": "dbr:Battlestar_Galactica_%281978_TV_series%29",
+      "question": "Does the new Battlestar Galactica series have more episodes than the old one?"
+    },
+    {
+      "id": "160",
+      "uri": "dbr:Battlestar_Galactica_%282004_TV_series%29",
+      "question": "Does the new Battlestar Galactica series have more episodes than the old one?"
+    },
+    {
+      "id": "219",
+      "uri": "http://dbpedia.org/class/yago/WikicatEnglishMonarchs",
+      "question": "Who was the first King of England?"
+    },
+    {
+      "id": "374",
+      "uri": "dbo:website",
+      "question": "Does Abraham Lincoln's death place have a website?"
+    }
+  ]
+}

@@ -1,120 +1,89 @@
 import os
-import re
-import joblib
-from rank_bm25 import BM25Okapi
+import json
+from pyserini.search.lucene import LuceneSearcher
 
-def tokenizar_rapido(texto):
+def carregar_indice_bm25(caminho_indice_lucene):
     """
-    Tokenização ultrarrápida baseada em Regex.
-    Remove pontuações severas e converte para minúsculo.
-    É muito mais rápida que o nltk.word_tokenize para construir grandes índices BM25.
+    Conecta ao índice Lucene salvo no disco via Pyserini.
+    A inicialização é quase instantânea e não consome RAM.
     """
-    if not texto:
+    if not os.path.exists(caminho_indice_lucene):
+        raise FileNotFoundError(f"Índice Lucene não encontrado em: {caminho_indice_lucene}")
+        
+    print(f"⚡ Conectando ao índice Lucene em: {caminho_indice_lucene}...")
+    
+    searcher = LuceneSearcher(caminho_indice_lucene)
+    
+    # Configura o analisador léxico interno para inglês (otimiza stopwords e stemming)
+    searcher.set_language('en') 
+    
+    return searcher
+
+def buscar_bm25(query, searcher, top_k=10):
+    """
+    Executa a busca lexical ultra-rápida direto no disco.
+    """
+    if not query or not searcher:
         return []
-    # Mantém apenas caracteres alfanuméricos e descarta pontuação solta
-    return re.findall(r'\b\w+\b', texto.lower())
 
-def preparar_texto_entidade_bm25(nome, descricao, aliases=None):
-    """
-    TRUQUE DE ENGENHARIA: Repetimos o nome da entidade 3 vezes para dar mais
-    peso sintático ao rótulo exato (exact match) em relação às palavras da descrição.
-    """
-    partes = [nome, nome, nome] # Peso 3x para o rótulo principal
-    
-    if aliases:
-        if isinstance(aliases, list):
-            partes.extend(aliases)
-        else:
-            partes.append(str(aliases))
-            
-    if descricao:
-        partes.append(descricao)
+    candidatos_uris = []
+    try:
+        # A mágica do Lucene acontece aqui (retorna objetos 'hits' já ordenados por score)
+        hits = searcher.search(query, k=top_k)
         
-    return " ".join(partes)
+        # Extraímos as URIs (docid) dos hits
+        for hit in hits:
+            candidatos_uris.append(hit.docid)
+            
+    except Exception as e:
+        print(f"⚠️ Erro na busca BM25 Pyserini: {e}")
+        
+    return candidatos_uris
 
-def construir_e_salvar_bm25(dict_entidades, caminho_saida_bm25):
+# =====================================================================
+# FUNÇÃO UTILITÁRIA PARA RECONSTRUIR O ÍNDICE (Substitui a antiga)
+# =====================================================================
+
+def gerar_jsonl_pyserini(dict_entidades, caminho_saida_jsonl, tipo_prefixo="dbr:"):
     """
-    Constrói o índice BM25 a partir do dicionário/JSON de entidades e salva no disco.
-    
-    dict_entidades deve ser no formato:
-    { "http://...": {"name": "...", "description": "..."}, ... }
-    OU uma lista de dicionários com chaves "uri"/"name"/"description".
+    Substitui a antiga 'construir_e_salvar_bm25'.
+    Prepara o arquivo .jsonl que será lido pelo comando de terminal do Pyserini.
+    Mantém o truque de engenharia de dar peso extra (3x) ao nome principal.
     """
-    print(f"Iniciando tokenizacao para o BM25 ({len(dict_entidades)} entidades)...")
+    print(f"⏳ Gerando arquivo JSONL para o Pyserini ({len(dict_entidades)} itens)...")
     
-    uris_ordenadas = []
-    textos_corpus = []
-    
-    # Suporta tanto formato dicionário quanto lista
-    itens = dict_entidades.items() if isinstance(dict_entidades, dict) else [
-        (item.get("uri", item.get("id")), item) for item in dict_entidades
-    ]
-    
-    for uri, dados in itens:
-        if isinstance(dados, str):
-            nome = uri.split(":", 1)[-1].replace("_", " ")
-            desc = dados
-            aliases = []
-        else:
-            nome = dados.get("name", dados.get("label", ""))
-            desc = dados.get("description", dados.get("descricao", dados.get("comment", "")))
-            aliases = dados.get("aliases", [])
-        
-        texto_otimizado = preparar_texto_entidade_bm25(nome, desc, aliases)
-        tokens = tokenizar_rapido(texto_otimizado)
-        
-        # Só indexamos entidades que possuem algum texto válido
-        if tokens:
-            uris_ordenadas.append(uri)
-            textos_corpus.append(tokens)
-            
-    print("Construindo estrutura matematica BM25Okapi...")
-    bm25_index = BM25Okapi(textos_corpus)
-    
-    # Empacotamos o índice E a ordem exata das URIs em um único pacote
-    pacote_bm25 = {
-        "bm25_index": bm25_index,
-        "uris_ordenadas": uris_ordenadas
-    }
-    
-    # Salva no disco usando compressão leve (rápido para ler/escrever)
-    print(f"Salvando indice BM25 em: {caminho_saida_bm25}")
-    pasta_saida = os.path.dirname(caminho_saida_bm25)
+    pasta_saida = os.path.dirname(caminho_saida_jsonl)
     if pasta_saida:
         os.makedirs(pasta_saida, exist_ok=True)
-    joblib.dump(pacote_bm25, caminho_saida_bm25, compress=3)
-    print("Indice BM25 salvo com sucesso!")
-    
-    return pacote_bm25
-
-def carregar_indice_bm25(caminho_arquivo_bm25):
-    """
-    Carrega o índice BM25 do disco em milissegundos.
-    """
-    if not os.path.exists(caminho_arquivo_bm25):
-        raise FileNotFoundError(f"Indice BM25 nao encontrado em: {caminho_arquivo_bm25}")
         
-    print(f"Carregando indice BM25 de: {caminho_arquivo_bm25}...")
-    pacote = joblib.load(caminho_arquivo_bm25)
-    return pacote["bm25_index"], pacote["uris_ordenadas"]
-
-def buscar_bm25(query, bm25_index, uris_ordenadas, top_k=10):
-    """
-    Executa a busca lexical sintática e retorna as URIs mais relevantes.
-    """
-    tokens_query = tokenizar_rapido(query)
-    if not tokens_query:
-        return []
-        
-    # get_scores calcula a relevância BM25 da query contra todo o corpus
-    doc_scores = bm25_index.get_scores(tokens_query)
-    
-    # Pegamos os índices dos maiores scores no array NumPy
-    top_indices = doc_scores.argsort()[::-1][:top_k]
-    
-    # Filtramos para retornar apenas se o score for maior que zero
-    uris_recuperadas = [
-        uris_ordenadas[i] for i in top_indices if doc_scores[i] > 0
-    ]
-    
-    return uris_recuperadas
+    with open(caminho_saida_jsonl, 'w', encoding='utf-8') as f:
+        for uri, dados in dict_entidades.items():
+            
+            # Extração do nome dependendo do formato do dicionário original
+            if isinstance(dados, str):
+                nome = uri.split(":", 1)[-1].replace("_", " ")
+                desc = dados
+            else:
+                nome = dados.get("name", dados.get("label", uri.split(":", 1)[-1].replace("_", " ")))
+                desc = dados.get("description", dados.get("descricao", ""))
+                
+            nome_limpo = nome.replace(tipo_prefixo, "").strip()
+            
+            # TRUQUE DE ENGENHARIA: Repetimos o nome da entidade 3 vezes 
+            # para dar mais peso sintático ao rótulo exato no índice BM25
+            partes = [nome_limpo, nome_limpo, nome_limpo]
+            if desc:
+                partes.append(desc)
+                
+            texto_otimizado = " ".join(partes)
+            
+            # O Pyserini EXIGE estritamente as chaves "id" e "contents"
+            doc = {
+                "id": uri,
+                "contents": texto_otimizado
+            }
+            f.write(json.dumps(doc, ensure_ascii=False) + '\n')
+            
+    print(f"✅ Arquivo salvo em: {caminho_saida_jsonl}")
+    print("💡 Lembrete: Para compilar o índice definitivo no disco, rode no terminal da pasta:")
+    print(f"python -m pyserini.index.lucene --collection JsonCollection --input {pasta_saida} --index sua_pasta_de_destino --generator DefaultLuceneDocumentGenerator --threads 4 --storePositions --storeDocvectors --storeRaw")
