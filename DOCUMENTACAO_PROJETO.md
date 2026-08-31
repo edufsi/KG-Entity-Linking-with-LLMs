@@ -150,12 +150,15 @@ O projeto passou a ter configuracoes versionadas:
 - `config_2016_10.py`;
 - `config.py`.
 
-O arquivo `config.py` escolhe dinamicamente qual versao carregar a partir da variavel de ambiente `DBPEDIA_VERSION`. Se ela nao for definida, o padrao atual e `2016_10`.
+O arquivo `config.py` escolhe dinamicamente qual versao carregar a partir da variavel de ambiente `DBPEDIA_VERSION`. Se ela nao for definida, o padrao atual e `2016_04`, que corresponde ao uso principal com LC-QuAD.
+
+As configs procuram os indices em `DBPEDIA_INDEX_ROOT`, quando essa variavel existe. Sem ela, tentam usar `/mnt/d/data/indexes` em WSL/Linux, `D:\data\indexes` no Windows e, por ultimo, `data/indexes` dentro do proprio repositorio.
 
 Isso permite executar o mesmo metodo contra indices diferentes da DBpedia, por exemplo:
 
 ```powershell
-DBPEDIA_VERSION=2016_04 python scripts/avaliar_benchmark.py --dataset_path data/raw/dataset_validacao_ablacao.json --dataset_module src.adapters.lcquad --method_module src.methods.llm_hybrid_bm25 --run_name lcquad_hybrid_bm25
+$env:DBPEDIA_VERSION = "2016_04"
+python src/pipeline/runner.py --dataset_path data/raw/lcquad-uris-test-data.json --dataset_module src.adapters.lcquad --method_module src.methods.llm_hybrid_bm25 --run_name lcquad_hybrid_bm25
 ```
 
 Na pratica, essa camada reconhece que a versao da DBpedia importa: datasets diferentes foram criados contra snapshots diferentes do grafo, e uma URI do gabarito pode existir em uma versao e faltar em outra.
@@ -185,7 +188,7 @@ O processo gera arquivos para entidades e relacoes separadamente:
 <prefix>_relations_index.bm25
 ```
 
-Ha tambem scripts auxiliares na raiz para auditoria, resgate, fusao e correcao de dados. Eles parecem ter sido usados para lidar com problemas praticos da pesquisa:
+Ha tambem scripts auxiliares em `scripts/soltos` e `scripts/audit_data` para auditoria, resgate, fusao e correcao de dados. Eles parecem ter sido usados para lidar com problemas praticos da pesquisa:
 
 - URIs esperadas que nao aparecem no indice local;
 - diferencas entre snapshots da DBpedia;
@@ -200,7 +203,7 @@ A avaliacao e feita por `scripts/avaliar_benchmark.py`, que delega para `src.pip
 Exemplo:
 
 ```powershell
-python scripts/avaliar_benchmark.py --dataset_path data/raw/qald_9_test.json --dataset_module src.adapters.qald9 --method_module src.methods.falcon --run_name falcon_qald9
+python src/pipeline/runner.py --dataset_path data/raw/qald-9-test.json --dataset_module src.adapters.qald9 --method_module src.methods.falcon --run_name falcon_qald9
 ```
 
 Cada execucao cria uma pasta em `resultados/<run_name>/` com:
@@ -249,9 +252,9 @@ Outro ponto forte e a preocupacao com cobertura do indice. Os scripts de auditor
 
 O repositorio ainda mistura codigo modular em `src/` com muitos scripts exploratorios na raiz. Isso e comum em pesquisa experimental, mas pode dificultar reproducibilidade se nao houver uma trilha clara de quais scripts fazem parte do pipeline oficial e quais sao historicos.
 
-Tambem ha sinais de transicao entre estrategias BM25 antigas e novas. O preparo de base ainda menciona `.bm25`, enquanto `bm25_utils.py` usa Lucene/Pyserini e espera uma pasta de indice Lucene. Vale alinhar nomes e formatos para evitar confusao futura.
+Tambem ha sinais de transicao entre estrategias BM25 antigas e novas. Na implementacao atual, o codigo usa o pacote `rank_bm25` (BM25Okapi) e empacota o indice como um arquivo serializado (`.bm25`) usando `joblib`. O script de preparo salva `<prefix>_entities_index.bm25` como um arquivo contendo o dicionario `{ "bm25_index": BM25Okapi_object, "uris_ordenadas": [...] }`. Atualizar a documentacao e os scripts auxiliares para refletir esse formato evita confusao com implementacoes baseadas em Lucene/Pyserini.
 
-Outro ponto e que alguns modulos importam diretamente `config_2016_10`, enquanto a intencao mais recente parece ser usar `config.py` com `DBPEDIA_VERSION`. Para experimentos comparando versoes, e melhor padronizar todos os imports de configuracao.
+Outro ponto e que alguns modulos importavam diretamente `config_2016_10`, o que pode causar inconsistencias. A abordagem padrao agora e usar o wrapper `config.py` que seleciona a versao via a variavel de ambiente `DBPEDIA_VERSION`. Padronize os imports com `from config import ...` e evite importar arquivos de versao `config_YYYY_MM` diretamente; isso facilita comparar experiments entre snapshots e garante que a escolha da versao seja centralizada.
 
 ## Resumo final
 

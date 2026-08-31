@@ -3,15 +3,16 @@ from src.methods import dbo_variants as base
 
 def describe_myself():
     return {
-        "nome_pipeline": "DBO Sem Descricao K=8 (FAISS Ancorado)",
+        "nome_pipeline": "DBO Sem Descricao K=10 (FAISS Ancorado)",
         "detalhes_metodologia": (
             "O LLM extrai apenas nomes de entidades, classes e conceitos, sem "
             "descricoes. A busca FAISS usa esses nomes com top_k=8 e a filtragem "
             "por LLM usa a lista de nomes extraidos como ancora."
         ),
         "modelo_llm": "gemma3:12b",
-        "top_k_faiss": 8,
-        "usar_cache_de": "log_qualitativo_pipeline_recuperacao_dbo_sem_descricao.jsonl",
+        "top_k_faiss": 10,
+        "top_k_antigo_cache": 50,
+        "usar_cache_de": "resultados/semantica_sem_descricao_primeira_etapa_k_50/log_pipeline.jsonl",
         "prompts_utilizados": {
             "extracao": base.PROMPT_EXTRACAO_SEM_DESCRICAO,
             "filtragem": base.PROMPT_FILTRAGEM_ANCORADA_SEM_DESCRICAO,

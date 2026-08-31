@@ -1,0 +1,27 @@
+AUDITORIA DO LOG: log_qualitativo_pipeline_recuperacao_dbo_sem_descricao_inicial_ancorado_k_8
+============================================================
+📊 RESUMO:
+  - Perguntas no Dataset original: 400
+  - Perguntas únicas no Log:       400
+  - Total de execuções avaliadas:  402
+  - Linhas com JSON quebrado:      0
+============================================================
+
+⚠️ 1. PERGUNTAS FALTANTES (0)
+   (Estão no dataset original, mas faltaram neste log)
+   -> Nenhuma! Log 100% completo.
+
+🔁 2. PERGUNTAS DUPLICADAS (2)
+   (O pipeline executou e salvou mais de uma vez)
+   - [2x] What is the purpose of some Maharashtran organizations?
+   - [2x] Name the agency of Election Commission of Thailand ?
+
+👻 3. PERGUNTAS ÓRFÃS (0)
+   (Estão no log, mas não existem no dataset original fornecido)
+   -> Nenhuma pergunta órfã.
+
+🐛 4. CAUSADORES DE FALSOS POSITIVOS DE RELAÇÃO (0)
+   (Perguntas que não buscam entidades, apenas propriedades/classes.
+    Na matemática antiga, como o pipeline não extraía relações,
+    a falta de predição gerava um 'True Negative' inflacionando o F1).
+   -> Nenhuma.

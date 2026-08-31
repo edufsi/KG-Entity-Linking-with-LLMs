@@ -1,0 +1,27 @@
+AUDITORIA DO LOG: log_qualitativo_pipeline_recuperacao_dbo_sem_descricao_k_8_ancorado
+============================================================
+📊 RESUMO:
+  - Perguntas no Dataset original: 400
+  - Perguntas únicas no Log:       398
+  - Total de execuções avaliadas:  398
+  - Linhas com JSON quebrado:      0
+============================================================
+
+⚠️ 1. PERGUNTAS FALTANTES (2)
+   (Estão no dataset original, mas faltaram neste log)
+   - Which person belongs to the board of Howard Hughes Medical Institute?
+   - What are the baseball players who played for San Francisco Giants?
+
+🔁 2. PERGUNTAS DUPLICADAS (0)
+   (O pipeline executou e salvou mais de uma vez)
+   -> Nenhuma duplicação encontrada.
+
+👻 3. PERGUNTAS ÓRFÃS (0)
+   (Estão no log, mas não existem no dataset original fornecido)
+   -> Nenhuma pergunta órfã.
+
+🐛 4. CAUSADORES DE FALSOS POSITIVOS DE RELAÇÃO (0)
+   (Perguntas que não buscam entidades, apenas propriedades/classes.
+    Na matemática antiga, como o pipeline não extraía relações,
+    a falta de predição gerava um 'True Negative' inflacionando o F1).
+   -> Nenhuma.

@@ -32,8 +32,8 @@ def describe_myself():
             "Na filtragem, o LLM é forçado a usar as entidades extraídas na etapa 1 como 'âncora'."
         ),
         "modelo_llm": "gemma3:12b",
-        "top_k_faiss": 8,
-        "top_k_bm25": 8,
+        "top_k_faiss": 10,
+        "top_k_bm25": 10,
         "usar_cache_de": None,
         "caminho_lucene": str(DEFAULT_LUCENE_INDEX_PATH),
         "caminho_faiss": str(DEFAULT_FAISS_PATH),

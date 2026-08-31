@@ -9,3 +9,4 @@ requests
 sentence-transformers
 torch
 ijson
+pyserini

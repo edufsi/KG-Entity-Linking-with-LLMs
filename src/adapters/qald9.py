@@ -1,16 +1,51 @@
 import json
 from src.common.dbpedia import eh_entidade, eh_relacao, extrair_uris_dbpedia, normalizar_uri
-
+import re
 
 def extrair_uris_do_sparql(sparql):
-    """Extrai todas as URIs da DBpedia (entidades, ontologias e propriedades)
-
-    de dentro da query SPARQL oficial do QALD-9.
+    """
+    Mapeia os PREFIX declarados, expande as variáveis na query 
+    e então extrai as URIs da DBpedia.
     """
     if not sparql:
         return []
 
-    return extrair_uris_dbpedia(sparql)
+    # 1. Extrair os mapeamentos do cabeçalho da query
+    prefix_pattern = re.compile(r"PREFIX\s+([a-zA-Z0-9_\-]+)\s*:\s*<([^>]+)>", re.IGNORECASE)
+    prefix_dict = {}
+    for match in prefix_pattern.finditer(sparql):
+        prefix_dict[match.group(1)] = match.group(2)
+
+    # 2. Adicionar prefixos padrão implícitos (muito comum em QALD não declarar todos)
+    fallbacks = {
+        "res": "http://dbpedia.org/resource/",
+        "dbr": "http://dbpedia.org/resource/",
+        "dbo": "http://dbpedia.org/ontology/",
+        "dbp": "http://dbpedia.org/property/",
+        "dbc": "http://dbpedia.org/resource/Category:",
+        "yago": "http://dbpedia.org/class/yago/"
+    }
+    for k, v in fallbacks.items():
+        if k not in prefix_dict:
+            prefix_dict[k] = v
+
+    # 3. Expandir os prefixos encontrados no meio da query
+    # Procura algo como 'dbc:Assassins_of_Julius_Caesar' (ignora a palavra PREFIX)
+    termo_prefixado_pattern = re.compile(r"(?<!PREFIX )([a-zA-Z0-9_\-]+):([a-zA-Z0-9_\-\(\)\.\,'\+%]+)")
+    
+    sparql_expandido = sparql
+    for match in termo_prefixado_pattern.finditer(sparql):
+        prefixo = match.group(1)
+        termo = match.group(2)
+        
+        if prefixo in prefix_dict:
+            url_completa = f"<{prefix_dict[prefixo]}{termo}>"
+            # Substitui o prefixado pela URL completa expandida
+            string_original = f"{prefixo}:{termo}"
+            sparql_expandido = sparql_expandido.replace(string_original, url_completa)
+
+    # 4. Agora que tudo foi expandido para 'http://...', roda o seu regex original
+    return extrair_uris_dbpedia(sparql_expandido)
 
 
 def carregar_dataset(caminho_dataset):

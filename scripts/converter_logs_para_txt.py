@@ -5,6 +5,16 @@ import os
 import importlib
 
 
+import sys
+
+# Garante que o Python consiga importar a pasta 'src' estando dentro de 'scripts'
+diretorio_atual = os.path.dirname(os.path.abspath(__file__))
+raiz_projeto = os.path.abspath(os.path.join(diretorio_atual, ".."))
+if raiz_projeto not in sys.path:
+    sys.path.insert(0, raiz_projeto)
+
+
+
 def carregar_gabarito(caminho_dataset, dataset_module=None):
     """Carrega o dataset e retorna um dicionário indexado pela pergunta."""
     gabarito = {}
@@ -27,7 +37,6 @@ def carregar_gabarito(caminho_dataset, dataset_module=None):
     return gabarito
 
 
-
 def processar_jsonl_para_txt(padrao_arquivos, caminho_dataset=None, dataset_module=None):
     # Encontra todos os arquivos JSONL que batem com o padrão
     arquivos = glob.glob(padrao_arquivos)
@@ -44,7 +53,6 @@ def processar_jsonl_para_txt(padrao_arquivos, caminho_dataset=None, dataset_modu
         print(f"⚙️ Convertendo: {os.path.basename(arquivo_jsonl)} -> {os.path.basename(arquivo_txt)}")
         
         try:
-
             gabarito = carregar_gabarito(caminho_dataset, dataset_module) if caminho_dataset else {}
 
             with open(arquivo_jsonl, 'r', encoding='utf-8') as f_in, \
@@ -75,34 +83,43 @@ def processar_jsonl_para_txt(padrao_arquivos, caminho_dataset=None, dataset_modu
                     etapa_2 = dados.get("etapa_2_faiss", dados.get("etapa_2_bm25", dados.get("etapa_2_hibrida", {})))
                     candidatos = etapa_2.get("lista_candidatos_recuperados", etapa_2.get("lista_candidatos_faiss_e_bm25", []))
                     
-
-                    etapa_3 = dados.get("etapa_3_filtragem", {})
+                    # CORREÇÃO 1: Evita erro se etapa_3_filtragem for explicitamente None
+                    etapa_3 = dados.get("etapa_3_filtragem") or {}
                     uris_finais = etapa_3.get("uris_finais", [])
                     
                     print(pergunta)
-                    print(gabarito.get(pergunta, ["N/A (Não encontrado no dataset fornecido)"]))
                     esperadas = gabarito.get(pergunta, ["N/A (Não encontrado no dataset fornecido)"])
-
+                    print(esperadas)
 
                     # Escrevendo no formato limpo e legível
                     f_out.write(f"📝 PERGUNTA:\n{pergunta}\n\n")
                     f_out.write(f"🤖 RESPOSTA LLM 1 (Extração Bruta):\n{resposta_llm_1.strip()}\n\n")
-                    f_out.write(f"🎯 ENTIDADES GERADAS (Âncora):\n{entidades_geradas}\n\n")
-                    f_out.write(f"🔍 CANDIDATOS RECUPERADOS (FAISS):\n")
-                    # Imprime os candidatos um por linha para ficar fácil de ler
+                    f_out.write(f"🎯 ENTIDADES GERADAS (Âncora):\n{json.dumps(entidades_geradas, indent=2, ensure_ascii=False)}\n\n")
+                    
+                    f_out.write(f"🔍 CANDIDATOS RECUPERADOS:\n")
+                    
+                    # CORREÇÃO 2: Lida com lista plana e lista de listas de forma elegante
                     if candidatos:
-                        for cand in candidatos:
-                            f_out.write(f"  - {cand}\n")
+                        for i, cand in enumerate(candidatos):
+                            if isinstance(cand, list):
+                                f_out.write(f"  [Entidade {i+1}]:\n")
+                                for sub_cand in cand:
+                                    f_out.write(f"    - {sub_cand}\n")
+                            else:
+                                f_out.write(f"  - {cand}\n")
                     else:
                         f_out.write("  [Nenhum candidato recuperado]\n")
 
-                    f_out.write(f"✅ GABARITO:\n")
-
+                    f_out.write(f"\n✅ GABARITO:\n")
                     for esp in esperadas:
                         f_out.write(f"  - {esp}\n")
-
                     
-                    f_out.write(f"\n URIS FINAIS (Filtro LLM 2):\n{uris_finais}\n")
+                    # Se não houve etapa 3 (uris_finais vazia e etapa_3 era None), avisa no log
+                    if uris_finais:
+                        f_out.write(f"\n🎯 URIS FINAIS (Filtro LLM 2):\n{uris_finais}\n")
+                    else:
+                        f_out.write(f"\n🎯 URIS FINAIS (Filtro LLM 2):\n  [Etapa pulada ou sem resultados]\n")
+                        
                     f_out.write("\n" + "-" * 80 + "\n\n")
                     
         except Exception as e:
@@ -114,6 +131,9 @@ if __name__ == "__main__":
     parser.add_argument("--dataset", type=str, help="Caminho do arquivo JSON de dataset para pegar o gabarito")
     parser.add_argument("--dataset_module", type=str, help="Ex: src.adapters.lcquad ou src.adapters.qald9")
 
-
     args = parser.parse_args()
     processar_jsonl_para_txt(args.padrao, args.dataset, args.dataset_module)
+
+
+
+# python scripts/converter_logs_para_txt.py resultados/semantica_sem_descricao_primeira_etapa_k_50/*.jsonl --dataset data/raw/lcquad-uris-test-data.json --dataset_module src.adapters.lcquad

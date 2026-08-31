@@ -1,19 +1,23 @@
-from pathlib import Path
+from config_paths import CACHE_DIR, DATA_DIR, RAW_DATA_DIR, RESULTS_DIR, ROOT_DIR, first_existing, index_root
 
 
-ROOT_DIR = Path(__file__).resolve().parent
-DATA_DIR = ROOT_DIR / "data"
-RAW_DATA_DIR = DATA_DIR / "raw"
-CACHE_DIR = DATA_DIR / "cache"
-INDEX_DIR = DATA_DIR / "indexes"
-RESULTS_DIR = ROOT_DIR / "resultados"
+INDEX_DIR = index_root()
+VERSION_INDEX_DIR = INDEX_DIR / "2016-10"
 
 DEFAULT_LLM_MODEL = "gemma3:12b"
 OLLAMA_URL = "http://localhost:11434/api/generate"
 BGE_MODEL_NAME = "BAAI/bge-base-en-v1.5"
 
-DEFAULT_ENTITY_JSON = INDEX_DIR / "2016-10/dbpedia_2016_10_hdt_entities.json"
-DEFAULT_MAPPING_PATH = INDEX_DIR / "2016-10/dbpedia_2016_10_hdt_mapping.json"
-DEFAULT_FAISS_PATH = INDEX_DIR / "2016-10/dbpedia_2016_10_hdt_entities_index.faiss"
-DEFAULT_BM25_PATH = INDEX_DIR / "2016-10/dbpedia_2016_10_hdt_entities_index.bm25"
-DEFAULT_LUCENE_INDEX_PATH = INDEX_DIR / "2016-10/lucene_entidades"
+DEFAULT_ENTITY_JSON = VERSION_INDEX_DIR / "dbpedia_2016_10_hdt_entities.json"
+DEFAULT_MAPPING_PATH = first_existing(
+    VERSION_INDEX_DIR / "dbpedia_2016_10_hdt_mapping.json",
+    VERSION_INDEX_DIR / "dbpedia_2016_10_hdt_entities_mapping.json",
+)
+DEFAULT_FAISS_PATH = first_existing(
+    VERSION_INDEX_DIR / "dbpedia_2016_10_hdt_entities_index.faiss",
+    VERSION_INDEX_DIR / "dbpedia_2016_10_hdt_entities_faiss.faiss",
+)
+DEFAULT_BM25_PATH = VERSION_INDEX_DIR / "dbpedia_2016_10_hdt_entities_index.bm25"
+DEFAULT_LUCENE_INDEX_PATH = VERSION_INDEX_DIR / "lucene_entidades"
+# Optional path for FAISS inverted lists data produced by on-disk IVF indexes
+DEFAULT_FAISS_IVFDATA = VERSION_INDEX_DIR / "dbpedia_2016_10_hdt_entities_index.ivfdata"

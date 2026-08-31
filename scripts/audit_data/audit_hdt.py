@@ -120,5 +120,5 @@ python3 scripts/audit_data/audit_hdt.py --benchmark qald-9-train.json --prefix /
 
 # TESTE
 """
-python3 scripts/audit_data/audit_hdt.py --benchmark qald-9-test.json --prefix /mnt/d/data/indexes/2016-10/dbpedia_2016_10_hdt --hdt /mnt/d/dbpedia2016-10.hdt --output relatorio_hdt_qald9_test.json
+python3 scripts/audit_data/audit_hdt.py --benchmark data/raw/qald-9-test.json --prefix /mnt/e/data/indexes/2016-10/dbpedia_2016_10_hdt --hdt /mnt/e/dbpedia2016-10/dbpedia2016-10.hdt --output relatorio_hdt_qald9_test.json
 """

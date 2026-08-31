@@ -1,6 +1,6 @@
-__pycache__
-data
-resultados
-venv39
+__pycache__/
+data/cache/
+data/indexes/
+resultados/
+venv39/
 *.ipynb
-*.nt

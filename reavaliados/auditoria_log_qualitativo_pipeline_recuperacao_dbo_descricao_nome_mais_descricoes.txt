@@ -1,0 +1,34 @@
+AUDITORIA DO LOG: log_qualitativo_pipeline_recuperacao_dbo_descricao_nome_mais_descricoes
+============================================================
+📊 RESUMO:
+  - Perguntas no Dataset original: 400
+  - Perguntas únicas no Log:       400
+  - Total de execuções avaliadas:  410
+  - Linhas com JSON quebrado:      0
+============================================================
+
+⚠️ 1. PERGUNTAS FALTANTES (0)
+   (Estão no dataset original, mas faltaram neste log)
+   -> Nenhuma! Log 100% completo.
+
+🔁 2. PERGUNTAS DUPLICADAS (9)
+   (O pipeline executou e salvou mais de uma vez)
+   - [3x] What are the common sports played by jamiatu Muslim mindanao and Polytechnic University of Philippines Taguig ?
+   - [2x] Which office holder's  military branch is Continental Army and vice president is John Adams?
+   - [2x] Which river's mouth is located in Gulf of Mexico and has source location as Itasca State Park ?
+   - [2x] How many cars are the predecessor of cars similar to the Pontiac G8?
+   - [2x] Name the  people whose residence is Beverly Hills, California?
+   - [2x] Which destination of the Novair International Airways is also the  predecessor of the Chevrolet Caprice?
+   - [2x] Give me the total number of Guests of the television episodes whose one of the  Guests is Michael Cristofer?
+   - [2x] What are the television shows whose company is Playtone?
+   - [2x] Is the Bucyrus MT6300AC assembled in north america?
+
+👻 3. PERGUNTAS ÓRFÃS (0)
+   (Estão no log, mas não existem no dataset original fornecido)
+   -> Nenhuma pergunta órfã.
+
+🐛 4. CAUSADORES DE FALSOS POSITIVOS DE RELAÇÃO (0)
+   (Perguntas que não buscam entidades, apenas propriedades/classes.
+    Na matemática antiga, como o pipeline não extraía relações,
+    a falta de predição gerava um 'True Negative' inflacionando o F1).
+   -> Nenhuma.

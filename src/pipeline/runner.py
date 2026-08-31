@@ -3,15 +3,44 @@ import os
 import argparse
 import importlib
 import re
+import sys
 from pathlib import Path
 from urllib.parse import unquote
 
-from config_2016_10 import RESULTS_DIR
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+for stream in (sys.stdout, sys.stderr):
+    if hasattr(stream, "reconfigure"):
+        stream.reconfigure(encoding="utf-8")
+
+from config import RAW_DATA_DIR, RESULTS_DIR
+
+
+def resolver_caminho_dataset(caminho_dataset):
+    caminho = Path(caminho_dataset)
+    if caminho.exists():
+        return caminho
+
+    candidatos = [
+        PROJECT_ROOT / caminho,
+        RAW_DATA_DIR / caminho,
+    ]
+
+    if not caminho.is_absolute() and caminho.parent == Path("."):
+        candidatos.extend(RAW_DATA_DIR.rglob(caminho.name))
+
+    for candidato in candidatos:
+        if candidato.exists():
+            return candidato
+
+    return caminho
 
 
 def parse_lista_k(valor):
     if not valor:
-        return [1, 3, 5, 8, 10, 20]
+        return [i for i in range(1, 51)]
 
     ks = []
     for parte in str(valor).split(","):
@@ -75,16 +104,9 @@ def mencao_compativel(predita, esperada):
     return predita == esperada or predita in esperada or esperada in predita
 
 
-def calcular_metricas_extracao_mencoes(entidades_geradas, uris_esperadas):
-    """Proxy de extração: compara nomes gerados com rótulos derivados das URIs gold.
-
-    Os datasets usados pelo runner trazem URIs esperadas, mas não spans/menções gold.
-    Por isso, esta métrica avalia se o nome extraído se aproxima do rótulo da URI
-    esperada, sem substituir uma anotação manual de menções.
-    """
-    preditas = nomes_extraidos(entidades_geradas)
-    esperadas = [rotulo_de_uri(uri) for uri in uris_esperadas]
-    esperadas = list(dict.fromkeys([nome for nome in esperadas if nome]))
+def _calcular_metricas_base(preditas, esperadas_brutas):
+    """Subfunção que realiza o cálculo matemático isolado para um conjunto de menções."""
+    esperadas = list(dict.fromkeys([nome for nome in esperadas_brutas if nome]))
 
     if not preditas and not esperadas:
         return 1.0, 1.0, 1.0, preditas, esperadas
@@ -101,7 +123,58 @@ def calcular_metricas_extracao_mencoes(entidades_geradas, uris_esperadas):
     precision = preditas_corretas / len(preditas)
     recall = esperadas_cobertas / len(esperadas)
     f1 = (2 * precision * recall) / (precision + recall) if (precision + recall) > 0 else 0.0
+    
     return precision, recall, f1, preditas, esperadas
+
+
+def calcular_metricas_extracao_mencoes(entidades_geradas, uris_esperadas, dataset_adapter):
+    """
+    Proxy de extração segregado: avalia menções de entidades e relações de forma independente.
+    """
+    # 1. Separar as URIs esperadas usando o adapter
+    esp_entidades = [u for u in uris_esperadas if dataset_adapter.eh_entidade(u)]
+    esp_relacoes = [u for u in uris_esperadas if dataset_adapter.eh_relacao(u)]
+
+    # Converte as URIs para os rótulos de texto esperados
+    rotulos_esp_entidades = [rotulo_de_uri(uri) for uri in esp_entidades]
+    rotulos_esp_relacoes = [rotulo_de_uri(uri) for uri in esp_relacoes]
+
+    # 2. Separar as menções preditas
+    # Supondo que 'entidades_geradas' seja um dicionário com chaves distintas.
+    # Caso seja uma lista plana no momento, tratamos como apenas entidades.
+    if isinstance(entidades_geradas, dict):
+        preditas_entidades = nomes_extraidos(entidades_geradas.get("entities", []))
+        preditas_relacoes = nomes_extraidos(entidades_geradas.get("relations", []))
+    else:
+        preditas_entidades = nomes_extraidos(entidades_geradas)
+        preditas_relacoes = []
+
+    # 3. Calcular métricas independentes
+    p_ent, r_ent, f1_ent, pred_ent, esp_ent = _calcular_metricas_base(
+        preditas_entidades, rotulos_esp_entidades
+    )
+    
+    p_rel, r_rel, f1_rel, pred_rel, esp_rel = _calcular_metricas_base(
+        preditas_relacoes, rotulos_esp_relacoes
+    )
+
+    # 4. Retornar um dicionário estruturado para o runner
+    return {
+        "entidades": {
+            "precision": round(p_ent, 4),
+            "recall": round(r_ent, 4),
+            "f1": round(f1_ent, 4),
+            "mencoes_preditas": pred_ent,
+            "mencoes_esperadas_proxy": esp_ent,
+        },
+        "relacoes": {
+            "precision": round(p_rel, 4),
+            "recall": round(r_rel, 4),
+            "f1": round(f1_rel, 4),
+            "mencoes_preditas": pred_rel,
+            "mencoes_esperadas_proxy": esp_rel,
+        }
+    }
 
 
 def ler_log_gerado_na_execucao(caminho_log, posicao_inicial, pergunta):
@@ -136,43 +209,66 @@ def extrair_candidatos_do_log(log_item):
         ):
             candidatos = etapa.get(chave_lista)
             if isinstance(candidatos, list):
+                # Se for lista de listas, devolve intacto
+                if len(candidatos) > 0 and isinstance(candidatos[0], list):
+                    return candidatos
+                # Se for lista plana, tira duplicatas e devolve
                 return list(dict.fromkeys(candidatos))
     return []
 
 
 def calcular_metricas_recuperacao(candidatos, uris_esperadas, valores_k):
-    candidatos = list(dict.fromkeys(candidatos or []))
+    # Garante que as URIs esperadas estejam normalizadas da mesma forma (vital!)
     esperadas = set(uris_esperadas or [])
     metricas = {}
 
+    # Checa se recebemos uma lista plana de strings em vez de lista de listas
+    is_flat_list = True
+    if candidatos and isinstance(candidatos[0], list):
+        is_flat_list = False
+
     for k in valores_k:
-        top_k = candidatos[:k]
-        set_top_k = set(top_k)
+        top_k_plano = []
+        
+        if is_flat_list:
+            # Se for lista plana, corta a lista toda (não faz Top K por entidade, mas evita o erro)
+            top_k_plano = candidatos[:k]
+        else:
+            # Se for lista de listas, faz o Top K por entidade com segurança
+            for lista_entidade in candidatos:
+                if isinstance(lista_entidade, list):
+                    top_k_plano.extend(lista_entidade[:k])
+
+        # Remove possíveis duplicatas mantendo a ordem
+        top_k_plano = list(dict.fromkeys(top_k_plano))
+        
+        # Calcula as métricas
+        set_top_k = set(top_k_plano)
         intersecao = set_top_k.intersection(esperadas)
 
-        if not esperadas and not top_k:
+        if not esperadas and not top_k_plano:
             precision = recall = hit = 1.0
-        elif not esperadas or not top_k:
+        elif not esperadas or not top_k_plano:
             precision = recall = hit = 0.0
         else:
-            precision = len(intersecao) / len(top_k)
+            precision = len(intersecao) / len(top_k_plano)
             recall = len(intersecao) / len(esperadas)
             hit = 1.0 if intersecao else 0.0
 
         metricas[str(k)] = {
-            "precision": precision,
-            "recall": recall,
+            "precision": round(precision, 4),
+            "recall": round(recall, 4),
             "hit": hit,
             "acertos": len(intersecao),
-            "total_candidatos_avaliados": len(top_k),
+            "total_candidatos_avaliados": len(top_k_plano),
             "total_esperadas": len(esperadas),
         }
 
     return metricas
 
-
 def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module_str, valores_k=None):
     valores_k = valores_k or [1, 3, 5, 8, 10, 20]
+    caminho_dataset = resolver_caminho_dataset(caminho_dataset)
     print(f"Carregando Metodo: {metodo_module_str}")
     print(f"Carregando Adaptador de Dataset: {dataset_module_str}")
     
@@ -204,6 +300,17 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
     soma_f1_ent = soma_prec_ent = soma_rec_ent = 0.0
     soma_f1_rel = soma_prec_rel = soma_rec_rel = 0.0
     soma_prec_ext = soma_rec_ext = soma_f1_ext = 0.0
+
+
+    soma_prec_ext_ent = 0.0
+    soma_rec_ext_ent = 0.0
+    soma_f1_ext_ent = 0.0
+
+    soma_prec_ext_rel = 0.0
+    soma_rec_ext_rel = 0.0
+    soma_f1_ext_rel = 0.0
+
+
     somas_recuperacao = {
         str(k): {"precision": 0.0, "recall": 0.0, "hit": 0.0}
         for k in valores_k
@@ -228,8 +335,19 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
         posicao_log = caminho_log_pipeline.stat().st_size if caminho_log_pipeline.exists() else 0
         log_item_execucao = {}
         try:
-            uris_preditas = metodo_el.executar_pipeline(pergunta, recursos)
-            uris_preditas = [dataset_adapter.normalizar_uri(u) for u in uris_preditas]
+            uris_preditas_brutas = metodo_el.executar_pipeline(pergunta, recursos)
+            
+            # Achatamento seguro e normalização
+            uris_preditas = []
+            for u in uris_preditas_brutas:
+                if isinstance(u, list):
+                    uris_preditas.extend([dataset_adapter.normalizar_uri(sub_u) for sub_u in u])
+                else:
+                    uris_preditas.append(dataset_adapter.normalizar_uri(u))
+                    
+            # Remove duplicatas mantendo a ordem (importante para a métrica geral não ser penalizada)
+            uris_preditas = list(dict.fromkeys(uris_preditas))
+            
             log_item_execucao = ler_log_gerado_na_execucao(caminho_log_pipeline, posicao_log, pergunta)
         except Exception as e:
             item_id = item.get("id", i)
@@ -249,26 +367,59 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
 
         etapa_1 = log_item_execucao.get("etapa_1_extracao", {})
         entidades_geradas = etapa_1.get("entidades_geradas", [])
-        p_ext, r_ext, f1_ext, mencoes_preditas, mencoes_esperadas = calcular_metricas_extracao_mencoes(
+
+        # 1. Calcula as métricas extraídas (recebendo o novo dicionário completo)
+        metricas_ext = calcular_metricas_extracao_mencoes(
             entidades_geradas,
             uris_esperadas,
+            dataset_adapter
         )
-        soma_prec_ext += p_ext; soma_rec_ext += r_ext; soma_f1_ext += f1_ext
+        
+        # 2. Atualiza os acumuladores globais (separando entidades e relações)
+        soma_prec_ext_ent += metricas_ext["entidades"]["precision"]
+        soma_rec_ext_ent += metricas_ext["entidades"]["recall"]
+        soma_f1_ext_ent += metricas_ext["entidades"]["f1"]
 
-        candidatos_recuperados = [
-            dataset_adapter.normalizar_uri(uri)
-            for uri in extrair_candidatos_do_log(log_item_execucao)
-        ]
+        soma_prec_ext_rel += metricas_ext["relacoes"]["precision"]
+        soma_rec_ext_rel += metricas_ext["relacoes"]["recall"]
+        soma_f1_ext_rel += metricas_ext["relacoes"]["f1"]
+
+        # 3. Prepara a lista de candidatos para o log (achatando com segurança, caso seja lista de listas)
+        candidatos_brutos = extrair_candidatos_do_log(log_item_execucao)
+        candidatos_recuperados = []
+        for item_cand in candidatos_brutos:
+            if isinstance(item_cand, list):
+                candidatos_recuperados.extend([dataset_adapter.normalizar_uri(u) for u in item_cand])
+            else:
+                candidatos_recuperados.append(dataset_adapter.normalizar_uri(item_cand))
+
+
+        # 4. Prepara a lista para o cálculo do hit@K
+        if len(candidatos_brutos) > 0 and isinstance(candidatos_brutos[0], list):
+            # Se for lista de listas: normaliza mantendo o agrupamento
+            candidatos_recuperados_por_entidade = [
+                [dataset_adapter.normalizar_uri(uri) for uri in sublista]
+                for sublista in candidatos_brutos
+            ]
+        else:
+            # Se for lista plana: apenas normaliza e mantém plana!
+            candidatos_recuperados_por_entidade = [
+                dataset_adapter.normalizar_uri(uri) for uri in candidatos_brutos
+            ]
+        
         metricas_recuperacao_k = calcular_metricas_recuperacao(
-            candidatos_recuperados,
+            candidatos_recuperados_por_entidade,
             uris_esperadas,
             valores_k,
         )
+
+
         for k, metricas_k in metricas_recuperacao_k.items():
             somas_recuperacao[k]["precision"] += metricas_k["precision"]
             somas_recuperacao[k]["recall"] += metricas_k["recall"]
             somas_recuperacao[k]["hit"] += metricas_k["hit"]
 
+        # 5. Salva no dicionário final de forma aninhada
         resultados_detalhados.append({
             "id": item.get("id", i),
             "pergunta": pergunta,
@@ -277,9 +428,16 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
                 "entidades": {"precision": round(p_ent, 4), "recall": round(r_ent, 4), "f1": round(f1_ent, 4)},
                 "relacoes": {"precision": round(p_rel, 4), "recall": round(r_rel, 4), "f1": round(f1_rel, 4)},
                 "extracao_mencoes_proxy": {
-                    "precision": round(p_ext, 4),
-                    "recall": round(r_ext, 4),
-                    "f1": round(f1_ext, 4),
+                    "entidades": {
+                        "precision": metricas_ext["entidades"]["precision"],
+                        "recall": metricas_ext["entidades"]["recall"],
+                        "f1": metricas_ext["entidades"]["f1"],
+                    },
+                    "relacoes": {
+                        "precision": metricas_ext["relacoes"]["precision"],
+                        "recall": metricas_ext["relacoes"]["recall"],
+                        "f1": metricas_ext["relacoes"]["f1"],
+                    }
                 },
                 "recuperacao_candidatos": {
                     f"@{k}": {
@@ -294,13 +452,20 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
                 },
             },
             "extracao_mencoes": {
-                "mencoes_preditas": mencoes_preditas,
-                "mencoes_esperadas_proxy": mencoes_esperadas,
+                "entidades": {
+                    "mencoes_preditas": metricas_ext["entidades"]["mencoes_preditas"],
+                    "mencoes_esperadas_proxy": metricas_ext["entidades"]["mencoes_esperadas_proxy"],
+                },
+                "relacoes": {
+                    "mencoes_preditas": metricas_ext["relacoes"]["mencoes_preditas"],
+                    "mencoes_esperadas_proxy": metricas_ext["relacoes"]["mencoes_esperadas_proxy"],
+                }
             },
             "candidatos_recuperados": candidatos_recuperados,
             "uris_preditas": uris_preditas,
             "uris_esperadas": uris_esperadas
         })
+
 
         print(f"[{i+1}/{total}] F1: {f1_geral:.2f} | {pergunta}")
 
@@ -310,7 +475,7 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
             relatorio = {
                 "configuracoes_experimento": {
                     "run_name": run_name,
-                    "dataset": caminho_dataset,
+                    "dataset": str(caminho_dataset),
                     "adaptador_usado": dataset_module_str,
                     "metodo_usado": metodo_module_str,
                     "total_avaliado": qtd,
@@ -333,9 +498,16 @@ def avaliar_dataset(caminho_dataset, run_name, metodo_module_str, dataset_module
                         "f1_score": round(soma_f1_rel / qtd, 4)
                     },
                     "extracao_mencoes_proxy": {
-                        "precision": round(soma_prec_ext / qtd, 4),
-                        "recall": round(soma_rec_ext / qtd, 4),
-                        "f1_score": round(soma_f1_ext / qtd, 4),
+                        "entidades": {
+                            "precision": round(soma_prec_ext_ent / qtd, 4),
+                            "recall": round(soma_rec_ext_ent / qtd, 4),
+                            "f1_score": round(soma_f1_ext_ent / qtd, 4)
+                        },
+                        "relacoes": {
+                            "precision": round(soma_prec_ext_rel / qtd, 4),
+                            "recall": round(soma_rec_ext_rel / qtd, 4),
+                            "f1_score": round(soma_f1_ext_rel / qtd, 4)
+                        },
                         "observacao": (
                             "Proxy calculada comparando nomes extraidos pelo LLM com "
                             "rotulos derivados das URIs esperadas; nao substitui gold "
@@ -371,7 +543,7 @@ def main():
     parser.add_argument("--run_name", required=True, help="Nome da pasta para salvar os resultados isolados")
     parser.add_argument(
         "--ks",
-        default="1,3,5,8,10,20",
+        default="",
         help="Valores de K para Precision@K, Recall@K e Hit@K. Ex: 1,5,8,10,20",
     )
     args = parser.parse_args()

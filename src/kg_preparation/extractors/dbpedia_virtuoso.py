@@ -66,72 +66,100 @@ def _extrair_sentencas(texto_abstract, max_sentencas=1, limite_seguranca_chars=5
 def construct_dataset(source, output_prefix, max_chars=1000):
     print(f"🌐 [Virtuoso Extractor] Conectando ao endpoint: {source}")
     
-    dict_entidades = {}  # Recebe dbr:, dbo:Class, yago: e dbc:
-    dict_relacoes = {}   # Recebe dbo:prop e dbp:
+    dict_entidades = {}
+    dict_relacoes = {}
     
-    # 1. Classes da Ontologia -> VAI PARA ENTIDADES
-    _log("Buscando Classes da Ontologia (dbo: Maiúsculo)...", "INFO")
+    # ---------------------------------------------------------
+    # DICIONÁRIO UNIVERSAL DE PREFIXOS
+    # ---------------------------------------------------------
+    PREFIXOS = {
+        "http://dbpedia.org/resource/Category:": "dbc:",
+        "http://dbpedia.org/resource/": "dbr:",
+        "http://dbpedia.org/ontology/": "dbo:",
+        "http://dbpedia.org/property/": "dbp:",
+        "http://dbpedia.org/class/yago/": "yago:",
+        "http://xmlns.com/foaf/0.1/": "foaf:",
+        "http://www.w3.org/2002/07/owl#": "owl:",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#": "rdf:",
+        "http://www.w3.org/2000/01/rdf-schema#": "rdfs:",
+        "http://purl.org/dc/terms/": "dct:",
+        "http://www.w3.org/2004/02/skos/core#": "skos:"
+    }
+
+    def formatar_uri_e_nome(uri_bruta, nome_fallback=""):
+        """Traduz URIs longas para prefixos curtos e extrai o nome limpo lidando com '#' e '/'."""
+        uri_fmt = uri_bruta
+        for url_extensa, prefixo in PREFIXOS.items():
+            if uri_bruta.startswith(url_extensa):
+                uri_fmt = uri_bruta.replace(url_extensa, prefixo)
+                break
+                
+        # Se for um namespace alienígena, encapsulamos entre <>
+        if uri_fmt == uri_bruta:
+            uri_fmt = f"<{uri_bruta}>"
+            
+        if nome_fallback:
+            nome_limpo = nome_fallback
+        else:
+            base = uri_bruta.split('#')[-1] if '#' in uri_bruta else uri_bruta.split('/')[-1]
+            base = base.replace("Category:", "") # Prevenção extra
+            nome_limpo = re.sub(r'([a-z])([A-Z])', r'\1 \2', base).replace('_', ' ').strip()
+            nome_limpo = re.sub(r'\d+$', '', nome_limpo) if "yago" in uri_bruta else nome_limpo
+            
+        return uri_fmt, nome_limpo
+
+    # =========================================================
+    # 1. CLASSES DA ONTOLOGIA (Generalizado)
+    # =========================================================
+    _log("Buscando Classes da Ontologia (Geral)...", "INFO")
+    # Removemos o filtro estrito do dbo:. Agora pegamos todas as classes!
     query_classes = """
         SELECT ?uri ?label ?comment WHERE {
             ?uri a <http://www.w3.org/2002/07/owl#Class> .
             ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
-            OPTIONAL { ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment . FILTER(lang(?comment) = 'en') }
             FILTER (lang(?label) = 'en')
-            FILTER (STRSTARTS(STR(?uri), "http://dbpedia.org/ontology/"))
+            OPTIONAL { ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment . FILTER(lang(?comment) = 'en') }
         }
     """
     for row in _query_sparql(source, query_classes):
-        uri = row['uri']['value'].replace("http://dbpedia.org/ontology/", "dbo:")
-        if uri.replace("dbo:", "")[0].isupper():
-            desc_bruta = row['comment']['value'] if 'comment' in row else ""
-            dict_entidades[uri] = {
-                "name": row['label']['value'],
-                "description": _extrair_sentencas(desc_bruta, 2, max_chars) if desc_bruta else ""
-            }
+        uri_bruta = row['uri']['value']
+        label = row['label']['value']
+        uri_fmt, _ = formatar_uri_e_nome(uri_bruta)
+        
+        desc_bruta = row['comment']['value'] if 'comment' in row else ""
+        dict_entidades[uri_fmt] = {
+            "name": label,
+            "description": _extrair_sentencas(desc_bruta, 2, max_chars)
+        }
             
-    # 1.5. Propriedades e Relações (dbo: e dbp:)
-    _log("Buscando Propriedades e Relações da Ontologia (dbo: minúsculo)...", "INFO")
-    query_props_dbo = """
-        SELECT DISTINCT ?uri ?label ?comment
-        WHERE {
+    # =========================================================
+    # 1.5. PROPRIEDADES E RELAÇÕES (Generalizado: unificando dbo, dbp, foaf, etc)
+    # =========================================================
+    _log("Buscando Propriedades e Relações (Geral)...", "INFO")
+    # Uma única query poderosa para capturar propriedades de qualquer namespace
+    query_props = """
+        SELECT DISTINCT ?uri ?label ?comment WHERE {
             ?uri a ?type .
             FILTER (?type IN (<http://www.w3.org/1999/02/22-rdf-syntax-ns#Property>, <http://www.w3.org/2002/07/owl#ObjectProperty>, <http://www.w3.org/2002/07/owl#DatatypeProperty>))
-            FILTER (STRSTARTS(STR(?uri), "http://dbpedia.org/ontology/"))
             ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
             FILTER (lang(?label) = 'en')
             OPTIONAL { ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment . FILTER(lang(?comment) = 'en') }
         }
     """
-    for row in _query_sparql(source, query_props_dbo):
-        uri = row['uri']['value'].replace("http://dbpedia.org/ontology/", "dbo:")
-        if not uri.replace("dbo:", "")[0].isupper():
-            desc = row['comment']['value'] if 'comment' in row else "DBpedia ontology property."
-            dict_relacoes[uri] = {
-                "name": row['label']['value'],
-                "description": _extrair_sentencas(desc, 1, max_chars)
-            }
-
-    _log("Buscando Propriedades e Relações dos Infoboxes (dbp:)...", "INFO")
-    query_props_dbp = """
-        SELECT DISTINCT ?uri ?label ?comment
-        WHERE {
-            ?uri a ?type .
-            FILTER (?type IN (<http://www.w3.org/1999/02/22-rdf-syntax-ns#Property>, <http://www.w3.org/2002/07/owl#ObjectProperty>, <http://www.w3.org/2002/07/owl#DatatypeProperty>))
-            FILTER (STRSTARTS(STR(?uri), "http://dbpedia.org/property/"))
-            ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
-            FILTER (lang(?label) = 'en')
-            OPTIONAL { ?uri <http://www.w3.org/2000/01/rdf-schema#comment> ?comment . FILTER(lang(?comment) = 'en') }
-        }
-    """
-    for row in _query_sparql(source, query_props_dbp):
-        uri = row['uri']['value'].replace("http://dbpedia.org/property/", "dbp:")
-        desc = row['comment']['value'] if 'comment' in row else "DBpedia infobox property."
-        dict_relacoes[uri] = {
-            "name": row['label']['value'],
-            "description": _extrair_sentencas(desc, 1, max_chars)
+    for row in _query_sparql(source, query_props):
+        uri_bruta = row['uri']['value']
+        label = row['label']['value']
+        uri_fmt, _ = formatar_uri_e_nome(uri_bruta)
+        
+        desc_bruta = row['comment']['value'] if 'comment' in row else ""
+        dict_relacoes[uri_fmt] = {
+            "name": label,
+            "description": _extrair_sentencas(desc_bruta, 1, max_chars)
         }
 
-    # 2. Classes Yago e Categorias (Com Paginação Keyset)
+    # =========================================================
+    # 2. CLASSES YAGO E CATEGORIAS (Paginação Keyset)
+    # =========================================================
     limit_aux = 10000
     
     _log("Buscando Classes Yago (yago:) via paginação...", "INFO")
@@ -152,24 +180,19 @@ def construct_dataset(source, output_prefix, max_chars=1000):
         
         for row in list(resultados):
             uri_bruta = row['uri']['value']
-            uri = uri_bruta.replace("http://dbpedia.org/class/yago/", "yago:")
+            uri_fmt, nome_limpo = formatar_uri_e_nome(uri_bruta)
             
-            # Limpeza do Yago (Ex: Guitarist110151870 -> Guitarist)
-            nome_bruto = uri.replace("yago:", "")
-            nome_limpo = re.sub(r'\d+$', '', nome_bruto) 
-            nome_limpo = re.sub(r'([a-z])([A-Z])', r'\1 \2', nome_limpo).strip()
-            
-            dict_entidades[uri] = {
-                "name": nome_limpo,
-                "description": f"[Yago Class] Yago taxonomy class representing {nome_limpo}."
-            }
+            if uri_fmt not in dict_entidades:
+                dict_entidades[uri_fmt] = {
+                    "name": nome_limpo,
+                    "description": f"[Yago Class] Yago taxonomy class representing {nome_limpo}."
+                }
         ultima_uri = list(resultados)[-1]['uri']['value']
 
     _log("Buscando Categorias (dbc:) via paginação...", "INFO")
     ultima_uri = ""
     while True:
         filtro_cursor = f"FILTER (?uri > <{ultima_uri}>)" if ultima_uri else ""
-        # Utilizamos dcterms:subject que é o padrão de ligação da DBpedia para categorias
         query_cat = f"""
             SELECT DISTINCT ?uri WHERE {{
                 ?s <http://purl.org/dc/terms/subject> ?uri .
@@ -184,37 +207,44 @@ def construct_dataset(source, output_prefix, max_chars=1000):
         
         for row in list(resultados):
             uri_bruta = row['uri']['value']
-            uri = uri_bruta.replace("http://dbpedia.org/resource/Category:", "dbc:")
-            nome_limpo = uri.replace("dbc:", "").replace("_", " ")
+            uri_fmt, nome_limpo = formatar_uri_e_nome(uri_bruta)
             
-            dict_entidades[uri] = {
-                "name": nome_limpo,
-                "description": f"[Category] DBpedia structural category for {nome_limpo}."
-            }
+            if uri_fmt not in dict_entidades:
+                dict_entidades[uri_fmt] = {
+                    "name": nome_limpo,
+                    "description": f"[Category] DBpedia structural category for {nome_limpo}."
+                }
         ultima_uri = list(resultados)[-1]['uri']['value']
 
-    # 3. Recursos (dbr:) via Keyset Pagination
-    _log("Buscando Recursos (dbr:) com ordenação alfabética isolada em Subquery...", "INFO")
+    # =========================================================
+    # 3. RECURSOS GLOBAIS VIA KEYSET PAGINATION
+    # =========================================================
+    _log("Buscando Recursos Gerais (Com e Sem Abstract) via paginação...", "INFO")
     limit_rec = 10000  
     ultima_uri = ""
     total_recursos = 0
     
     while True:
-        _log(f"Baixando lote após URI -> '...{ultima_uri[-30:] if ultima_uri else 'INÍCIO'}' | Acumulado dbr: {total_recursos}", "INFO")
+        _log(f"Baixando lote após URI -> '...{ultima_uri[-30:] if ultima_uri else 'INÍCIO'}' | Acumulado res: {total_recursos}", "INFO")
         
         filtro_cursor = f"FILTER (?uri > <{ultima_uri}>)" if ultima_uri else ""
+        
+        # Query ultra-permissiva: busca QUALQUER entidade que possua um label em inglês
         query_recursos = f"""
-            SELECT ?uri ?abstract WHERE {{
+            SELECT ?uri ?label ?abstract WHERE {{
                 {{
-                    SELECT DISTINCT ?uri WHERE {{
-                        ?uri <http://dbpedia.org/ontology/abstract> ?dummy_id .
+                    SELECT DISTINCT ?uri ?label WHERE {{
+                        ?uri <http://www.w3.org/2000/01/rdf-schema#label> ?label .
+                        FILTER (lang(?label) = 'en')
                         {filtro_cursor}
                     }}
                     ORDER BY ?uri
                     LIMIT {limit_rec}
                 }}
-                ?uri <http://dbpedia.org/ontology/abstract> ?abstract .
-                FILTER (lang(?abstract) = 'en')
+                OPTIONAL {{ 
+                    ?uri <http://dbpedia.org/ontology/abstract> ?abstract . 
+                    FILTER (lang(?abstract) = 'en') 
+                }}
             }}
         """
         resultados = _query_sparql(source, query_recursos)
@@ -224,15 +254,24 @@ def construct_dataset(source, output_prefix, max_chars=1000):
             
         for row in list(resultados):
             uri_bruta = row['uri']['value']
-            if not uri_bruta.startswith("http://dbpedia.org/resource/"): continue
-                
-            uri = uri_bruta.replace("http://dbpedia.org/resource/", "dbr:")
-            nome_limpo = uri_bruta.split('/')[-1].replace('_', ' ')
+            label = row['label']['value']
             
-            dict_entidades[uri] = {
-                "name": nome_limpo,
-                "description": _extrair_sentencas(row['abstract']['value'], 1, max_chars)
-            }
+            # Passamos o label diretamente para poupar processamento de split()
+            uri_fmt, _ = formatar_uri_e_nome(uri_bruta, nome_fallback=label)
+            
+            # Prevenção: Se for uma propriedade que já processamos, pulamos para não poluir as entidades
+            if uri_fmt in dict_relacoes:
+                continue
+                
+            texto_abstract = row['abstract']['value'] if 'abstract' in row else ""
+            
+            # Salvamos a entidade (Sobrescrevendo apenas se tiver um abstract para adicionar)
+            if uri_fmt not in dict_entidades or texto_abstract:
+                dict_entidades[uri_fmt] = {
+                    "name": label,
+                    "description": _extrair_sentencas(texto_abstract, 1, max_chars)
+                }
+                
             total_recursos += 1
             
         ultima_uri = list(resultados)[-1]['uri']['value']
@@ -242,7 +281,9 @@ def construct_dataset(source, output_prefix, max_chars=1000):
             with open(f"{output_prefix}_entities.json.tmp", 'w', encoding='utf-8') as f:
                 json.dump(dict_entidades, f, ensure_ascii=False)
 
-    # 4. Auditoria, Enriquecimento e Limpeza Final
+    # =========================================================
+    # 4. AUDITORIA, ENRIQUECIMENTO E LIMPEZA FINAL
+    # =========================================================
     _log("Realizando auditoria de qualidade nos dois universos...", "INFO")
     
     entidades_finais = {}
@@ -250,28 +291,32 @@ def construct_dataset(source, output_prefix, max_chars=1000):
         label = dados.get("name", "").strip()
         descricao = dados.get("description", "").strip()
         
-        if uri.startswith("dbo:") and (not descricao or len(descricao) <= 15):
-            uri_dbr = uri.replace("dbo:", "dbr:")
-            if uri_dbr in dict_entidades:
-                desc_dbr = dict_entidades[uri_dbr].get("description", "")
-                if desc_dbr and len(desc_dbr) > 15:
-                    descricao = f"[Ontology Class / Concept] {desc_dbr}"
-            if not descricao or len(descricao) <= 15:
-                descricao = f"[Ontology Class / Concept] DBpedia structural concept representing {label}."
+        # Fallback Universal para entidades órfãs/sem texto
+        if not descricao or len(descricao) <= 3 or descricao.lower() == label.lower():
+            if uri.startswith("dbo:") or uri.startswith("owl:") or uri.startswith("rdf:"):
+                descricao = f"[Ontology Concept] Structural concept representing {label}."
+            elif uri.startswith("yago:"):
+                descricao = f"[Yago Class] Yago taxonomy class representing {label}."
+            elif uri.startswith("dbc:"):
+                descricao = f"[Category] DBpedia structural category for {label}."
+            else:
+                descricao = f"[Entity] Knowledge graph resource representing {label}."
                 
-        # O filtro de exclusão foi ajustado para ignorar yago: e dbc: para não removê-los acidentalmente
-        if uri.startswith("dbr:") and (not descricao or len(descricao) <= 3 or descricao.lower() == label.lower()):
-            continue
-            
         entidades_finais[uri] = { "name": label, "description": descricao }
 
     relacoes_finais = {}
     for uri, dados in dict_relacoes.items():
         label = dados.get("name", "").strip()
         descricao = dados.get("description", "").strip()
+        
+        # Fallback Universal para relações órfãs/sem texto
+        if not descricao or len(descricao) <= 3:
+            descricao = f"[Property] Knowledge graph property representing {label}."
+            
         if label:
             relacoes_finais[uri] = { "name": label, "description": descricao }
 
+    # Salvamento Final
     caminho_entidades = f"{output_prefix}_entities.json"
     caminho_relacoes = f"{output_prefix}_relations.json"
     

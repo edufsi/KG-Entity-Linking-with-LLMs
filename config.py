@@ -1,8 +1,8 @@
 import os
 import importlib
 
-# 1. Lê a versão da variável de ambiente (usa "2016_10" como padrão se não for definida)
-versao_escolhida = os.environ.get("DBPEDIA_VERSION", "2016_10")
+# 1. Lê a versão da variável de ambiente (usa "2016_04" como padrão se não for definida)
+versao_escolhida = os.environ.get("DBPEDIA_VERSION", "2016_04")
 
 # 2. Monta o nome do arquivo que será importado (sem o .py)
 nome_do_modulo = f"config_{versao_escolhida}"
@@ -17,4 +17,4 @@ except ImportError:
 # para o namespace global deste arquivo config.py
 globals().update({k: v for k, v in vars(config_module).items() if not k.startswith('_')})
 
-print(f"⚙️ Configuração carregada para a versão: {versao_escolhida.replace('_', '-')}")
+print(f"Configuracao carregada para a versao: {versao_escolhida.replace('_', '-')}")

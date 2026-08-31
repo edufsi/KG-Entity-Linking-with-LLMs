@@ -20,15 +20,20 @@ SAIDA_DADOS_DISCO_ENTIDADES_LCQUAD2 = "/mnt/d/wikidata_2018_12_entities.ivfdata"
     caminho_mapping=MAPPING_ENTIDADES_LCQUAD1,
     caminho_faiss=SAIDA_FAISS_ENTIDADES_LCQUAD1,
     tamanho_lote=100_000)
+"""
+
 
 construir_faiss_em_lotes(
     caminho_entrada=ENTRADA_ENTIDADES_QALD9,
     caminho_mapping=MAPPING_ENTIDADES_QALD9,
     caminho_faiss=SAIDA_FAISS_ENTIDADES_QALD9,
     tamanho_lote=100_000)
+
+
 """
 construir_faiss_ivf_disco(
     caminho_entrada=ENTRADA_ENTIDADES_LCQUAD2,
     caminho_mapping=MAPPING_ENTIDADES_LCQUAD2,
     caminho_faiss=SAIDA_FAISS_ENTIDADES_LCQUAD2,
     arquivo_dados_disco=SAIDA_DADOS_DISCO_ENTIDADES_LCQUAD2)
+"""

@@ -3,10 +3,7 @@ import os
 import re
 from pathlib import Path
 
-import numpy as np
-import requests
-
-from config_2016_10 import (
+from config import (
     BGE_MODEL_NAME,
     DEFAULT_ENTITY_JSON,
     DEFAULT_FAISS_PATH,
@@ -25,6 +22,8 @@ def carregar_cache_extracoes(caminho_cache):
     if not caminho_cache:
         return cache
 
+    from pathlib import Path
+    import json
     caminho_cache = Path(caminho_cache)
     if not caminho_cache.exists():
         print(f"Aviso: cache não encontrado em {caminho_cache}. A execução seguirá do zero.")
@@ -32,33 +31,51 @@ def carregar_cache_extracoes(caminho_cache):
 
     with open(caminho_cache, "r", encoding="utf-8") as arquivo:
         for i, linha in enumerate(arquivo, start=1):
-            if not linha.strip():
-                continue
+            if not linha.strip(): continue
             try:
                 item = json.loads(linha)
             except json.JSONDecodeError:
-                print(f"Aviso: linha inválida no cache ({caminho_cache}:{i}), ignorando.")
                 continue
             if "pergunta" in item:
-                cache[item["pergunta"]] = item.get("etapa_1_extracao", {})
+                # Mudança Crucial: Salvar o ITEM INTEIRO em vez de só a etapa_1
+                cache[item["pergunta"]] = item
     return cache
 
 
 def carregar_recursos_padrao(config_pipeline):
-    from sentence_transformers import SentenceTransformer
-    import faiss
-
     modelo = config_pipeline.get("modelo_encoder", BGE_MODEL_NAME)
     caminho_faiss = config_pipeline.get("caminho_faiss", DEFAULT_FAISS_PATH)
     caminho_mapping = config_pipeline.get("caminho_mapping", DEFAULT_MAPPING_PATH)
     caminho_entidades = config_pipeline.get("caminho_entidades", DEFAULT_ENTITY_JSON)
     device = config_pipeline.get("device")
 
+    for descricao, caminho in (
+        ("indice FAISS", caminho_faiss),
+        ("mapping de URIs", caminho_mapping),
+        ("JSON de entidades", caminho_entidades),
+    ):
+        if not Path(caminho).exists():
+            raise FileNotFoundError(
+                f"Arquivo de {descricao} nao encontrado em: {caminho}. "
+                "Prepare os indices ou defina DBPEDIA_INDEX_ROOT para a pasta que contem 2016-04/2016-10."
+            )
+
+    from sentence_transformers import SentenceTransformer
+
     print(f"Carregando encoder: {modelo}")
     encoder = SentenceTransformer(modelo, device=device) if device else SentenceTransformer(modelo)
 
     print(f"Carregando índice FAISS: {caminho_faiss}")
-    index_entidades = faiss.read_index(str(caminho_faiss), faiss.IO_FLAG_MMAP)
+    # Support on-disk inverted lists if specified in the pipeline config
+    caminho_ivfdata = config_pipeline.get("caminho_faiss_ivfdata") or config_pipeline.get("caminho_ivfdata")
+    try:
+        from src.retrieval.dense import carregar_indice_faiss
+        index_entidades = carregar_indice_faiss(caminho_faiss, caminho_ivfdata)
+    except Exception:
+        import faiss
+
+        # Fallback para leitura direta (compatibilidade retroativa)
+        index_entidades = faiss.read_index(str(caminho_faiss), faiss.IO_FLAG_MMAP)
 
     return {
         "encoder": encoder,
@@ -70,6 +87,8 @@ def carregar_recursos_padrao(config_pipeline):
 
 
 def chamar_llm(prompt, modelo, url=OLLAMA_URL, timeout=120):
+    import requests
+
     payload = {"model": modelo, "prompt": prompt, "stream": False, "temperature": 0.0}
     try:
         response = requests.post(url, json=payload, timeout=timeout)
@@ -101,8 +120,32 @@ def extrair_json_seguro(texto_resposta):
 
     return {}
 
+def redimensionar_candidatos_do_cache(candidatos_brutos, k_antigo, k_atual, num_entidades):
+    """Fatia a lista de recuperação para se adequar ao novo K, independente do formato do log."""
+    if not candidatos_brutos:
+        return []
+
+    # 1. Se já for o formato NOVO (Lista de Listas)
+    if isinstance(candidatos_brutos[0], list):
+        return [sublista[:k_atual] for sublista in candidatos_brutos]
+    
+    # 2. Se for o formato LEGADO (Lista Plana)
+    candidatos_agrupados = []
+    for i in range(num_entidades):
+        inicio = i * k_antigo
+        fim = inicio + k_atual
+        
+        # Pega a fatia pertencente à entidade I, mas apenas até o k_atual
+        fatia = candidatos_brutos[inicio:fim]
+        candidatos_agrupados.append(fatia)
+        
+    return candidatos_agrupados
+
+
 
 def buscar_faiss(textos, index, lista_uris, encoder, top_k=15):
+    import numpy as np
+
     if not textos:
         return []
 
@@ -153,9 +196,24 @@ def normalizar_entidades_extraidas(entidades_json):
     for item in entidades_json:
         if not isinstance(item, dict):
             continue
+            
         nome = str(item.get("name", "")).strip()
-        descricao = str(item.get("description", "")).strip()
+        
+        # Tenta pegar a descrição nova, se não achar, cai pro fallback da antiga
+        descricao = str(item.get("expanded_description", item.get("description", ""))).strip()
+        
+        # Puxa os termos relacionados (se houverem)
+        termos_relacionados = item.get("related_terms", [])
+        if not isinstance(termos_relacionados, list):
+            termos_relacionados = []
+            
         if not nome and not descricao:
             continue
-        entidades.append({"name": nome, "description": descricao})
+            
+        entidades.append({
+            "name": nome, 
+            "description": descricao, 
+            "related_terms": termos_relacionados
+        })
+        
     return entidades

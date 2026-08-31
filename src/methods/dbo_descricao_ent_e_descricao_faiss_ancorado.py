@@ -10,8 +10,9 @@ def describe_myself():
             "os conceitos extraidos como ancora."
         ),
         "modelo_llm": "gemma3:12b",
-        "top_k_faiss": 8,
-        "usar_cache_de": None,
+        "top_k_faiss": 10,
+        "top_k_antigo_cache": 50,
+        "usar_cache_de": "resultados/semantica_com_descricao_primeira_etapa_k_50_qald9/log_pipeline.jsonl",
         "prompts_utilizados": {
             "extracao": base.PROMPT_EXTRACAO_COM_DESCRICAO,
             "filtragem": base.PROMPT_FILTRAGEM_ANCORADA_COM_DESCRICAO,

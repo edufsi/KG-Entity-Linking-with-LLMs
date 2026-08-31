@@ -4,13 +4,14 @@ import json
 import os
 import sys
 from pathlib import Path
+import ijson
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Extrai dados da DBpedia e constrói Índices Duplos (Entidades vs. Relações) para FAISS e BM25."
+        description="Extrai dados da DBpedia e constrói Índices Duplos (Entidades vs. Relações) para FAISS e BM25 em versões Completas e Apenas Nomes."
     )
     parser.add_argument(
         "--extractor",
@@ -27,7 +28,8 @@ def main():
     parser.add_argument("--tamanho_lote", type=int, default=100000)
     args = parser.parse_args()
 
-    from src.kg_preparation.faiss_builder import construir_faiss_em_lotes
+    # Importando as duas funções do FAISS e a do BM25
+    from src.kg_preparation.faiss_builder import construir_faiss_em_lotes, construir_faiss_apenas_nomes_em_lotes
     from src.retrieval.bm25_utils import construir_e_salvar_bm25
 
     # Cria a pasta de destino caso não exista
@@ -43,12 +45,11 @@ def main():
 
     if not os.path.exists(caminho_json_entidades) or not os.path.exists(caminho_json_relacoes):
         print(f"\n🚀 Iniciando extração de Índice Duplo com o módulo: {args.extractor}...")
-        # O novo contrato do extrator recebe o prefixo para poder salvar os 2 arquivos no final
         extrator_module.construct_dataset(args.source, args.output_prefix)
     else:
         print(f"\n⏭️ Arquivos JSON já existem no disco! Pulando extração.")
 
-    # 2. ETAPA DE CONSTRUÇÃO DE ÍNDICES (Loop para gerar FAISS e BM25 para Entidades e Relações)
+    # 2. ETAPA DE CONSTRUÇÃO DE ÍNDICES
     tipos_indice = ["entities", "relations"]
 
     for tipo in tipos_indice:
@@ -58,37 +59,76 @@ def main():
 
         caminho_json = f"{args.output_prefix}_{tipo}.json"
         caminho_map = f"{args.output_prefix}_{tipo}_mapping.json"
-        caminho_faiss = f"{args.output_prefix}_{tipo}_index.faiss"
-        caminho_bm25 = f"{args.output_prefix}_{tipo}_index.bm25"
+        
+        # Mantendo o nome antigo para o completo não quebrar códigos antigos
+
+
+        caminho_faiss_completo = f"{args.output_prefix}_{tipo}_faiss.faiss" 
+        caminho_faiss_nomes = f"{args.output_prefix}_{tipo}_nomes_faiss.faiss"
+        
+        caminho_bm25_completo = f"{args.output_prefix}_{tipo}_index.bm25"
+        caminho_bm25_nomes = f"{args.output_prefix}_{tipo}_index_nomes.bm25"
 
         if not os.path.exists(caminho_json):
             print(f"⚠️ Aviso: Arquivo {caminho_json} não foi encontrado. Pulando este índice.")
             continue
 
-        # A. Constrói o Índice Vetorial (FAISS)
-        if not os.path.exists(caminho_faiss):
-            print(f"🧠 [FAISS - {tipo}] Construindo tensores semânticos em lotes...")
+        # ==============================================================
+        # A. CONSTRUÇÃO DOS ÍNDICES VETORIAIS (FAISS)
+        # ==============================================================
+        
+        # A1. FAISS Completo (Nome + Descrição)
+        if not os.path.exists(caminho_faiss_completo):
+            print(f"🧠 [FAISS COMPLETO - {tipo}] Construindo tensores semânticos (Nome + Descrição)...")
             construir_faiss_em_lotes(
                 caminho_entrada=caminho_json,
                 caminho_mapping=caminho_map,
-                caminho_faiss=caminho_faiss,
+                caminho_faiss=caminho_faiss_completo,
                 tamanho_lote=args.tamanho_lote,
                 batch_size=args.batch_size,
             )
         else:
-            print(f"⏭️ [FAISS - {tipo}] Arquivo já existe: {caminho_faiss}")
+            print(f"⏭️ [FAISS COMPLETO - {tipo}] Arquivo já existe: {caminho_faiss_completo}")
 
-        # B. Constrói o Índice Léxico (BM25)
-        if not os.path.exists(caminho_bm25):
-            print(f"📚 [BM25 - {tipo}] Construindo árvore sintática...")
-            with open(caminho_json, "r", encoding="utf-8") as arquivo:
-                dados = json.load(arquivo)
-            construir_e_salvar_bm25(dados, caminho_bm25)
+        # A2. FAISS Apenas Nomes
+        if not os.path.exists(caminho_faiss_nomes):
+            print(f"🧠 [FAISS NOMES - {tipo}] Construindo tensores semânticos (Apenas Nomes)...")
+            construir_faiss_apenas_nomes_em_lotes(
+                caminho_entrada=caminho_json,
+                caminho_mapping=caminho_map, # Reutiliza o mesmo arquivo de mapeamento, os IDs não mudam
+                caminho_faiss=caminho_faiss_nomes,
+                tamanho_lote=args.tamanho_lote,
+                batch_size=args.batch_size,
+            )
         else:
-            print(f"⏭️ [BM25 - {tipo}] Arquivo já existe: {caminho_bm25}")
+            print(f"⏭️ [FAISS NOMES - {tipo}] Arquivo já existe: {caminho_faiss_nomes}")
 
-    print("\n🎉 Pipeline de preparação concluído com sucesso! Índices duplos prontos.")
 
+        # ==============================================================
+        # B. CONSTRUÇÃO DOS ÍNDICES LÉXICOS (BM25)
+        # ==============================================================
+        def gerador_bm25(caminho):
+            with open(caminho, 'r', encoding='utf-8') as f:
+                for uri, dados in ijson.kvitems(f, ''):
+                    yield uri, dados
+
+        # B1. BM25 Completo (Nome + Descrição)
+        if not os.path.exists(caminho_bm25_completo):
+            print(f"📚 [BM25 COMPLETO - {tipo}] Construindo árvore sintática (Nome + Descrição)...")
+            gerador_completo = gerador_bm25(caminho_json)
+            construir_e_salvar_bm25(gerador_completo, caminho_bm25_completo, apenas_nome=False)
+        else:
+            print(f"⏭️ [BM25 COMPLETO - {tipo}] Arquivo já existe: {caminho_bm25_completo}")
+
+        # B2. BM25 Apenas Nomes
+        if not os.path.exists(caminho_bm25_nomes):
+            print(f"📚 [BM25 NOMES - {tipo}] Construindo árvore sintática (Apenas Nomes)...")
+            gerador_nomes = gerador_bm25(caminho_json)
+            construir_e_salvar_bm25(gerador_nomes, caminho_bm25_nomes, apenas_nome=True)
+        else:
+            print(f"⏭️ [BM25 NOMES - {tipo}] Arquivo já existe: {caminho_bm25_nomes}")
+
+    print("\n🎉 Pipeline de preparação concluído com sucesso! Os 4 índices (FAISS x2, BM25 x2) estão prontos.")
 
 if __name__ == "__main__":
     main()
