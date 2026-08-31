@@ -15,13 +15,16 @@ if raiz_projeto not in sys.path:
 # ==========================================
 # 1. FUNÇÕES DE NORMALIZAÇÃO E CATEGORIZAÇÃO
 # ==========================================
-DBPEDIA_URI_PATTERN = re.compile(
-    r"(http://dbpedia\.org/(?:resource/Category:|resource|ontology|property|class/yago)/[a-zA-Z0-9_\-\(\)\.\,'\+%:]+)"
+# REGEX Universal: Captura tanto DBpedia quanto Wikidata
+UNIVERSAL_URI_PATTERN = re.compile(
+    r"(http://dbpedia\.org/(?:resource/Category:|resource|ontology|property|class/yago)/[a-zA-Z0-9_\-\(\)\.\,'\+%:]+|http://www\.wikidata\.org/(?:entity|prop(?:/direct|/statement|/qualifier)?)/[QP][0-9]+)"
 )
 
 def normalizar_uri(uri):
     if not uri: return ""
     uri = str(uri).strip().strip("<>")
+    
+    # DBpedia
     uri = uri.replace("http://dbpedia.org/resource/Category:", "dbc:")
     uri = uri.replace("http://dbpedia.org/resource/", "dbr:")
     uri = uri.replace("http://dbpedia.org/ontology/", "dbo:")
@@ -29,26 +32,37 @@ def normalizar_uri(uri):
     uri = uri.replace("http://dbpedia.org/class/yago/", "yago:")
     if uri.startswith("dbr:Category:"):
         uri = uri.replace("dbr:Category:", "dbc:") 
+        
+    # Wikidata - FORÇANDO O ACHATAMENTO (Tudo vira wdt:)
+    uri = uri.replace("http://www.wikidata.org/prop/direct/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/prop/statement/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/prop/qualifier/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/prop/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/entity/", "wd:")
+        
     uri = uri.strip()
-    if uri in ["dbr:", "dbc:", "dbo:", "dbp:", "yago:"]:
+
+    # O filtro de lixo agora só precisa pegar wdt: e wd:
+    if uri in ["dbr:", "dbc:", "dbo:", "dbp:", "yago:", "wd:", "wdt:"]:
         return ""
+        
     return uri
 
 def eh_entidade(uri):
     uri = normalizar_uri(uri)
-    return uri.startswith("dbr:") or uri.startswith("dbc:") or uri.startswith("yago:") or (
+    return uri.startswith("dbr:") or uri.startswith("dbc:") or uri.startswith("yago:") or uri.startswith("wd:") or (
         uri.startswith("dbo:") and len(uri) > 4 and uri[4].isupper()
     )
 
 def eh_relacao(uri):
     uri = normalizar_uri(uri)
-    return uri.startswith("dbp:") or (
+    return uri.startswith("dbp:") or uri.startswith("wdt:") or uri.startswith("p:") or uri.startswith("ps:") or uri.startswith("pq:") or (
         uri.startswith("dbo:") and len(uri) > 4 and uri[4].islower()
     )
 
-def extrair_uris_dbpedia(texto):
+def extrair_uris_universal(texto):
     if not texto: return []
-    encontradas = DBPEDIA_URI_PATTERN.findall(texto)
+    encontradas = UNIVERSAL_URI_PATTERN.findall(texto)
     return list(dict.fromkeys(normalizar_uri(uri) for uri in encontradas if normalizar_uri(uri)))
 
 def extrair_uris_do_sparql(sparql):
@@ -58,13 +72,19 @@ def extrair_uris_do_sparql(sparql):
     for match in prefix_pattern.finditer(sparql):
         prefix_dict[match.group(1)] = match.group(2)
 
+    # Fallbacks mesclados (DBpedia + Wikidata)
     fallbacks = {
         "res": "http://dbpedia.org/resource/",
         "dbr": "http://dbpedia.org/resource/",
         "dbo": "http://dbpedia.org/ontology/",
         "dbp": "http://dbpedia.org/property/",
         "dbc": "http://dbpedia.org/resource/Category:",
-        "yago": "http://dbpedia.org/class/yago/"
+        "yago": "http://dbpedia.org/class/yago/",
+        "wd": "http://www.wikidata.org/entity/",
+        "wdt": "http://www.wikidata.org/prop/direct/",
+        "p": "http://www.wikidata.org/prop/",
+        "ps": "http://www.wikidata.org/prop/statement/",
+        "pq": "http://www.wikidata.org/prop/qualifier/"
     }
     for k, v in fallbacks.items():
         if k not in prefix_dict: prefix_dict[k] = v
@@ -76,7 +96,7 @@ def extrair_uris_do_sparql(sparql):
         if prefixo in prefix_dict:
             sparql_expandido = sparql_expandido.replace(f"{prefixo}:{termo}", f"<{prefix_dict[prefixo]}{termo}>")
 
-    return extrair_uris_dbpedia(sparql_expandido)
+    return extrair_uris_universal(sparql_expandido)
 
 # ==========================================
 # 2. CARREGAMENTO DO GABARITO E K DINÂMICO
@@ -86,8 +106,10 @@ def mapear_gabarito_dataset(caminho_dataset_original, dataset_module=None):
     print(f"📖 Carregando gabarito de: {caminho_dataset_original}")
     if dataset_module:
         adapter = importlib.import_module(dataset_module)
-        for item in adapter.carregar_dataset(caminho_dataset_original):
-            gabarito[item["pergunta"]] = [normalizar_uri(u) for u in item.get("uris_esperadas", [])]
+        # Suporta adapter universal (DBpedia e LC-QuAD2)
+        func_carregar = getattr(adapter, "carregar_dataset_lcquad2", getattr(adapter, "carregar_dataset", None))
+        for item in func_carregar(caminho_dataset_original):
+            gabarito[item["pergunta"]] = [normalizar_uri(u) for u in item.get("uris_esperadas", []) if u]
         return gabarito
 
     with open(caminho_dataset_original, "r", encoding="utf-8") as f:
@@ -101,10 +123,15 @@ def mapear_gabarito_dataset(caminho_dataset_original, dataset_module=None):
                     break
             if not pergunta_en and item.get("question"):
                 pergunta_en = item["question"][0].get("string", "").strip()
+            
+            # Se for formato LC-QuAD 2 direto (fallback extremo)
+            if not pergunta_en and "question" in item and isinstance(item["question"], str):
+                pergunta_en = item["question"]
 
             query_obj = item.get("query", {})
-            sparql_str = query_obj.get("sparql", "") if isinstance(query_obj, dict) else str(query_obj)
-            gabarito[pergunta_en] = [normalizar_uri(u) for u in extrair_uris_do_sparql(sparql_str)]
+            sparql_str = item.get("sparql_wikidata", item.get("sparql", "")) if not query_obj else (query_obj.get("sparql", "") if isinstance(query_obj, dict) else str(query_obj))
+            
+            gabarito[pergunta_en] = [normalizar_uri(u) for u in extrair_uris_do_sparql(sparql_str) if u]
     return gabarito
 
 def extrair_k_do_caminho(caminho):
@@ -179,7 +206,7 @@ def converter_jsonl_para_metricas(arquivos, caminho_dataset_original, dataset_mo
                 except json.JSONDecodeError: continue
                 
                 pergunta = log_dict.get("pergunta", "")
-                if pergunta not in gabarito: continue
+                if pergunta not in gabarito or not gabarito[pergunta]: continue
                 
                 # Salva o prompt do primeiro item para o cabeçalho
                 if not prompt_usado:
@@ -192,10 +219,7 @@ def converter_jsonl_para_metricas(arquivos, caminho_dataset_original, dataset_mo
                 etapa_2 = log_dict.get("etapa_2_faiss", log_dict.get("etapa_2_bm25", log_dict.get("etapa_2_hibrida", {})))
                 cand_brutos = etapa_2.get("lista_candidatos_recuperados", etapa_2.get("lista_candidatos_faiss_e_bm25", []))
                 
-                # ==========================================
-                # O PULO DO GATO: FLATTEN DE TODOS OS CANDIDATOS
-                # (Igual ao seu sistema legado sem filtro)
-                # ==========================================
+                # FLATTEN DOS CANDIDATOS
                 if etapa_3:
                     uris_pred = etapa_3.get("uris_finais", [])
                 else:
@@ -206,8 +230,7 @@ def converter_jsonl_para_metricas(arquivos, caminho_dataset_original, dataset_mo
                     elif cand_brutos:
                         uris_pred.extend(cand_brutos)
 
-                # Remove duplicatas mantendo a ordem para não prejudicar as métricas globais
-                uris_pred = list(dict.fromkeys([normalizar_uri(u) for u in uris_pred]))
+                uris_pred = list(dict.fromkeys([normalizar_uri(u) for u in uris_pred if u]))
 
                 esp_ent = [u for u in uris_esp if eh_entidade(u)]
                 esp_rel = [u for u in uris_esp if eh_relacao(u)]
@@ -223,7 +246,7 @@ def converter_jsonl_para_metricas(arquivos, caminho_dataset_original, dataset_mo
                 somas["ent"]["p"] += pe; somas["ent"]["r"] += re; somas["ent"]["f1"] += f1e
                 somas["rel"]["p"] += pr; somas["rel"]["r"] += rr; somas["rel"]["f1"] += f1r
 
-                # Proxy Metrics (Criadas a partir da Etapa 1 e Gabarito)
+                # Proxy Metrics
                 etapa_1 = log_dict.get("etapa_1_extracao", {})
                 entidades_geradas = etapa_1.get("entidades_geradas", [])
                 p_menc_e = [e.get("name", "") if isinstance(e, dict) else e for e in entidades_geradas]
@@ -246,7 +269,7 @@ def converter_jsonl_para_metricas(arquivos, caminho_dataset_original, dataset_mo
                     for sublista in candidatos_por_entidade:
                         top_k_plano.extend(sublista[:k])
                     
-                    top_k_plano = list(dict.fromkeys(top_k_plano))
+                    top_k_plano = list(dict.fromkeys([normalizar_uri(u) for u in top_k_plano if u]))
                     intersecao = set(top_k_plano).intersection(set_esp_ent)
 
                     if not set_esp_ent or not top_k_plano: 
@@ -266,7 +289,7 @@ def converter_jsonl_para_metricas(arquivos, caminho_dataset_original, dataset_mo
 
                 # Monta a estrutura JSON da Pergunta
                 dados_saida["detalhamento_por_pergunta"].append({
-                    "id": str(perguntas_avaliadas), # Simulando o ID para bater com seu JSON
+                    "id": str(perguntas_avaliadas),
                     "pergunta": pergunta,
                     "uris_esperadas": uris_esp,
                     "uris_preditas": uris_pred,
@@ -336,7 +359,7 @@ def converter_jsonl_para_metricas(arquivos, caminho_dataset_original, dataset_mo
                     "recall": 0.0,
                     "f1_score": 0.0
                 },
-                "observacao": "Proxy calculada comparando nomes extraidos pelo LLM com rotulos derivados das URIs esperadas; nao substitui gold standard manual de mencoes/spans."
+                "observacao": "Na Wikidata, a métrica proxy falhará naturalmente (pois compara um nome em inglês com um ID alfanumérico como Q42). Útil apenas para DBpedia."
             },
             "recuperacao_candidatos": {
                 f"@{k}": {

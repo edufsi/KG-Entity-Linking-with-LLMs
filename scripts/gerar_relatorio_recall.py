@@ -17,18 +17,26 @@ def normalizar_uri(uri):
     if not uri: return ""
     uri = str(uri).strip().strip("<>")
     
+    # Normalização DBpedia
     uri = uri.replace("http://dbpedia.org/resource/Category:", "dbc:")
     uri = uri.replace("http://dbpedia.org/resource/", "dbr:")
     uri = uri.replace("http://dbpedia.org/ontology/", "dbo:")
     uri = uri.replace("http://dbpedia.org/property/", "dbp:")
     uri = uri.replace("http://dbpedia.org/class/yago/", "yago:")
-    
     if uri.startswith("dbr:Category:"):
         uri = uri.replace("dbr:Category:", "dbc:") 
         
+    # Normalização Wikidata
+    uri = uri.replace("http://www.wikidata.org/prop/direct/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/prop/statement/", "ps:")
+    uri = uri.replace("http://www.wikidata.org/prop/qualifier/", "pq:")
+    uri = uri.replace("http://www.wikidata.org/prop/", "p:")
+    uri = uri.replace("http://www.wikidata.org/entity/", "wd:")
+        
     uri = uri.strip()
 
-    if uri in ["dbr:", "dbc:", "dbo:", "dbp:", "yago:"]:
+    # Filtro de lixo (prefixos vazios)
+    if uri in ["dbr:", "dbc:", "dbo:", "dbp:", "yago:", "wd:", "wdt:", "p:", "ps:", "pq:"]:
         return ""
         
     return uri
@@ -36,13 +44,16 @@ def normalizar_uri(uri):
 def categorizar_uri(uri):
     uri = normalizar_uri(uri)
     
-    if uri.startswith("dbr:") or uri.startswith("dbc:"):
+    # RECURSOS (Entidades DBpedia e Q-Nodes da Wikidata)
+    if uri.startswith("dbr:") or uri.startswith("dbc:") or uri.startswith("wd:"):
         return "recurso"
+    # CLASSES ESPECÍFICAS (DBpedia)
     elif uri.startswith("yago:"):
         return "classe_yago"
     elif uri.startswith("dbo:") and len(uri) > 4 and uri[4].isupper():
         return "classe_ontologia"
-    elif uri.startswith("dbp:") or (uri.startswith("dbo:") and len(uri) > 4 and uri[4].islower()):
+    # PROPRIEDADES (DBpedia e P-Nodes da Wikidata)
+    elif uri.startswith("dbp:") or uri.startswith("wdt:") or uri.startswith("p:") or uri.startswith("ps:") or uri.startswith("pq:") or (uri.startswith("dbo:") and len(uri) > 4 and uri[4].islower()):
         return "propriedade"
     
     return "outro"
@@ -58,25 +69,27 @@ def carregar_gabarito(caminho_dataset, dataset_module=None):
     print(f"📖 Carregando gabarito de: {caminho_dataset}")
     if dataset_module:
         adapter = importlib.import_module(dataset_module)
-        for item in adapter.carregar_dataset(caminho_dataset):
-            gabarito[item["pergunta"]] = [normalizar_uri(u) for u in item.get("uris_esperadas", [])]
+        # Suporta tanto a função antiga quanto a nova específica do lcquad2 se existir
+        func_carregar = getattr(adapter, "carregar_dataset_lcquad2", getattr(adapter, "carregar_dataset", None))
+        for item in func_carregar(caminho_dataset):
+            gabarito[item["pergunta"]] = [normalizar_uri(u) for u in item.get("uris_esperadas", []) if u]
     else:
         with open(caminho_dataset, 'r', encoding='utf-8') as f:
             dados = json.load(f)
             for item in dados:
                 pergunta = item.get("question", item.get("pergunta", ""))
                 uris = item.get("target_uris", item.get("uris_esperadas", []))
-                gabarito[pergunta] = [normalizar_uri(u) for u in uris]
+                gabarito[pergunta] = [normalizar_uri(u) for u in uris if u]
 
-    # --- VERIFICAÇÃO DE DEPURAÇÃO CORRIGIDA ---
+    # --- VERIFICAÇÃO DE DEPURAÇÃO ---
     yagos_encontrados = 0
     for pergunta, uris_esperadas in gabarito.items():
         for texto in uris_esperadas:
             if "yago:" in texto:
-                print(f"🔎 Encontrado YAGO no gabarito: {texto} (Pergunta: {pergunta})")
                 yagos_encontrados += 1
                 
-    print(f"✅ Total de classes YAGO carregadas do gabarito: {yagos_encontrados}")
+    if yagos_encontrados > 0:
+        print(f"✅ Total de classes YAGO carregadas do gabarito: {yagos_encontrados}")
     # ------------------------------------------
 
     return gabarito
@@ -114,6 +127,7 @@ def processar_jsonl_para_txt(padrao_arquivos, caminho_dataset=None, dataset_modu
                     if pergunta not in gabarito: continue 
                     
                     esperadas = set(gabarito[pergunta])
+                    if not esperadas: continue # Pula perguntas sem gabarito válido
                     
                     etapa_1 = dados.get("etapa_1_extracao", {})
                     mencoes_llm = [
@@ -147,11 +161,11 @@ def processar_jsonl_para_txt(padrao_arquivos, caminho_dataset=None, dataset_modu
                     f_out.write(f"🤖 EXTRAÇÃO LLM: [{', '.join(mencoes_llm)}]\n\n")
                     
                     if esp_rec:
-                        f_out.write(f"🟩 RECURSOS (Instâncias dbr/dbc) - Recall: {(len(hit_rec)/len(esp_rec)*100):.1f}%\n")
+                        f_out.write(f"🟩 RECURSOS (Instâncias DBpedia/Wikidata) - Recall: {(len(hit_rec)/len(esp_rec)*100):.1f}%\n")
                         f_out.write(f"  ✅ ACERTOU: {list(hit_rec) if hit_rec else 'Nenhum'}\n  ❌ ERROU  : {list(miss_rec) if miss_rec else 'Nenhum'}\n\n")
                     
                     if esp_cla:
-                        f_out.write(f"🟪 CLASSES (dbo Maiúscula) - Recall: {(len(hit_cla)/len(esp_cla)*100):.1f}%\n")
+                        f_out.write(f"🟪 CLASSES (DBpedia dbo Maiúscula) - Recall: {(len(hit_cla)/len(esp_cla)*100):.1f}%\n")
                         f_out.write(f"  ✅ ACERTOU: {list(hit_cla) if hit_cla else 'Nenhum'}\n  ❌ ERROU  : {list(miss_cla) if miss_cla else 'Nenhum'}\n\n")
 
                     if esp_yag:
@@ -159,19 +173,21 @@ def processar_jsonl_para_txt(padrao_arquivos, caminho_dataset=None, dataset_modu
                         f_out.write(f"  ✅ ACERTOU: {list(hit_yag) if hit_yag else 'Nenhum'}\n  ❌ ERROU  : {list(miss_yag) if miss_yag else 'Nenhum'}\n\n")
 
                     if esp_pro:
-                        f_out.write(f"🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: {(len(hit_pro)/len(esp_pro)*100):.1f}%\n")
+                        f_out.write(f"🟦 PROPRIEDADES (DBpedia/Wikidata) - Recall: {(len(hit_pro)/len(esp_pro)*100):.1f}%\n")
                         f_out.write(f"  ✅ ACERTOU: {list(hit_pro) if hit_pro else 'Nenhum'}\n  ❌ ERROU  : {list(miss_pro) if miss_pro else 'Nenhum'}\n\n")
 
                     f_out.write("-" * 80 + "\n\n")
 
-                f_out.write(f"📈 RESUMO GLOBAL ({perguntas_avaliadas} perguntas)\n")
-                if t_esp_rec > 0: f_out.write(f"🟩 RECURSOS (dbr/dbc): {(t_hit_rec/t_esp_rec)*100:.2f}% ({t_hit_rec}/{t_esp_rec})\n")
-                if t_esp_cla > 0: f_out.write(f"🟪 CLASSES (dbo): {(t_hit_cla/t_esp_cla)*100:.2f}% ({t_hit_cla}/{t_esp_cla})\n")
+                f_out.write(f"📈 RESUMO GLOBAL ({perguntas_avaliadas} perguntas avaliadas)\n")
+                if t_esp_rec > 0: f_out.write(f"🟩 RECURSOS (dbr/dbc/wd): {(t_hit_rec/t_esp_rec)*100:.2f}% ({t_hit_rec}/{t_esp_rec})\n")
+                if t_esp_cla > 0: f_out.write(f"🟪 CLASSES ONTOLÓGICAS (dbo): {(t_hit_cla/t_esp_cla)*100:.2f}% ({t_hit_cla}/{t_esp_cla})\n")
                 if t_esp_yag > 0: f_out.write(f"🟨 CLASSES YAGO: {(t_hit_yag/t_esp_yag)*100:.2f}% ({t_hit_yag}/{t_esp_yag})\n")
-                if t_esp_pro > 0: f_out.write(f"🟦 PROPRIEDADES (dbp/dbo): {(t_hit_pro/t_esp_pro)*100:.2f}% ({t_hit_pro}/{t_esp_pro})\n")
+                if t_esp_pro > 0: f_out.write(f"🟦 PROPRIEDADES (dbp/dbo/wdt): {(t_hit_pro/t_esp_pro)*100:.2f}% ({t_hit_pro}/{t_esp_pro})\n")
 
         except Exception as e:
-            print(f"  ⚠️ Erro: {e}")
+            print(f"  ⚠️ Erro ao processar {arquivo_jsonl}: {e}")
+            
+    print(f"🎉 Relatórios de Recall gerados com sucesso para os arquivos correspondentes!")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

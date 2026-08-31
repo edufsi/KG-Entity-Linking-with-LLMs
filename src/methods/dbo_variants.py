@@ -89,7 +89,7 @@ Question: {pergunta}"""
 
 
 PROMPT_FILTRAGEM_ANCORADA_COM_DESCRICAO = """You are an expert in Knowledge Graph Disambiguation.
-Given a question, the specific concepts extracted from it (with their contextual descriptions), and a dictionary of candidate DBpedia URIs, select ONLY the URIs that correctly represent the extracted concepts.
+Given a question, the specific concepts extracted from it (with their contextual descriptions), and a dictionary of candidate URIs, select ONLY the URIs that correctly represent the extracted concepts.
 
 CRITICAL RULES:
 1. You MUST select ONLY from the provided Candidates list. Do not invent URIs.
@@ -130,7 +130,7 @@ Output:"""
 
 
 PROMPT_FILTRAGEM_ANCORADA_SEM_DESCRICAO = """You are an expert in Knowledge Graph Disambiguation.
-Given a question, the specific concepts extracted from it, and a JSON dictionary of candidate DBpedia URIs (with their descriptions), select ONLY the URIs that correctly match the exact concepts in the question.
+Given a question, the specific concepts extracted from it, and a JSON dictionary of candidate URIs (with their descriptions), select ONLY the URIs that correctly match the exact concepts in the question.
 
 CRITICAL RULES:
 1. You MUST select ONLY from the provided Candidates list. Do not invent URIs.
