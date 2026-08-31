@@ -5,6 +5,7 @@ import os
 import importlib
 import sys
 import re
+import re
 
 # Garante que o Python consiga importar a pasta 'src'
 diretorio_atual = os.path.dirname(os.path.abspath(__file__))
@@ -14,11 +15,13 @@ if raiz_projeto not in sys.path:
 
 # ==========================================
 # 1. FUNÇÕES DE NORMALIZAÇÃO E CARREGAMENTO
+# 1. FUNÇÕES DE NORMALIZAÇÃO E CARREGAMENTO
 # ==========================================
 def normalizar_uri(uri):
     if not uri: return ""
     uri = str(uri).strip().strip("<>")
     
+    # DBpedia
     # DBpedia
     uri = uri.replace("http://dbpedia.org/resource/Category:", "dbc:")
     uri = uri.replace("http://dbpedia.org/resource/", "dbr:")
@@ -35,7 +38,15 @@ def normalizar_uri(uri):
     uri = uri.replace("http://www.wikidata.org/prop/", "wdt:")
     uri = uri.replace("http://www.wikidata.org/entity/", "wd:")
         
+    # Wikidata
+    uri = uri.replace("http://www.wikidata.org/prop/direct/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/prop/statement/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/prop/qualifier/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/prop/", "wdt:")
+    uri = uri.replace("http://www.wikidata.org/entity/", "wd:")
+        
     uri = uri.strip()
+    if uri in ["dbr:", "dbc:", "dbo:", "dbp:", "yago:", "wd:", "wdt:"]:
     if uri in ["dbr:", "dbc:", "dbo:", "dbp:", "yago:", "wd:", "wdt:"]:
         return ""
     return uri
@@ -43,8 +54,10 @@ def normalizar_uri(uri):
 def categorizar_uri(uri):
     uri = normalizar_uri(uri)
     if uri.startswith("dbr:") or uri.startswith("dbc:") or uri.startswith("wd:"): return "recurso"
+    if uri.startswith("dbr:") or uri.startswith("dbc:") or uri.startswith("wd:"): return "recurso"
     elif uri.startswith("yago:"): return "classe_yago"
     elif uri.startswith("dbo:") and len(uri) > 4 and uri[4].isupper(): return "classe_ontologia"
+    elif uri.startswith("dbp:") or uri.startswith("wdt:") or uri.startswith("p:") or uri.startswith("ps:") or uri.startswith("pq:") or (uri.startswith("dbo:") and len(uri) > 4 and uri[4].islower()): return "propriedade"
     elif uri.startswith("dbp:") or uri.startswith("wdt:") or uri.startswith("p:") or uri.startswith("ps:") or uri.startswith("pq:") or (uri.startswith("dbo:") and len(uri) > 4 and uri[4].islower()): return "propriedade"
     return "outro"
 
@@ -91,22 +104,32 @@ def carregar_gabarito(caminho_dataset, dataset_module=None):
         func_carregar = getattr(adapter, "carregar_dataset_lcquad2", getattr(adapter, "carregar_dataset", None))
         for item in func_carregar(caminho_dataset):
             gabarito[item["pergunta"]] = [normalizar_uri(u) for u in item.get("uris_esperadas", []) if u]
+        func_carregar = getattr(adapter, "carregar_dataset_lcquad2", getattr(adapter, "carregar_dataset", None))
+        for item in func_carregar(caminho_dataset):
+            gabarito[item["pergunta"]] = [normalizar_uri(u) for u in item.get("uris_esperadas", []) if u]
     else:
         with open(caminho_dataset, 'r', encoding='utf-8') as f:
             dados = json.load(f)
+            questoes = dados.get("questions", dados if isinstance(dados, list) else [])
+            for item in questoes:
             questoes = dados.get("questions", dados if isinstance(dados, list) else [])
             for item in questoes:
                 pergunta = item.get("question", item.get("pergunta", ""))
                 if isinstance(pergunta, list) and len(pergunta) > 0 and isinstance(pergunta[0], dict):
                     pergunta = next((q.get("string") for q in pergunta if q.get("language") == "en"), pergunta[0].get("string", ""))
                     
+                if isinstance(pergunta, list) and len(pergunta) > 0 and isinstance(pergunta[0], dict):
+                    pergunta = next((q.get("string") for q in pergunta if q.get("language") == "en"), pergunta[0].get("string", ""))
+                    
                 uris = item.get("target_uris", item.get("uris_esperadas", []))
+                gabarito[pergunta] = [normalizar_uri(u) for u in uris if u]
                 gabarito[pergunta] = [normalizar_uri(u) for u in uris if u]
     return gabarito
 
 # ==========================================
 # 3. GERAÇÃO DO COMPARATIVO
 # ==========================================
+def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_map=None):
 def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_map=None):
     if not arquivos:
         print(f"❌ Nenhum log encontrado para os arquivos/padrões fornecidos.")
@@ -123,6 +146,7 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
         nome_estrategia = os.path.basename(arquivo).replace(".jsonl", "").replace("log_qualitativo_", "")
         estrategias.append(nome_estrategia)
         k_max = extrair_k_do_caminho(nome_estrategia)
+        k_max = extrair_k_do_caminho(nome_estrategia)
         
         with open(arquivo, 'r', encoding='utf-8') as f:
             for linha in f:
@@ -131,6 +155,7 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
                 except: continue
                 
                 pergunta = dados.get("pergunta")
+                if not pergunta or pergunta not in gabarito or not gabarito[pergunta]: continue
                 if not pergunta or pergunta not in gabarito or not gabarito[pergunta]: continue
                 
                 if pergunta not in dados_agrupados:
@@ -166,9 +191,33 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
                             if u and u not in vistos:
                                 vistos.add(u)
                                 top_x_ordenados.append(u)
+                cands_brutos = etapa_2.get("lista_candidatos_recuperados", etapa_2.get("lista_candidatos_faiss_e_bm25", []))
+                
+                # O PULO DO GATO: Agrupar por menção
+                if cands_brutos and isinstance(cands_brutos[0], list):
+                    candidatos_por_mencao = cands_brutos
+                else:
+                    candidatos_por_mencao = [cands_brutos[i : i + k_max] for i in range(0, len(cands_brutos), k_max)]
+                
+                # Flattening total para o cálculo de Recall
+                cands_flat_bruto = sum(candidatos_por_mencao, [])
+                candidatos_set = {normalizar_uri(c) for c in cands_flat_bruto if normalizar_uri(c)}
+
+                # Lógica do Top-X: Fatiar O COMEÇO DE CADA MENÇÃO
+                top_x_ordenados = []
+                if top_x is not None:
+                    vistos = set()
+                    for sublista_mencao in candidatos_por_mencao:
+                        for c in sublista_mencao[:top_x]:
+                            u = normalizar_uri(c)
+                            if u and u not in vistos:
+                                vistos.add(u)
+                                top_x_ordenados.append(u)
 
                 dados_agrupados[pergunta]["logs"][nome_estrategia] = {
                     "mencoes": mencoes_llm,
+                    "candidatos_set": candidatos_set,
+                    "top_x_ordenados": top_x_ordenados
                     "candidatos_set": candidatos_set,
                     "top_x_ordenados": top_x_ordenados
                 }
@@ -198,9 +247,12 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
             for est in estrategias:
                 if est not in infos["logs"]: continue
                 candidatos_est = infos["logs"][est]["candidatos_set"]
+                candidatos_est = infos["logs"][est]["candidatos_set"]
                 resultado_est = {"hits": set(), "misses": set()}
                 for cat in ["recurso", "classe_ontologia", "classe_yago", "propriedade"]:
                     if esp_cat[cat]:
+                        resultado_est["hits"].update(esp_cat[cat].intersection(candidatos_est))
+                        resultado_est["misses"].update(esp_cat[cat] - candidatos_est)
                         resultado_est["hits"].update(esp_cat[cat].intersection(candidatos_est))
                         resultado_est["misses"].update(esp_cat[cat] - candidatos_est)
                 resultados_por_estrategia.append(resultado_est)
@@ -215,6 +267,7 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
 
             f_out.write("=" * 100 + "\n")
             f_out.write(f"🔥 [DIVERGÊNCIA DETECTADA]\n" if teve_divergencia else f"⚖️ [RESULTADO UNÂNIME]\n")
+            f_out.write(f"🔥 [DIVERGÊNCIA DETECTADA]\n" if teve_divergencia else f"⚖️ [RESULTADO UNÂNIME]\n")
             f_out.write(f"📝 PERGUNTA: {pergunta}\n")
             f_out.write("=" * 100 + "\n")
             
@@ -226,9 +279,12 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
             f_out.write("\n")
 
             # Itera sobre cada estratégia
+            # Itera sobre cada estratégia
             for est in estrategias:
                 if est not in infos["logs"]: continue
                 log_est = infos["logs"][est]
+                candidatos_set = log_est["candidatos_set"]
+                top_x_ordenados = log_est["top_x_ordenados"]
                 candidatos_set = log_est["candidatos_set"]
                 top_x_ordenados = log_est["top_x_ordenados"]
 
@@ -242,13 +298,24 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
                         f_out.write(f"     {i}. [{marcador}] {cand}\n")
                     f_out.write("\n")
 
+                if top_x is not None and top_x_ordenados:
+                    f_out.write(f"  🏆 TOP {top_x} RECUPERADOS (Por Menção):\n")
+                    for i, cand in enumerate(top_x_ordenados, 1):
+                        marcador = "✅" if cand in esperadas else "❌"
+                        f_out.write(f"     {i}. [{marcador}] {cand}\n")
+                    f_out.write("\n")
+
                 for cat, label, icon in [
+                    ("recurso", "RECURSOS (dbr/wd)", "🟩"), 
                     ("recurso", "RECURSOS (dbr/wd)", "🟩"), 
                     ("classe_ontologia", "CLASSES (DBO)", "🟪"), 
                     ("classe_yago", "CLASSES YAGO", "🟨"), 
                     ("propriedade", "PROPRIEDADES (dbp/wdt)", "🟦")
+                    ("propriedade", "PROPRIEDADES (dbp/wdt)", "🟦")
                 ]:
                     if esp_cat[cat]:
+                        hit = esp_cat[cat].intersection(candidatos_set)
+                        miss = esp_cat[cat] - candidatos_set
                         hit = esp_cat[cat].intersection(candidatos_set)
                         miss = esp_cat[cat] - candidatos_set
                         recall = (len(hit) / len(esp_cat[cat]) * 100) if esp_cat[cat] else 0.0
@@ -286,8 +353,10 @@ def gerar_comparativo(arquivos, caminho_dataset, dataset_module, top_x=None, kg_
 
         for cat, label, icon in [
             ("recurso", "RECURSOS (dbr/dbc/wd)", "🟩"), 
+            ("recurso", "RECURSOS (dbr/dbc/wd)", "🟩"), 
             ("classe_ontologia", "CLASSES (dbo)", "🟪"), 
             ("classe_yago", "CLASSES YAGO", "🟨"), 
+            ("propriedade", "PROPRIEDADES (dbp/dbo/wdt)", "🟦")
             ("propriedade", "PROPRIEDADES (dbp/dbo/wdt)", "🟦")
         ]:
             if totais_esp[cat] > 0:
@@ -303,6 +372,8 @@ if __name__ == "__main__":
     parser.add_argument("--arquivos", nargs='+', required=True, help="Ex: resultados/comparativo_lote/*.jsonl")
     parser.add_argument("--dataset", type=str, required=True)
     parser.add_argument("--dataset_module", type=str, required=True)
+    parser.add_argument("--top_x", type=int, default=None, help="Imprime os X primeiros candidatos de CADA menção extraída.")
+    parser.add_argument("--dicts", nargs='*', default=[], help="Caminhos para os JSONs gerados na extração HDT (ex: data/*_entities.json)")
     parser.add_argument("--top_x", type=int, default=None, help="Imprime os X primeiros candidatos de CADA menção extraída.")
     parser.add_argument("--dicts", nargs='*', default=[], help="Caminhos para os JSONs gerados na extração HDT (ex: data/*_entities.json)")
     args = parser.parse_args()

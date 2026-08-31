@@ -44,9 +44,20 @@ def carregar_cache_extracoes(caminho_cache):
 
 def carregar_recursos_padrao(config_pipeline):
     modelo = config_pipeline.get("modelo_encoder", BGE_MODEL_NAME)
-    caminho_faiss = config_pipeline.get("caminho_faiss", DEFAULT_FAISS_PATH)
-    caminho_mapping = config_pipeline.get("caminho_mapping", DEFAULT_MAPPING_PATH)
-    caminho_entidades = config_pipeline.get("caminho_entidades", DEFAULT_ENTITY_JSON)
+    
+    # 🌟 MUDANÇA AQUI: Tenta pegar o caminho customizado (Wikidata), se não existir, usa o DEFAULT (DBpedia)
+    caminho_faiss = config_pipeline.get("faiss_path", DEFAULT_FAISS_PATH)
+    
+    # O arquivo mapping sempre tem o mesmo nome do dict_path/faiss_path, só troca a extensão
+    # Se recebemos um custom_path, derivamos o mapping dele. Senão, usamos o DEFAULT.
+    custom_dict = config_pipeline.get("dict_path")
+    if custom_dict:
+        caminho_entidades = custom_dict
+        caminho_mapping = custom_dict.replace(".json", "_mapping.json")
+    else:
+        caminho_entidades = DEFAULT_ENTITY_JSON
+        caminho_mapping = DEFAULT_MAPPING_PATH
+        
     device = config_pipeline.get("device")
 
     for descricao, caminho in (
@@ -57,7 +68,7 @@ def carregar_recursos_padrao(config_pipeline):
         if not Path(caminho).exists():
             raise FileNotFoundError(
                 f"Arquivo de {descricao} nao encontrado em: {caminho}. "
-                "Prepare os indices ou defina DBPEDIA_INDEX_ROOT para a pasta que contem 2016-04/2016-10."
+                "Prepare os indices primeiro."
             )
 
     from sentence_transformers import SentenceTransformer
@@ -73,7 +84,6 @@ def carregar_recursos_padrao(config_pipeline):
         index_entidades = carregar_indice_faiss(caminho_faiss, caminho_ivfdata)
     except Exception:
         import faiss
-
         # Fallback para leitura direta (compatibilidade retroativa)
         index_entidades = faiss.read_index(str(caminho_faiss), faiss.IO_FLAG_MMAP)
 
@@ -84,7 +94,6 @@ def carregar_recursos_padrao(config_pipeline):
         "dict_textos_entidades": carregar_json(caminho_entidades),
         "cache_extracoes": carregar_cache_extracoes(config_pipeline.get("usar_cache_de")),
     }
-
 
 def chamar_llm(prompt, modelo, url=OLLAMA_URL, timeout=120):
     import requests
@@ -179,7 +188,8 @@ def salvar_log_qualitativo(caminho_log, log_item):
 
 
 def extrair_uris_curta(texto, candidatos_validos=None):
-    padrao_uri = r"((?:dbr|dbo|dbp):[a-zA-Z0-9_\-\(\)\.\,'\+%]+)"
+    # 🌟 MUDANÇA AQUI: Adicionado wd, wdt, p, ps e pq ao Regex
+    padrao_uri = r"((?:dbr|dbo|dbp|dbc|wd|wdt|p|ps|pq):[a-zA-Z0-9_\-\(\)\.\,'\+%]+)"
     uris = [uri.strip("',\"") for uri in re.findall(padrao_uri, texto or "")]
     uris = list(dict.fromkeys(uris))
     if candidatos_validos is None:
