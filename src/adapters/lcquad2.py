@@ -54,15 +54,18 @@ def carregar_dataset_lcquad2(caminho_dataset):
     Lê o arquivo original do LC-QuAD 2.0 e devolve uma lista unificada
     padronizada para o nosso pipeline de Entity Linking.
     """
+    import json
+    
     with open(caminho_dataset, "r", encoding="utf-8") as f:
         dados_originais = json.load(f)
 
-    # LC-QuAD 2.0 já costuma ser uma lista direta de dicionários,
-    # mas garantimos que pegaremos a lista se estiver encapsulada.
-    questoes = dados_originais.get(
-        "questions",
-        dados_originais if isinstance(dados_originais, list) else [],
-    )
+    # 🌟 CORREÇÃO AQUI: Verifica o tipo antes de usar .get()
+    if isinstance(dados_originais, dict):
+        questoes = dados_originais.get("questions", [])
+    elif isinstance(dados_originais, list):
+        questoes = dados_originais
+    else:
+        questoes = []
 
     dataset_padronizado = []
     for i, item in enumerate(questoes):
@@ -71,17 +74,25 @@ def carregar_dataset_lcquad2(caminho_dataset):
 
         # 2. Extração da pergunta
         # Às vezes tem uma chave 'question' direta. 
-        pergunta_en = item.get("question", "").strip()
-        
-        # Se não houver, tenta buscar na estrutura se tiver templates, mas no LC-QuAD 2 geralmente 'question' é direto.
+
+        print(item)
+        print("================================")
+        pergunta_en = item.get("question", "")
+
         if not pergunta_en:
-            continue # Pula se a pergunta for inválida/vazia
+            continue
+
+        pergunta_en = pergunta_en.strip()
+        
+        # Se não houver, pula se a pergunta for inválida/vazia
+        if not pergunta_en:
+            continue 
 
         # 3. Extração das URIs a partir do SPARQL
         # O LC-QuAD 2.0 tem queries da DBpedia e Wikidata na mesma base. Queremos a da Wikidata.
         sparql_str = item.get("sparql_wikidata", "")
         
-        # Se por acaso o nome da chave for apenas 'sparql' (alguns forks do dataset fazem isso)
+        # Se por acaso o nome da chave for apenas 'sparql'
         if not sparql_str:
             sparql_str = item.get("sparql", "")
 
@@ -92,8 +103,6 @@ def carregar_dataset_lcquad2(caminho_dataset):
             {
                 "id": id_questao,
                 "pergunta": pergunta_en,
-                # Opcional: Aqui o seu pipeline vai lidar com a lista. 
-                # Você pode filtrar deixando SÓ entidades ou só propriedades se quiser:
                 "uris_esperadas": [normalizar_uri(u) for u in uris_cruas if u],
             }
         )

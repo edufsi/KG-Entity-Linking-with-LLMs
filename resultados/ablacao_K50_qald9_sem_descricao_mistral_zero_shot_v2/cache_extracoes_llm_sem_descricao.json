@@ -1,0 +1,2212 @@
+[
+  {
+    "pergunta": "What is the time zone of Salt Lake City?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the time zone of Salt Lake City?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Salt Lake City\",\n    \"time zone\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Salt Lake City",
+        "description": ""
+      },
+      {
+        "name": "time zone",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who killed Caesar?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who killed Caesar?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Caesar\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Caesar",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the highest mountain in Germany?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the highest mountain in Germany?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Germany\",\n    \"mountain\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Germany",
+        "description": ""
+      },
+      {
+        "name": "mountain",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which American presidents were in office during the Vietnam War?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which American presidents were in office during the Vietnam War?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"American presidents\",\n    \"Vietnam War\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "American presidents",
+        "description": ""
+      },
+      {
+        "name": "Vietnam War",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Butch Otter is the governor of which U.S. state?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Butch Otter is the governor of which U.S. state?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Butch Otter\",\n    \"governor\",\n    \"U.S. state\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Butch Otter",
+        "description": ""
+      },
+      {
+        "name": "governor",
+        "description": ""
+      },
+      {
+        "name": "U.S. state",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many gold medals did Michael Phelps win at the 2008 Olympics?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many gold medals did Michael Phelps win at the 2008 Olympics?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Michael Phelps\",\n    \"2008 Olympics\",\n    \"gold medals\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Michael Phelps",
+        "description": ""
+      },
+      {
+        "name": "2008 Olympics",
+        "description": ""
+      },
+      {
+        "name": "gold medals",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which artists were born on the same date as Rachel Stevens?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which artists were born on the same date as Rachel Stevens?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Rachel Stevens\",\n    \"artists\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Rachel Stevens",
+        "description": ""
+      },
+      {
+        "name": "artists",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the profession of Frank Herbert?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the profession of Frank Herbert?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Frank Herbert\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Frank Herbert",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Are Taiko some kind of Japanese musical instrument?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Are Taiko some kind of Japanese musical instrument?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Taiko\",\n    \"Japanese musical instrument\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Taiko",
+        "description": ""
+      },
+      {
+        "name": "Japanese musical instrument",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many seats does the home stadium of FC Porto have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many seats does the home stadium of FC Porto have?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"FC Porto\",\n    \"home stadium\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "FC Porto",
+        "description": ""
+      },
+      {
+        "name": "home stadium",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which frequent flyer program has the most airlines?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which frequent flyer program has the most airlines?",
+    "resposta_bruta_llm": "{\"entities\": [\"frequent flyer program\", \"airlines\"]}",
+    "entidades_geradas": [
+      {
+        "name": "frequent flyer program",
+        "description": ""
+      },
+      {
+        "name": "airlines",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which European countries have a constitutional monarchy?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which European countries have a constitutional monarchy?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"European countries\",\n    \"constitutional monarchy\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "European countries",
+        "description": ""
+      },
+      {
+        "name": "constitutional monarchy",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which countries have places with more than two caves?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which countries have places with more than two caves?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"countries\",\n    \"places\",\n    \"caves\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "countries",
+        "description": ""
+      },
+      {
+        "name": "places",
+        "description": ""
+      },
+      {
+        "name": "caves",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which airports are located in California, USA?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which airports are located in California, USA?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"airports\",\n    \"California\",\n    \"USA\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "airports",
+        "description": ""
+      },
+      {
+        "name": "California",
+        "description": ""
+      },
+      {
+        "name": "USA",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What are the nicknames of San Francisco?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What are the nicknames of San Francisco?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"San Francisco\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "San Francisco",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is Angela Merkel’s birth name?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is Angela Merkel’s birth name?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Angela Merkel\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Angela Merkel",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the mayor of Berlin?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the mayor of Berlin?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Berlin\",\n    \"mayor\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Berlin",
+        "description": ""
+      },
+      {
+        "name": "mayor",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which countries in the European Union adopted the Euro?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which countries in the European Union adopted the Euro?",
+    "resposta_bruta_llm": "{\"entities\": [\"European Union\", \"Euro\", \"countries\"]}",
+    "entidades_geradas": [
+      {
+        "name": "European Union",
+        "description": ""
+      },
+      {
+        "name": "Euro",
+        "description": ""
+      },
+      {
+        "name": "countries",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which software has been published by Mean Hamster Software?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which software has been published by Mean Hamster Software?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Mean Hamster Software\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Mean Hamster Software",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which country was Bill Gates born in?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which country was Bill Gates born in?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Bill Gates\",\n    \"country\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Bill Gates",
+        "description": ""
+      },
+      {
+        "name": "country",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many grand-children did Jacques Cousteau have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many grand-children did Jacques Cousteau have?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Jacques Cousteau\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Jacques Cousteau",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all professional skateboarders from Sweden.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all professional skateboarders from Sweden.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"skateboarders\",\n    \"Sweden\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "skateboarders",
+        "description": ""
+      },
+      {
+        "name": "Sweden",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which monarchs of the United Kingdom were married to a German?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which monarchs of the United Kingdom were married to a German?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"United Kingdom\",\n    \"monarchs\",\n    \"married\",\n    \"German\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "United Kingdom",
+        "description": ""
+      },
+      {
+        "name": "monarchs",
+        "description": ""
+      },
+      {
+        "name": "married",
+        "description": ""
+      },
+      {
+        "name": "German",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all Argentine films.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all Argentine films.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Argentine\",\n    \"films\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Argentine",
+        "description": ""
+      },
+      {
+        "name": "films",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How did Michael Jackson die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How did Michael Jackson die?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Michael Jackson\",\n    \"death\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Michael Jackson",
+        "description": ""
+      },
+      {
+        "name": "death",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which U.S. state has been admitted latest?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which U.S. state has been admitted latest?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"U.S. state\",\n    \"admitted\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "U.S. state",
+        "description": ""
+      },
+      {
+        "name": "admitted",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which classes does the Millepede belong to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which classes does the Millepede belong to?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Millepede\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Millepede",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me the homepage of Forbes.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me the homepage of Forbes.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Forbes\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Forbes",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the husband of Amanda Palmer?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the husband of Amanda Palmer?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Amanda Palmer\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Amanda Palmer",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who painted The Storm on the Sea of Galilee?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who painted The Storm on the Sea of Galilee?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"The Storm on the Sea of Galilee\",\n    \"Rembrandt\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "The Storm on the Sea of Galilee",
+        "description": ""
+      },
+      {
+        "name": "Rembrandt",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the highest place of Karakoram?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the highest place of Karakoram?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Karakoram\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Karakoram",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When did Finland join the EU?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When did Finland join the EU?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Finland\",\n    \"EU\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Finland",
+        "description": ""
+      },
+      {
+        "name": "EU",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which actors play in Big Bang Theory?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which actors play in Big Bang Theory?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Big Bang Theory\",\n    \"actors\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Big Bang Theory",
+        "description": ""
+      },
+      {
+        "name": "actors",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which computer scientist won an oscar?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which computer scientist won an oscar?",
+    "resposta_bruta_llm": "{\"entities\": [\"computer scientist\", \"oscar\"]}",
+    "entidades_geradas": [
+      {
+        "name": "computer scientist",
+        "description": ""
+      },
+      {
+        "name": "oscar",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who wrote Harry Potter?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who wrote Harry Potter?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Harry Potter\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Harry Potter",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all writers that won the Nobel Prize in literature.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all writers that won the Nobel Prize in literature.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"writers\",\n    \"Nobel Prize\",\n    \"literature\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "writers",
+        "description": ""
+      },
+      {
+        "name": "Nobel Prize",
+        "description": ""
+      },
+      {
+        "name": "literature",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me English actors starring in Lovesick.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me English actors starring in Lovesick.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"English\",\n    \"actors\",\n    \"Lovesick\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "English",
+        "description": ""
+      },
+      {
+        "name": "actors",
+        "description": ""
+      },
+      {
+        "name": "Lovesick",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the nick name of Baghdad?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the nick name of Baghdad?",
+    "resposta_bruta_llm": "{\"entities\": [\"Baghdad\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Baghdad",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "In which city was the president of Montenegro born?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: In which city was the president of Montenegro born?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Montenegro\",\n    \"president\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Montenegro",
+        "description": ""
+      },
+      {
+        "name": "president",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which U.S. state has the highest population density?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which U.S. state has the highest population density?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"U.S. state\",\n    \"population density\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "U.S. state",
+        "description": ""
+      },
+      {
+        "name": "population density",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the longest river in China?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the longest river in China?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"China\",\n    \"river\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "China",
+        "description": ""
+      },
+      {
+        "name": "river",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the area code of Berlin?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the area code of Berlin?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Berlin\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Berlin",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many scientists graduated from an Ivy League university?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many scientists graduated from an Ivy League university?",
+    "resposta_bruta_llm": "{\"entities\": [\"scientists\", \"Ivy League university\"]}",
+    "entidades_geradas": [
+      {
+        "name": "scientists",
+        "description": ""
+      },
+      {
+        "name": "Ivy League university",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which professional surfers were born in Australia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which professional surfers were born in Australia?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"professional surfers\",\n    \"Australia\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "professional surfers",
+        "description": ""
+      },
+      {
+        "name": "Australia",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all Dutch parties.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all Dutch parties.",
+    "resposta_bruta_llm": "{\"entities\": [\"Dutch parties\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Dutch parties",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many moons does Mars have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many moons does Mars have?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Mars\",\n    \"moons\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Mars",
+        "description": ""
+      },
+      {
+        "name": "moons",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is Batman's real name?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is Batman's real name?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Batman\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Batman",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is Elon Musk famous for?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is Elon Musk famous for?",
+    "resposta_bruta_llm": "{\"entities\": [\"Elon Musk\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Elon Musk",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the author of WikiLeaks?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the author of WikiLeaks?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"WikiLeaks\",\n    \"author\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "WikiLeaks",
+        "description": ""
+      },
+      {
+        "name": "author",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Sean Parnell was the governor of which U.S. state?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Sean Parnell was the governor of which U.S. state?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Sean Parnell\",\n    \"governor\",\n    \"U.S. state\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Sean Parnell",
+        "description": ""
+      },
+      {
+        "name": "governor",
+        "description": ""
+      },
+      {
+        "name": "U.S. state",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many years was the Ford Model T manufactured?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many years was the Ford Model T manufactured?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Ford\",\n    \"Model T\",\n    \"years\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Ford",
+        "description": ""
+      },
+      {
+        "name": "Model T",
+        "description": ""
+      },
+      {
+        "name": "years",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When was Carlo Giuliani shot?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When was Carlo Giuliani shot?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Carlo Giuliani\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Carlo Giuliani",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all animals that are extinct.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all animals that are extinct.",
+    "resposta_bruta_llm": "{\"entities\": [\"animals\", \"extinct\"]}",
+    "entidades_geradas": [
+      {
+        "name": "animals",
+        "description": ""
+      },
+      {
+        "name": "extinct",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who was the wife of President Lincoln?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who was the wife of President Lincoln?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"President Lincoln\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "President Lincoln",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many awards has Bertrand Russell?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many awards has Bertrand Russell?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Bertrand Russell\",\n    \"awards\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Bertrand Russell",
+        "description": ""
+      },
+      {
+        "name": "awards",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Is Pamela Anderson a vegan?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Is Pamela Anderson a vegan?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Pamela Anderson\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Pamela Anderson",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which space probes were sent into orbit around the sun?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which space probes were sent into orbit around the sun?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"space probes\",\n    \"sun\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "space probes",
+        "description": ""
+      },
+      {
+        "name": "sun",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which German cities have more than 250000 inhabitants?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which German cities have more than 250000 inhabitants?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"German cities\",\n    \"inhabitants\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "German cities",
+        "description": ""
+      },
+      {
+        "name": "inhabitants",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the daughter of Robert Kennedy married to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the daughter of Robert Kennedy married to?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Robert Kennedy\",\n    \"daughter\",\n    \"marriage\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Robert Kennedy",
+        "description": ""
+      },
+      {
+        "name": "daughter",
+        "description": ""
+      },
+      {
+        "name": "marriage",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many students does the Free University of Amsterdam have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many students does the Free University of Amsterdam have?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Free University of Amsterdam\",\n    \"students\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Free University of Amsterdam",
+        "description": ""
+      },
+      {
+        "name": "students",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the revenue of IBM?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the revenue of IBM?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"IBM\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "IBM",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many James Bond movies do exist?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many James Bond movies do exist?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"James Bond\",\n    \"movies\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "James Bond",
+        "description": ""
+      },
+      {
+        "name": "movies",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who does the voice of Bart Simpson?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who does the voice of Bart Simpson?",
+    "resposta_bruta_llm": "{\"entities\": [\"Bart Simpson\", \"voice\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Bart Simpson",
+        "description": ""
+      },
+      {
+        "name": "voice",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who was Tom Hanks married to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who was Tom Hanks married to?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Tom Hanks\",\n    \"marriage\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Tom Hanks",
+        "description": ""
+      },
+      {
+        "name": "marriage",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Through which countries does the Yenisei river flow?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Through which countries does the Yenisei river flow?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Yenisei River\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Yenisei River",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all cars that are produced in Germany.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all cars that are produced in Germany.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Germany\",\n    \"cars\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Germany",
+        "description": ""
+      },
+      {
+        "name": "cars",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When did Michael Jackson die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When did Michael Jackson die?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\"Michael Jackson\", \"death\"]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Michael Jackson",
+        "description": ""
+      },
+      {
+        "name": "death",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the highest volcano in Africa?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the highest volcano in Africa?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Africa\",\n    \"volcano\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Africa",
+        "description": ""
+      },
+      {
+        "name": "volcano",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which poet wrote the most books?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which poet wrote the most books?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"poet\",\n    \"books\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "poet",
+        "description": ""
+      },
+      {
+        "name": "books",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all gangsters from the prohibition era.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all gangsters from the prohibition era.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"gangsters\",\n    \"prohibition era\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "gangsters",
+        "description": ""
+      },
+      {
+        "name": "prohibition era",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all spacecrafts that flew to Mars.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all spacecrafts that flew to Mars.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"spacecrafts\",\n    \"Mars\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "spacecrafts",
+        "description": ""
+      },
+      {
+        "name": "Mars",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Show me all Czech movies.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Show me all Czech movies.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Czech\",\n    \"movies\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Czech",
+        "description": ""
+      },
+      {
+        "name": "movies",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all taikonauts.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all taikonauts.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"taikonauts\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "taikonauts",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which countries have more than ten volcanoes?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which countries have more than ten volcanoes?",
+    "resposta_bruta_llm": "{\"entities\": [\"countries\", \"volcanoes\"]}",
+    "entidades_geradas": [
+      {
+        "name": "countries",
+        "description": ""
+      },
+      {
+        "name": "volcanoes",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all movies with Tom Cruise.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all movies with Tom Cruise.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Tom Cruise\",\n    \"movies\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Tom Cruise",
+        "description": ""
+      },
+      {
+        "name": "movies",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When did Dracula's creator die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When did Dracula's creator die?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Dracula\",\n    \"creator\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Dracula",
+        "description": ""
+      },
+      {
+        "name": "creator",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who created English Wikipedia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who created English Wikipedia?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"English Wikipedia\",\n    \"created\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "English Wikipedia",
+        "description": ""
+      },
+      {
+        "name": "created",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all female German chancellors.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all female German chancellors.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"female\",\n    \"German\",\n    \"chancellor\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "female",
+        "description": ""
+      },
+      {
+        "name": "German",
+        "description": ""
+      },
+      {
+        "name": "chancellor",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who owns Aldi?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who owns Aldi?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Aldi\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Aldi",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which books were written by Danielle Steel?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which books were written by Danielle Steel?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Danielle Steel\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Danielle Steel",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who was influenced by Socrates?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who was influenced by Socrates?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Socrates\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Socrates",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How deep is Lake Chiemsee?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How deep is Lake Chiemsee?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Lake Chiemsee\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Lake Chiemsee",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which companies work in the aerospace industry as well as in medicine?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which companies work in the aerospace industry as well as in medicine?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"companies\",\n    \"aerospace industry\",\n    \"medicine\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "companies",
+        "description": ""
+      },
+      {
+        "name": "aerospace industry",
+        "description": ""
+      },
+      {
+        "name": "medicine",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which professional surfers were born on the Philippines?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which professional surfers were born on the Philippines?",
+    "resposta_bruta_llm": "{\"entities\": [\"professional surfers\", \"Philippines\"]}",
+    "entidades_geradas": [
+      {
+        "name": "professional surfers",
+        "description": ""
+      },
+      {
+        "name": "Philippines",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who were the parents of Queen Victoria?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who were the parents of Queen Victoria?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Queen Victoria\",\n    \"parents\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Queen Victoria",
+        "description": ""
+      },
+      {
+        "name": "parents",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Are there any castles in the United States?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Are there any castles in the United States?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"United States\",\n    \"castles\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "United States",
+        "description": ""
+      },
+      {
+        "name": "castles",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which languages are spoken in Estonia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which languages are spoken in Estonia?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Estonia\",\n    \"languages\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Estonia",
+        "description": ""
+      },
+      {
+        "name": "languages",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me a list of all critically endangered birds.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me a list of all critically endangered birds.",
+    "resposta_bruta_llm": "{\"entities\": [\"critically endangered birds\"]}",
+    "entidades_geradas": [
+      {
+        "name": "critically endangered birds",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which countries are connected by the Rhine?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which countries are connected by the Rhine?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Rhine\",\n    \"countries\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Rhine",
+        "description": ""
+      },
+      {
+        "name": "countries",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who was the father of Queen Elizabeth II?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who was the father of Queen Elizabeth II?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Queen Elizabeth II\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Queen Elizabeth II",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all chemical elements.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all chemical elements.",
+    "resposta_bruta_llm": "{\"entities\": [\"chemical elements\"]}",
+    "entidades_geradas": [
+      {
+        "name": "chemical elements",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all American presidents of the last 20 years.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all American presidents of the last 20 years.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"American presidents\",\n    \"last 20 years\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "American presidents",
+        "description": ""
+      },
+      {
+        "name": "last 20 years",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When is the movie Worst Case Scenario going to be in cinemas in the Netherlands?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When is the movie Worst Case Scenario going to be in cinemas in the Netherlands?",
+    "resposta_bruta_llm": "{\"entities\": [\"Worst Case Scenario\", \"cinemas\", \"Netherlands\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Worst Case Scenario",
+        "description": ""
+      },
+      {
+        "name": "cinemas",
+        "description": ""
+      },
+      {
+        "name": "Netherlands",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Whom did Lance Bass marry?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Whom did Lance Bass marry?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Lance Bass\",\n    \"marry\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Lance Bass",
+        "description": ""
+      },
+      {
+        "name": "marry",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which subsidiary of TUI Travel serves both Glasgow and Dublin?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which subsidiary of TUI Travel serves both Glasgow and Dublin?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"TUI Travel\",\n    \"subsidiary\",\n    \"Glasgow\",\n    \"Dublin\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "TUI Travel",
+        "description": ""
+      },
+      {
+        "name": "subsidiary",
+        "description": ""
+      },
+      {
+        "name": "Glasgow",
+        "description": ""
+      },
+      {
+        "name": "Dublin",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What languages are spoken in Pakistan?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What languages are spoken in Pakistan?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Pakistan\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Pakistan",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the daughter of Bill Clinton married to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the daughter of Bill Clinton married to?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Bill Clinton\",\n    \"daughter\",\n    \"husband\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Bill Clinton",
+        "description": ""
+      },
+      {
+        "name": "daughter",
+        "description": ""
+      },
+      {
+        "name": "husband",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who was on the Apollo 11 mission?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who was on the Apollo 11 mission?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Apollo 11\",\n    \"mission\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Apollo 11",
+        "description": ""
+      },
+      {
+        "name": "mission",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the wavelength of Indigo?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the wavelength of Indigo?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Indigo\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Indigo",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all B-sides of the Ramones.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all B-sides of the Ramones.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Ramones\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Ramones",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who was called Scarface?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who was called Scarface?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Scarface\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Scarface",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which rivers flow into the North Sea?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which rivers flow into the North Sea?",
+    "resposta_bruta_llm": "{\"entities\": [\"North Sea\", \"rivers\"]}",
+    "entidades_geradas": [
+      {
+        "name": "North Sea",
+        "description": ""
+      },
+      {
+        "name": "rivers",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Where is Fort Knox located?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Where is Fort Knox located?",
+    "resposta_bruta_llm": "{\"entities\": [\"Fort Knox\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Fort Knox",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which daughters of British earls died at the same place they were born at?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which daughters of British earls died at the same place they were born at?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"British earls\",\n    \"daughters\",\n    \"place\",\n    \"birth\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "British earls",
+        "description": ""
+      },
+      {
+        "name": "daughters",
+        "description": ""
+      },
+      {
+        "name": "place",
+        "description": ""
+      },
+      {
+        "name": "birth",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many emperors did China have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many emperors did China have?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"China\",\n    \"emperors\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "China",
+        "description": ""
+      },
+      {
+        "name": "emperors",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What are the names of the Teenage Mutant Ninja Turtles?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What are the names of the Teenage Mutant Ninja Turtles?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Teenage Mutant Ninja Turtles\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Teenage Mutant Ninja Turtles",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Where does Piccadilly start?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Where does Piccadilly start?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Piccadilly\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Piccadilly",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the name of the university where Obama's wife studied?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the name of the university where Obama's wife studied?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Obama\",\n    \"university\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Obama",
+        "description": ""
+      },
+      {
+        "name": "university",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When did Paraguay proclaim its independence?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When did Paraguay proclaim its independence?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Paraguay\",\n    \"independence\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Paraguay",
+        "description": ""
+      },
+      {
+        "name": "independence",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How short is the shortest active NBA player?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How short is the shortest active NBA player?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"NBA\",\n    \"player\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "NBA",
+        "description": ""
+      },
+      {
+        "name": "player",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Where did Abraham Lincoln die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Where did Abraham Lincoln die?",
+    "resposta_bruta_llm": "{\"entities\": [\"Abraham Lincoln\", \"death\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Abraham Lincoln",
+        "description": ""
+      },
+      {
+        "name": "death",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When was Jack Wolfskin founded?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When was Jack Wolfskin founded?",
+    "resposta_bruta_llm": "{\"entities\": [\"Jack Wolfskin\", \"founded\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Jack Wolfskin",
+        "description": ""
+      },
+      {
+        "name": "founded",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "In which city is the headquarter of Air China?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: In which city is the headquarter of Air China?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Air China\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Air China",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the founding year of the brewery that produces Pilsner Urquell?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the founding year of the brewery that produces Pilsner Urquell?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Pilsner Urquell\",\n    \"brewery\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Pilsner Urquell",
+        "description": ""
+      },
+      {
+        "name": "brewery",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When did the Boston Tea Party take place?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When did the Boston Tea Party take place?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Boston Tea Party\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Boston Tea Party",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which animals are critically endangered?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which animals are critically endangered?",
+    "resposta_bruta_llm": "{\"entities\": [\"animals\", \"critically endangered\"]}",
+    "entidades_geradas": [
+      {
+        "name": "animals",
+        "description": ""
+      },
+      {
+        "name": "critically endangered",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which politicians were married to a German?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which politicians were married to a German?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"politicians\",\n    \"German\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "politicians",
+        "description": ""
+      },
+      {
+        "name": "German",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How big is the earth's diameter?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How big is the earth's diameter?",
+    "resposta_bruta_llm": "{\"entities\": [\"Earth\", \"diameter\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Earth",
+        "description": ""
+      },
+      {
+        "name": "diameter",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Is the wife of President Obama called Michelle?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Is the wife of President Obama called Michelle?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"President Obama\",\n    \"Michelle\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "President Obama",
+        "description": ""
+      },
+      {
+        "name": "Michelle",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which U.S. state has the abbreviation MN?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which U.S. state has the abbreviation MN?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"U.S. state\",\n    \"MN\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "U.S. state",
+        "description": ""
+      },
+      {
+        "name": "MN",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When did Muhammad die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When did Muhammad die?",
+    "resposta_bruta_llm": "{\"entities\": [\"Muhammad\", \"die\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Muhammad",
+        "description": ""
+      },
+      {
+        "name": "die",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the atmosphere of the Moon composed of?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the atmosphere of the Moon composed of?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Moon\",\n    \"atmosphere\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Moon",
+        "description": ""
+      },
+      {
+        "name": "atmosphere",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the governor of Texas?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the governor of Texas?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Texas\",\n    \"governor\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Texas",
+        "description": ""
+      },
+      {
+        "name": "governor",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which movies did Kurosawa direct?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which movies did Kurosawa direct?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Kurosawa\",\n    \"movies\",\n    \"direct\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Kurosawa",
+        "description": ""
+      },
+      {
+        "name": "movies",
+        "description": ""
+      },
+      {
+        "name": "direct",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What was the name of the famous battle in 1836 in San Antonio?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What was the name of the famous battle in 1836 in San Antonio?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"battle\",\n    \"1836\",\n    \"San Antonio\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "battle",
+        "description": ""
+      },
+      {
+        "name": "1836",
+        "description": ""
+      },
+      {
+        "name": "San Antonio",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me the official websites of actors of the television show Charmed.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me the official websites of actors of the television show Charmed.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"actors\",\n    \"television show\",\n    \"Charmed\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "actors",
+        "description": ""
+      },
+      {
+        "name": "television show",
+        "description": ""
+      },
+      {
+        "name": "Charmed",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many calories does a baguette have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many calories does a baguette have?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"baguette\",\n    \"calories\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "baguette",
+        "description": ""
+      },
+      {
+        "name": "calories",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all libraries established before 1400.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all libraries established before 1400.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"libraries\",\n    \"1400\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "libraries",
+        "description": ""
+      },
+      {
+        "name": "1400",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me all Frisian islands that belong to the Netherlands.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me all Frisian islands that belong to the Netherlands.",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Frisian islands\",\n    \"Netherlands\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Frisian islands",
+        "description": ""
+      },
+      {
+        "name": "Netherlands",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which museum exhibits The Scream by Munch?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which museum exhibits The Scream by Munch?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"The Scream\",\n    \"Munch\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "The Scream",
+        "description": ""
+      },
+      {
+        "name": "Munch",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When was the De Beers company founded?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When was the De Beers company founded?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"De Beers\",\n    \"company\",\n    \"founded\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "De Beers",
+        "description": ""
+      },
+      {
+        "name": "company",
+        "description": ""
+      },
+      {
+        "name": "founded",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who became president after JFK died?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who became president after JFK died?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"JFK\",\n    \"president\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "JFK",
+        "description": ""
+      },
+      {
+        "name": "president",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who are the parents of the wife of Juan Carlos I?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who are the parents of the wife of Juan Carlos I?",
+    "resposta_bruta_llm": "{\"entities\": [\"Juan Carlos I\", \"wife\", \"parents\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Juan Carlos I",
+        "description": ""
+      },
+      {
+        "name": "wife",
+        "description": ""
+      },
+      {
+        "name": "parents",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the novelist of the work a song of ice and fire?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the novelist of the work a song of ice and fire?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"novelist\",\n    \"a song of ice and fire\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "novelist",
+        "description": ""
+      },
+      {
+        "name": "a song of ice and fire",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "In which studio did the Beatles record their first album?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: In which studio did the Beatles record their first album?",
+    "resposta_bruta_llm": "{\"entities\": [\"Beatles\", \"album\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Beatles",
+        "description": ""
+      },
+      {
+        "name": "album",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which beer brewing companies are located in North-Rhine Westphalia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which beer brewing companies are located in North-Rhine Westphalia?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"beer\",\n    \"brewing\",\n    \"companies\",\n    \"North-Rhine Westphalia\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "beer",
+        "description": ""
+      },
+      {
+        "name": "brewing",
+        "description": ""
+      },
+      {
+        "name": "companies",
+        "description": ""
+      },
+      {
+        "name": "North-Rhine Westphalia",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "When did princess Diana die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: When did princess Diana die?",
+    "resposta_bruta_llm": "{\"entities\": [\"princess Diana\", \"die\"]}",
+    "entidades_geradas": [
+      {
+        "name": "princess Diana",
+        "description": ""
+      },
+      {
+        "name": "die",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who founded Intel?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who founded Intel?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Intel\",\n    \"founded\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Intel",
+        "description": ""
+      },
+      {
+        "name": "founded",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who is the youngest player in the Premier League?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who is the youngest player in the Premier League?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Premier League\",\n    \"youngest player\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Premier League",
+        "description": ""
+      },
+      {
+        "name": "youngest player",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which instruments does Cat Stevens play?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which instruments does Cat Stevens play?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Cat Stevens\",\n    \"instruments\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Cat Stevens",
+        "description": ""
+      },
+      {
+        "name": "instruments",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many rivers and lakes are in South Carolina?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many rivers and lakes are in South Carolina?",
+    "resposta_bruta_llm": "{\"entities\": [\"rivers\", \"lakes\", \"South Carolina\"]}",
+    "entidades_geradas": [
+      {
+        "name": "rivers",
+        "description": ""
+      },
+      {
+        "name": "lakes",
+        "description": ""
+      },
+      {
+        "name": "South Carolina",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Who was called Rodzilla?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Who was called Rodzilla?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Rodzilla\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Rodzilla",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me the capitals of all countries in Africa.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me the capitals of all countries in Africa.",
+    "resposta_bruta_llm": "{\"entities\": [\"countries\", \"Africa\", \"capitals\"]}",
+    "entidades_geradas": [
+      {
+        "name": "countries",
+        "description": ""
+      },
+      {
+        "name": "Africa",
+        "description": ""
+      },
+      {
+        "name": "capitals",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which bridges are of the same type as the Manhattan Bridge?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which bridges are of the same type as the Manhattan Bridge?",
+    "resposta_bruta_llm": "{\"entities\": [\"Manhattan Bridge\", \"bridges\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Manhattan Bridge",
+        "description": ""
+      },
+      {
+        "name": "bridges",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "How many companies were founded by the founder of Facebook?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: How many companies were founded by the founder of Facebook?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"Facebook\",\n    \"founder of Facebook\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "Facebook",
+        "description": ""
+      },
+      {
+        "name": "founder of Facebook",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Show me hiking trails in the Grand Canyon where there's no danger of flash floods.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Show me hiking trails in the Grand Canyon where there's no danger of flash floods.",
+    "resposta_bruta_llm": "{\"entities\": [\"Grand Canyon\", \"hiking trails\", \"flash floods\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Grand Canyon",
+        "description": ""
+      },
+      {
+        "name": "hiking trails",
+        "description": ""
+      },
+      {
+        "name": "flash floods",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Which book has the most pages?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Which book has the most pages?",
+    "resposta_bruta_llm": "{\n  \"entities\": [\n    \"book\",\n    \"pages\"\n  ]\n}",
+    "entidades_geradas": [
+      {
+        "name": "book",
+        "description": ""
+      },
+      {
+        "name": "pages",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What is the largest state in the United States?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What is the largest state in the United States?",
+    "resposta_bruta_llm": "{\"entities\": [\"United States\"]}",
+    "entidades_geradas": [
+      {
+        "name": "United States",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "Give me the websites of companies with more than 500000 employees.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: Give me the websites of companies with more than 500000 employees.",
+    "resposta_bruta_llm": "{\"entities\": [\"companies\", \"employees\"]}",
+    "entidades_geradas": [
+      {
+        "name": "companies",
+        "description": ""
+      },
+      {
+        "name": "employees",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "pergunta": "What were the names of the three ships by Columbus?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. OUTPUT FORMAT: You MUST return a JSON object with a single key named \"entities\". The value must be a flat list of strings. Do not add descriptions or explanations.\n\nExpected JSON Format:\n{\n  \"entities\": [\n    \"concept 1\",\n    \"concept 2\"\n  ]\n}\n\nQuestion: What were the names of the three ships by Columbus?",
+    "resposta_bruta_llm": "{\"entities\": [\"Columbus\", \"ships\"]}",
+    "entidades_geradas": [
+      {
+        "name": "Columbus",
+        "description": ""
+      },
+      {
+        "name": "ships",
+        "description": ""
+      }
+    ]
+  }
+]

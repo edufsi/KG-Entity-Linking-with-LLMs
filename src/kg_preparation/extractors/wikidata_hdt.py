@@ -86,46 +86,69 @@ def construct_dataset(source, output_prefix, max_chars=1000):
             if uri_curta in dict_relacoes:
                 dict_relacoes[uri_curta]["description"] = desc_limpa
 
-    # 3. Auditoria e Enriquecimento Sintético (Blindagem para o FAISS)
-    print("🧹 [Wikidata Extractor] Realizando auditoria e injetando descrições sintéticas fallback...")
-    entidades_finais = {}
-    stats_entidades_enriquecidas = 0
-    
-    for uri, dados in dict_entidades.items():
-        label = dados.get("name", "").strip()
-        descricao = dados.get("description", "").strip()
-        
-        # Fallback de contexto: Se a entidade não tiver descrição, o FAISS e a LLM ficam cegos
-        if not descricao or len(descricao) <= 3 or descricao.lower() == label.lower():
-            descricao = f"[Wikidata Entity] Concept or instance representing {label}."
-            stats_entidades_enriquecidas += 1
-            
-        entidades_finais[uri] = { "name": label, "description": descricao }
-
-    relacoes_finais = {}
-    stats_relacoes_enriquecidas = 0
-    
-    for uri, dados in dict_relacoes.items():
-        label = dados.get("name", "").strip()
-        descricao = dados.get("description", "").strip()
-        
-        # Relações precisam de descrições estruturais
-        if not descricao or len(descricao) <= 3:
-            descricao = f"[Wikidata Property] Structural relation mapping to {label}."
-            stats_relacoes_enriquecidas += 1
-            
-        relacoes_finais[uri] = { "name": label, "description": descricao }
-
-    # 4. Salvar os JSONs
+# 3 & 4. Auditoria, Enriquecimento e Salvamento DIRETO NO DISCO (Streaming OOM-Safe)
     caminho_entidades = f"{output_prefix}_entities.json"
     caminho_relacoes = f"{output_prefix}_relations.json"
     
-    print(f"💾 [Wikidata Extractor] Salvando {len(entidades_finais)} Entidades ({stats_entidades_enriquecidas} com fallback sintético) em {caminho_entidades}...")
+    print(f"🧹 e 💾 [Wikidata Extractor] Auditando e salvando Entidades (Iteração Destrutiva para poupar RAM)...")
+    stats_entidades_enriquecidas = 0
+    total_entidades = len(dict_entidades)
+    
+    # Abre o arquivo e escreve manualmente a estrutura do JSON
     with open(caminho_entidades, 'w', encoding='utf-8') as f:
-        json.dump(entidades_finais, f, ensure_ascii=False, indent=2)
+        f.write("{\n")
+        is_first = True
         
-    print(f"💾 [Wikidata Extractor] Salvando {len(relacoes_finais)} Relações ({stats_relacoes_enriquecidas} com fallback sintético) em {caminho_relacoes}...")
+        # .popitem() pega um item e o remove do dicionário original, liberando RAM a cada loop!
+        while dict_entidades:
+            uri, dados = dict_entidades.popitem()
+            label = dados.get("name", "").strip()
+            descricao = dados.get("description", "").strip()
+            
+            # Fallback de contexto
+            if not descricao or len(descricao) <= 3 or descricao.lower() == label.lower():
+                descricao = f"[Wikidata Entity] Concept or instance representing {label}."
+                stats_entidades_enriquecidas += 1
+                
+            # Formata apenas este item e escreve no disco
+            json_str = json.dumps({"name": label, "description": descricao}, ensure_ascii=False)
+            
+            if not is_first:
+                f.write(",\n")
+            is_first = False
+            
+            f.write(f'  "{uri}": {json_str}')
+            
+        f.write("\n}")
+        
+    print(f"✅ Entidades salvas: {total_entidades} ({stats_entidades_enriquecidas} com fallback). Dicionário de entidades limpo da RAM!")
+
+    print(f"🧹 e 💾 [Wikidata Extractor] Auditando e salvando Relações...")
+    stats_relacoes_enriquecidas = 0
+    total_relacoes = len(dict_relacoes)
+    
     with open(caminho_relacoes, 'w', encoding='utf-8') as f:
-        json.dump(relacoes_finais, f, ensure_ascii=False, indent=2)
+        f.write("{\n")
+        is_first = True
         
+        while dict_relacoes:
+            uri, dados = dict_relacoes.popitem()
+            label = dados.get("name", "").strip()
+            descricao = dados.get("description", "").strip()
+            
+            if not descricao or len(descricao) <= 3:
+                descricao = f"[Wikidata Property] Structural relation mapping to {label}."
+                stats_relacoes_enriquecidas += 1
+                
+            json_str = json.dumps({"name": label, "description": descricao}, ensure_ascii=False)
+            
+            if not is_first:
+                f.write(",\n")
+            is_first = False
+            
+            f.write(f'  "{uri}": {json_str}')
+            
+        f.write("\n}")
+
+    print(f"✅ Relações salvas: {total_relacoes} ({stats_relacoes_enriquecidas} com fallback).")
     print("🚀 [Wikidata Extractor] Pipeline concluído com sucesso!")

@@ -1,0 +1,188 @@
+================================================================================
+📈 VELOCIDADE DE RECUPERACAO (Recall@K) BASEADA NO EXACT MATCH
+================================================================================
+
+🚀 ESTRATÉGIA: 01_Base_BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 01_Base_BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 01_Base_FC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 01_Base_FN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FC-BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FC-FN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FN-BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FN-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FC-BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FC-FN-BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FC-FN-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FN-BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+🚀 ESTRATÉGIA: 04_Hibrido_FC-FN-BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 0 URIs)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 0 URIs)
+
+
+================================================================================
+MENCOES DA LLM E RECUPERACAO POR DIFICULDADE
+================================================================================
+
+01_Base_BC_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+01_Base_BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+01_Base_FC_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+01_Base_FN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+02_Hibrido_BC-BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+02_Hibrido_FC-BC_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+02_Hibrido_FC-BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+02_Hibrido_FC-FN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+02_Hibrido_FN-BC_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+02_Hibrido_FN-BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+03_Hibrido_FC-BC-BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+03_Hibrido_FC-FN-BC_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+03_Hibrido_FC-FN-BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+03_Hibrido_FN-BC-BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+
+04_Hibrido_FC-FN-BC-BN_K50: 15144 mencoes em 5979 perguntas (media 2.53)
+   FACIL: N/A (0/0)
+   DIFICIL: N/A (0/0)
+   Sem label para classificar: 8534
+

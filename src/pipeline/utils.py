@@ -45,11 +45,8 @@ def carregar_cache_extracoes(caminho_cache):
 def carregar_recursos_padrao(config_pipeline):
     modelo = config_pipeline.get("modelo_encoder", BGE_MODEL_NAME)
     
-    # 🌟 MUDANÇA AQUI: Tenta pegar o caminho customizado (Wikidata), se não existir, usa o DEFAULT (DBpedia)
+    # Caminhos customizados (Wikidata) ou Padrão (DBpedia)
     caminho_faiss = config_pipeline.get("faiss_path", DEFAULT_FAISS_PATH)
-    
-    # O arquivo mapping sempre tem o mesmo nome do dict_path/faiss_path, só troca a extensão
-    # Se recebemos um custom_path, derivamos o mapping dele. Senão, usamos o DEFAULT.
     custom_dict = config_pipeline.get("dict_path")
     if custom_dict:
         caminho_entidades = custom_dict
@@ -72,20 +69,34 @@ def carregar_recursos_padrao(config_pipeline):
             )
 
     from sentence_transformers import SentenceTransformer
+    import faiss  # Necessário importar o faiss aqui para setar o nprobe depois
 
     print(f"Carregando encoder: {modelo}")
     encoder = SentenceTransformer(modelo, device=device) if device else SentenceTransformer(modelo)
 
     print(f"Carregando índice FAISS: {caminho_faiss}")
-    # Support on-disk inverted lists if specified in the pipeline config
     caminho_ivfdata = config_pipeline.get("caminho_faiss_ivfdata") or config_pipeline.get("caminho_ivfdata")
+
+
+    print(caminho_ivfdata)
+    print(caminho_faiss)
     try:
+        # Usa a sua função existente e robusta do retrieval.dense
         from src.retrieval.dense import carregar_indice_faiss
         index_entidades = carregar_indice_faiss(caminho_faiss, caminho_ivfdata)
-    except Exception:
-        import faiss
-        # Fallback para leitura direta (compatibilidade retroativa)
+    except Exception as exc:
+        print(f"Aviso: Erro ao carregar via src.retrieval.dense: {exc}. Usando fallback.")
         index_entidades = faiss.read_index(str(caminho_faiss), faiss.IO_FLAG_MMAP)
+
+    # 🌟 MUDANÇA CRUCIAL: Configurar o nprobe para buscas em IVF
+    # Recomendação: 64 é um bom equilíbrio inicial. Aumente para 128 ou 256 se o recall estiver baixo.
+    nprobe = config_pipeline.get("nprobe", 64)
+    try:
+        faiss.ParameterSpace().set_index_parameter(index_entidades, "nprobe", nprobe)
+        print(f"Parâmetro 'nprobe' do IVF configurado para: {nprobe}")
+    except Exception:
+        # Se for um índice Flat (como DBpedia talvez seja), ignorar silenciosamente
+        pass
 
     return {
         "encoder": encoder,
@@ -95,10 +106,20 @@ def carregar_recursos_padrao(config_pipeline):
         "cache_extracoes": carregar_cache_extracoes(config_pipeline.get("usar_cache_de")),
     }
 
-def chamar_llm(prompt, modelo, url=OLLAMA_URL, timeout=120):
+def chamar_llm(prompt, modelo, url=OLLAMA_URL, timeout=120, exigir_json=True):
     import requests
 
-    payload = {"model": modelo, "prompt": prompt, "stream": False, "temperature": 0.0}
+    payload = {
+        "model": modelo, 
+        "prompt": prompt, 
+        "stream": False, 
+        "temperature": 0.0
+    }
+    
+    # 🌟 A MÁGICA: Força o Ollama a travar o modelo no modo JSON puro
+    if exigir_json:
+        payload["format"] = "json"
+        
     try:
         response = requests.post(url, json=payload, timeout=timeout)
         response.raise_for_status()

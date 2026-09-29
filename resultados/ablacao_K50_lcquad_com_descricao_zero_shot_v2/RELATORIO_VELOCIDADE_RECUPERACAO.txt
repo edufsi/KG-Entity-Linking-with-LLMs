@@ -1,0 +1,398 @@
+================================================================================
+📈 VELOCIDADE DE RECUPERACAO (Recall@K) BASEADA NO EXACT MATCH
+================================================================================
+
+🚀 ESTRATÉGIA: 01_Base_BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  48.2%  (495/1027)
+   -> Recall @  2 :  58.8%  (604/1027)
+   -> Recall @  3 :  63.9%  (656/1027)
+   -> Recall @  5 :  67.9%  (697/1027)
+   -> Recall @ 10 :  72.8%  (748/1027)
+   -> Recall @ 20 :  78.1%  (802/1027)
+   -> Recall @ 50 :  82.1%  (843/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  30.4%  (205/674)
+   -> Recall @  2 :  34.4%  (232/674)
+   -> Recall @  3 :  38.3%  (258/674)
+   -> Recall @  5 :  41.4%  (279/674)
+   -> Recall @ 10 :  44.7%  (301/674)
+   -> Recall @ 20 :  47.9%  (323/674)
+   -> Recall @ 50 :  52.2%  (352/674)
+
+
+🚀 ESTRATÉGIA: 01_Base_BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  76.4%  (785/1027)
+   -> Recall @  2 :  84.3%  (866/1027)
+   -> Recall @  3 :  87.6%  (900/1027)
+   -> Recall @  5 :  90.4%  (928/1027)
+   -> Recall @ 10 :  93.8%  (963/1027)
+   -> Recall @ 20 :  95.8%  (984/1027)
+   -> Recall @ 50 :  97.6%  (1002/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  39.3%  (265/674)
+   -> Recall @  2 :  43.9%  (296/674)
+   -> Recall @  3 :  46.6%  (314/674)
+   -> Recall @  5 :  53.6%  (361/674)
+   -> Recall @ 10 :  60.1%  (405/674)
+   -> Recall @ 20 :  62.5%  (421/674)
+   -> Recall @ 50 :  69.3%  (467/674)
+
+
+🚀 ESTRATÉGIA: 01_Base_FC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  77.4%  (795/1027)
+   -> Recall @  3 :  83.9%  (862/1027)
+   -> Recall @  5 :  88.1%  (905/1027)
+   -> Recall @ 10 :  91.8%  (943/1027)
+   -> Recall @ 20 :  94.0%  (965/1027)
+   -> Recall @ 50 :  96.0%  (986/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  44.7%  (301/674)
+   -> Recall @  3 :  50.4%  (340/674)
+   -> Recall @  5 :  54.9%  (370/674)
+   -> Recall @ 10 :  61.1%  (412/674)
+   -> Recall @ 20 :  65.3%  (440/674)
+   -> Recall @ 50 :  71.2%  (480/674)
+
+
+🚀 ESTRATÉGIA: 01_Base_FN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  82.7%  (849/1027)
+   -> Recall @  2 :  91.7%  (942/1027)
+   -> Recall @  3 :  94.8%  (974/1027)
+   -> Recall @  5 :  97.2%  (998/1027)
+   -> Recall @ 10 :  98.6%  (1013/1027)
+   -> Recall @ 20 :  99.5%  (1022/1027)
+   -> Recall @ 50 :  99.9%  (1026/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  42.4%  (286/674)
+   -> Recall @  2 :  51.3%  (346/674)
+   -> Recall @  3 :  57.9%  (390/674)
+   -> Recall @  5 :  62.3%  (420/674)
+   -> Recall @ 10 :  67.5%  (455/674)
+   -> Recall @ 20 :  72.3%  (487/674)
+   -> Recall @ 50 :  76.7%  (517/674)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  48.2%  (495/1027)
+   -> Recall @  2 :  80.6%  (828/1027)
+   -> Recall @  3 :  83.0%  (852/1027)
+   -> Recall @  5 :  88.1%  (905/1027)
+   -> Recall @ 10 :  92.4%  (949/1027)
+   -> Recall @ 20 :  95.3%  (979/1027)
+   -> Recall @ 50 :  97.4%  (1000/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  30.4%  (205/674)
+   -> Recall @  2 :  46.7%  (315/674)
+   -> Recall @  3 :  48.7%  (328/674)
+   -> Recall @  5 :  52.7%  (355/674)
+   -> Recall @ 10 :  60.1%  (405/674)
+   -> Recall @ 20 :  65.7%  (443/674)
+   -> Recall @ 50 :  69.4%  (468/674)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FC-BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  73.1%  (751/1027)
+   -> Recall @  3 :  80.1%  (823/1027)
+   -> Recall @  5 :  87.0%  (893/1027)
+   -> Recall @ 10 :  91.1%  (936/1027)
+   -> Recall @ 20 :  94.5%  (971/1027)
+   -> Recall @ 50 :  96.8%  (994/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  43.2%  (291/674)
+   -> Recall @  3 :  49.7%  (335/674)
+   -> Recall @  5 :  55.2%  (372/674)
+   -> Recall @ 10 :  60.7%  (409/674)
+   -> Recall @ 20 :  65.1%  (439/674)
+   -> Recall @ 50 :  70.3%  (474/674)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  85.7%  (880/1027)
+   -> Recall @  3 :  90.4%  (928/1027)
+   -> Recall @  5 :  95.0%  (976/1027)
+   -> Recall @ 10 :  97.6%  (1002/1027)
+   -> Recall @ 20 :  99.0%  (1017/1027)
+   -> Recall @ 50 :  99.5%  (1022/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  52.2%  (352/674)
+   -> Recall @  3 :  58.0%  (391/674)
+   -> Recall @  5 :  63.1%  (425/674)
+   -> Recall @ 10 :  69.9%  (471/674)
+   -> Recall @ 20 :  74.9%  (505/674)
+   -> Recall @ 50 :  78.9%  (532/674)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FC-FN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  89.7%  (921/1027)
+   -> Recall @  3 :  94.5%  (971/1027)
+   -> Recall @  5 :  98.3%  (1010/1027)
+   -> Recall @ 10 :  99.2%  (1019/1027)
+   -> Recall @ 20 :  99.7%  (1024/1027)
+   -> Recall @ 50 : 100.0%  (1027/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  52.2%  (352/674)
+   -> Recall @  3 :  58.2%  (392/674)
+   -> Recall @  5 :  66.9%  (451/674)
+   -> Recall @ 10 :  72.6%  (489/674)
+   -> Recall @ 20 :  76.6%  (516/674)
+   -> Recall @ 50 :  81.8%  (551/674)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FN-BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  82.7%  (849/1027)
+   -> Recall @  2 :  86.4%  (887/1027)
+   -> Recall @  3 :  93.9%  (964/1027)
+   -> Recall @  5 :  96.4%  (990/1027)
+   -> Recall @ 10 :  97.9%  (1005/1027)
+   -> Recall @ 20 :  98.8%  (1015/1027)
+   -> Recall @ 50 :  99.6%  (1023/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  42.4%  (286/674)
+   -> Recall @  2 :  50.9%  (343/674)
+   -> Recall @  3 :  57.1%  (385/674)
+   -> Recall @  5 :  62.8%  (423/674)
+   -> Recall @ 10 :  67.7%  (456/674)
+   -> Recall @ 20 :  71.4%  (481/674)
+   -> Recall @ 50 :  77.6%  (523/674)
+
+
+🚀 ESTRATÉGIA: 02_Hibrido_FN-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  82.7%  (849/1027)
+   -> Recall @  2 :  87.5%  (899/1027)
+   -> Recall @  3 :  93.1%  (956/1027)
+   -> Recall @  5 :  96.0%  (986/1027)
+   -> Recall @ 10 :  98.0%  (1006/1027)
+   -> Recall @ 20 :  99.7%  (1024/1027)
+   -> Recall @ 50 :  99.9%  (1026/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  42.4%  (286/674)
+   -> Recall @  2 :  52.5%  (354/674)
+   -> Recall @  3 :  56.4%  (380/674)
+   -> Recall @  5 :  61.3%  (413/674)
+   -> Recall @ 10 :  69.7%  (470/674)
+   -> Recall @ 20 :  75.2%  (507/674)
+   -> Recall @ 50 :  81.9%  (552/674)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FC-BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  73.3%  (753/1027)
+   -> Recall @  3 :  87.4%  (898/1027)
+   -> Recall @  5 :  91.6%  (941/1027)
+   -> Recall @ 10 :  96.8%  (994/1027)
+   -> Recall @ 20 :  98.2%  (1009/1027)
+   -> Recall @ 50 :  99.4%  (1021/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  44.4%  (299/674)
+   -> Recall @  3 :  54.3%  (366/674)
+   -> Recall @  5 :  60.4%  (407/674)
+   -> Recall @ 10 :  66.9%  (451/674)
+   -> Recall @ 20 :  72.3%  (487/674)
+   -> Recall @ 50 :  77.7%  (524/674)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FC-FN-BC_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  88.4%  (908/1027)
+   -> Recall @  3 :  90.9%  (934/1027)
+   -> Recall @  5 :  97.1%  (997/1027)
+   -> Recall @ 10 :  98.9%  (1016/1027)
+   -> Recall @ 20 :  99.6%  (1023/1027)
+   -> Recall @ 50 : 100.0%  (1027/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  51.9%  (350/674)
+   -> Recall @  3 :  55.0%  (371/674)
+   -> Recall @  5 :  63.4%  (427/674)
+   -> Recall @ 10 :  70.0%  (472/674)
+   -> Recall @ 20 :  75.4%  (508/674)
+   -> Recall @ 50 :  80.9%  (545/674)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FC-FN-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  88.9%  (913/1027)
+   -> Recall @  3 :  92.9%  (954/1027)
+   -> Recall @  5 :  97.1%  (997/1027)
+   -> Recall @ 10 :  99.0%  (1017/1027)
+   -> Recall @ 20 :  99.8%  (1025/1027)
+   -> Recall @ 50 : 100.0%  (1027/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  52.7%  (355/674)
+   -> Recall @  3 :  59.5%  (401/674)
+   -> Recall @  5 :  65.6%  (442/674)
+   -> Recall @ 10 :  71.4%  (481/674)
+   -> Recall @ 20 :  77.3%  (521/674)
+   -> Recall @ 50 :  82.6%  (557/674)
+
+
+🚀 ESTRATÉGIA: 03_Hibrido_FN-BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  82.7%  (849/1027)
+   -> Recall @  2 :  86.1%  (884/1027)
+   -> Recall @  3 :  89.6%  (920/1027)
+   -> Recall @  5 :  94.9%  (975/1027)
+   -> Recall @ 10 :  97.5%  (1001/1027)
+   -> Recall @ 20 :  99.0%  (1017/1027)
+   -> Recall @ 50 : 100.0%  (1027/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  42.4%  (286/674)
+   -> Recall @  2 :  51.2%  (345/674)
+   -> Recall @  3 :  57.6%  (388/674)
+   -> Recall @  5 :  62.3%  (420/674)
+   -> Recall @ 10 :  67.1%  (452/674)
+   -> Recall @ 20 :  74.5%  (502/674)
+   -> Recall @ 50 :  80.0%  (539/674)
+
+
+🚀 ESTRATÉGIA: 04_Hibrido_FC-FN-BC-BN_K50
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1027 URIs)
+   -> Recall @  1 :  65.4%  (672/1027)
+   -> Recall @  2 :  88.1%  (905/1027)
+   -> Recall @  3 :  90.4%  (928/1027)
+   -> Recall @  5 :  95.9%  (985/1027)
+   -> Recall @ 10 :  98.5%  (1012/1027)
+   -> Recall @ 20 :  99.3%  (1020/1027)
+   -> Recall @ 50 : 100.0%  (1027/1027)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 674 URIs | Similaridade Levenshtein média: 0.60)
+   -> Recall @  1 :  34.0%  (229/674)
+   -> Recall @  2 :  51.9%  (350/674)
+   -> Recall @  3 :  55.8%  (376/674)
+   -> Recall @  5 :  63.8%  (430/674)
+   -> Recall @ 10 :  70.0%  (472/674)
+   -> Recall @ 20 :  75.7%  (510/674)
+   -> Recall @ 50 :  81.6%  (550/674)
+
+
+================================================================================
+MENCOES DA LLM E RECUPERACAO POR DIFICULDADE
+================================================================================
+
+01_Base_BC_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 75.9% (1059/1395)
+   DIFICIL: 44.4% (136/306)
+   Sem label para classificar: 0
+
+01_Base_BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 92.5% (1291/1395)
+   DIFICIL: 58.2% (178/306)
+   Sem label para classificar: 0
+
+01_Base_FC_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 91.3% (1274/1395)
+   DIFICIL: 62.7% (192/306)
+   Sem label para classificar: 0
+
+01_Base_FN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 97.3% (1357/1395)
+   DIFICIL: 60.8% (186/306)
+   Sem label para classificar: 0
+
+02_Hibrido_BC-BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 92.7% (1293/1395)
+   DIFICIL: 57.2% (175/306)
+   Sem label para classificar: 0
+
+02_Hibrido_FC-BC_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 91.8% (1280/1395)
+   DIFICIL: 61.4% (188/306)
+   Sem label para classificar: 0
+
+02_Hibrido_FC-BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 97.1% (1354/1395)
+   DIFICIL: 65.4% (200/306)
+   Sem label para classificar: 0
+
+02_Hibrido_FC-FN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 97.7% (1363/1395)
+   DIFICIL: 70.3% (215/306)
+   Sem label para classificar: 0
+
+02_Hibrido_FN-BC_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 96.9% (1351/1395)
+   DIFICIL: 63.7% (195/306)
+   Sem label para classificar: 0
+
+02_Hibrido_FN-BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 97.6% (1361/1395)
+   DIFICIL: 70.9% (217/306)
+   Sem label para classificar: 0
+
+03_Hibrido_FC-BC-BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 96.6% (1348/1395)
+   DIFICIL: 64.4% (197/306)
+   Sem label para classificar: 0
+
+03_Hibrido_FC-FN-BC_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 97.1% (1355/1395)
+   DIFICIL: 70.9% (217/306)
+   Sem label para classificar: 0
+
+03_Hibrido_FC-FN-BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 97.4% (1359/1395)
+   DIFICIL: 73.5% (225/306)
+   Sem label para classificar: 0
+
+03_Hibrido_FN-BC-BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 96.9% (1352/1395)
+   DIFICIL: 69.9% (214/306)
+   Sem label para classificar: 0
+
+04_Hibrido_FC-FN-BC-BN_K50: 2546 mencoes em 1000 perguntas (media 2.55)
+   FACIL: 97.4% (1358/1395)
+   DIFICIL: 71.6% (219/306)
+   Sem label para classificar: 0
+

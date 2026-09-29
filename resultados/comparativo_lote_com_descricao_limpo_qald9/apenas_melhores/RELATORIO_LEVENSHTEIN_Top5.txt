@@ -1,0 +1,26 @@
+====================================================================================================
+📈 IMPACTO DO CONTEXTO VS. DISTÂNCIA LEXICAL (Top-5)
+Analisando 3 estratégias em 149 perguntas.
+====================================================================================================
+
+🔸 1_EXACT_MATCH (Similaridade >= 0.95)
+   Total de Ocorrências (URIs Alvo): 123
+
+   -> Recall (1_IDX-Completo_QRY-Completa): 72.36% (89/123)
+   -> Recall (4_IDX-Nomes_QRY-Nome): 86.18% (106/123)
+   -> Recall (5_Hibrido_Supremo_1_e_4): 84.55% (104/123)
+--------------------------------------------------------------------------------
+🔸 2_LEVE_VARIACAO (Similaridade 0.70 a 0.94)
+   Total de Ocorrências (URIs Alvo): 51
+
+   -> Recall (1_IDX-Completo_QRY-Completa): 41.18% (21/51)
+   -> Recall (4_IDX-Nomes_QRY-Nome): 31.37% (16/51)
+   -> Recall (5_Hibrido_Supremo_1_e_4): 39.22% (20/51)
+--------------------------------------------------------------------------------
+🔸 3_GRANDE_VARIACAO (Similaridade < 0.70)
+   Total de Ocorrências (URIs Alvo): 230
+
+   -> Recall (1_IDX-Completo_QRY-Completa): 7.83% (18/230)
+   -> Recall (4_IDX-Nomes_QRY-Nome): 6.96% (16/230)
+   -> Recall (5_Hibrido_Supremo_1_e_4): 6.96% (16/230)
+--------------------------------------------------------------------------------

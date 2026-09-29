@@ -2,7 +2,7 @@ import os
 import importlib
 
 # 1. Lê a versão da variável de ambiente (usa "2016_04" como padrão se não for definida)
-versao_escolhida = os.environ.get("DBPEDIA_VERSION", "2016_04")
+versao_escolhida = os.environ.get("DBPEDIA_VERSION", "2016_10_limpo")
 
 # 2. Monta o nome do arquivo que será importado (sem o .py)
 nome_do_modulo = f"config_{versao_escolhida}"

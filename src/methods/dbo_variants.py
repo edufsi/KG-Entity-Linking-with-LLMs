@@ -1,4 +1,5 @@
 import json
+import re
 
 from src.pipeline import utils
 
@@ -9,9 +10,9 @@ You are an expert in Named Entity Recognition and Knowledge Graph Concept Extrac
 Your job is to extract the key nodes from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.
 
 CRITICAL RULES:
-1. EXTRACTION: Extract explicitly mentioned Proper Nouns AND key Ontology Types (e.g., \"movies\", \"monarchs\", \"country\"). Ignore irrelevant common nouns.
+1. EXTRACTION: Extract explicitly mentioned Proper Nouns AND key Ontology Types (e.g., "movies", "monarchs", "country"). Ignore irrelevant common nouns.
 2. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.
-3. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.
+3. OUTPUT FORMAT: Format the output EXACTLY as a JSON object containing an "entities" array. Each item must have a "name" and "description".
 
 Example:
 Question: When was the first Apple computer released by Steve Jobs?
@@ -36,13 +37,32 @@ Output:
 Question: {pergunta}"""
 
 
-
 PROMPT_EXTRACAO_COM_DESCRICAO = """You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.
 Extract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.
 
 CRITICAL RULES:
 1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.
-2. Format the output EXACTLY as a JSON object with "name" and "description" for each entity.
+2. OUTPUT FORMAT: You MUST return a JSON object with a single key named "entities". The value must be a list of dictionaries, where each dictionary has exactly two keys: "name" and "description".
+
+Expected JSON Format:
+{{
+  "entities": [
+    {{
+      "name": "extracted concept 1",
+      "description": "brief Wikipedia-style description"
+    }}
+  ]
+}}
+
+Question: {pergunta}"""
+
+
+PROMPT_EXTRACAO_COM_DESCRICAO1 = """You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.
+Extract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.
+
+CRITICAL RULES:
+1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.
+2. OUTPUT FORMAT: Format the output EXACTLY as a JSON object with a single key "entities" containing the list of extracted items with "name" and "description".
 
 Example:
 Question: When was the first Apple computer released by Steve Jobs?
@@ -72,7 +92,25 @@ Extract all key entities, classes, and concepts from the question.
 
 CRITICAL RULES:
 1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.
-3. OUTPUT: Return ONLY a flat JSON list of strings. No descriptions. No explanations.
+2. OUTPUT FORMAT: You MUST return a JSON object with a single key named "entities". The value must be a flat list of strings. Do not add descriptions or explanations.
+
+Expected JSON Format:
+{{
+  "entities": [
+    "concept 1",
+    "concept 2"
+  ]
+}}
+
+Question: {pergunta}"""
+
+
+PROMPT_EXTRACAO_SEM_DESCRICAO1 = """You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.
+Extract all key entities, classes, and concepts from the question.
+
+CRITICAL RULES:
+1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.
+2. OUTPUT FORMAT: Return ONLY a JSON object containing an "entities" array with a flat list of strings. No descriptions. No explanations.
 
 Example:
 Question: When was the first Apple computer released by Steve Jobs?
@@ -86,7 +124,6 @@ Output:
 }}
 
 Question: {pergunta}"""
-
 
 PROMPT_FILTRAGEM_ANCORADA_COM_DESCRICAO = """You are an expert in Knowledge Graph Disambiguation.
 Given a question, the specific concepts extracted from it (with their contextual descriptions), and a dictionary of candidate URIs, select ONLY the URIs that correctly represent the extracted concepts.
@@ -180,25 +217,42 @@ def extrair_entidades(pergunta, config, prompt_template):
 def entidade_nome(entidade):
     if isinstance(entidade, dict):
         return str(entidade.get("name", "")).strip()
-    return str(entidade).strip()
+
+    print(f"[WARN] Unexpected entity format: {entidade}. Expected a dict with 'name' key.")
+    # Se for string, tenta cortar qualquer coisa a partir de "(Desc:"
+    texto = str(entidade).strip()
+    # Pega só a parte antes do (Desc:
+    nome_puro = re.split(r'\s*\(\s*Desc\s*:', texto, flags=re.IGNORECASE)[0]
+    return nome_puro.strip()
 
 
 def entidade_descricao(entidade):
     if isinstance(entidade, dict):
         return str(entidade.get("description", "")).strip()
+    
+    # Se for string, tenta capturar o que está dentro de (Desc: ... )
+    texto = str(entidade).strip()
+    match = re.search(r'\(\s*Desc\s*:\s*(.*?)\s*\)', texto, flags=re.IGNORECASE)
+    if match:
+        return match.group(1).strip()
     return ""
 
 
-def montar_texto_nome(entidade):
+PREFIXO = "Represent this sentence for searching relevant passages: "
+
+def montar_texto_nome(entidade, usar_prefixo=True):
     nome = entidade_nome(entidade)
-    return f"Represent this sentence for searching relevant passages: {nome}" if nome else ""
+    if not nome:
+        return ""
+    return f"{PREFIXO}{nome}" if usar_prefixo else nome
 
-
-def montar_texto_nome_descricao(entidade):
+def montar_texto_nome_descricao(entidade, usar_prefixo=True):
     nome = entidade_nome(entidade)
     descricao = entidade_descricao(entidade)
     texto = f"{nome}. {descricao}".strip()
-    return f"Represent this sentence for searching relevant passages: {texto}" if texto else ""
+    if not texto:
+        return ""
+    return f"{PREFIXO}{texto}" if usar_prefixo else texto
 
 
 def buscar_por_textos(textos, recursos, top_k):

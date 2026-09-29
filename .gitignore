@@ -1,6 +1,7 @@
 __pycache__/
 data/cache/
 data/indexes/
-resultados/
 venv39/
 *.ipynb
+*.jsonl
+metricas_log_*.json

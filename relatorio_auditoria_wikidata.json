@@ -1,0 +1,120 @@
+{
+  "total_perguntas": 6046,
+  "cobertura_total_perguntas": 6024,
+  "uris_avaliadas": 19053,
+  "uris_encontradas_no_indice": 19031,
+  "falha_extracao (existe no HDT)": [
+    {
+      "id": "2850",
+      "uri": "wd:Q47371077",
+      "question": "What is the largest set of numbers that include negative integers?"
+    },
+    {
+      "id": "18864",
+      "uri": "wd:Q47007719",
+      "question": "Is the lower limit of the set of non-negative integers 0?"
+    },
+    {
+      "id": "9081",
+      "uri": "wd:Q55438132",
+      "question": null
+    },
+    {
+      "id": "5812",
+      "uri": "wd:Q18683398",
+      "question": null
+    },
+    {
+      "id": "4315",
+      "uri": "wd:Q13205130",
+      "question": null
+    },
+    {
+      "id": "3178",
+      "uri": "wd:Q30127558",
+      "question": "What state in Germany has the least amount of vehicles per capita?"
+    },
+    {
+      "id": "24311",
+      "uri": "wd:Q55076514",
+      "question": "Which is the mineral species which starts with the letter z?"
+    },
+    {
+      "id": "2734",
+      "uri": "wd:Q21073026",
+      "question": "Which flammable gas has the highest solubility?"
+    },
+    {
+      "id": "20319",
+      "uri": "wd:Q124739",
+      "question": "Who is the {Wikimedia category} for {category of associated people} of {Tijuana}"
+    },
+    {
+      "id": "5052",
+      "uri": "wd:Q18155970",
+      "question": null
+    },
+    {
+      "id": "1319",
+      "uri": "wd:Q2731419",
+      "question": "how much external subpropertyies are needed for a seat?"
+    },
+    {
+      "id": "4815",
+      "uri": "wd:Q1095574",
+      "question": null
+    },
+    {
+      "id": "3299",
+      "uri": "wd:Q42721651",
+      "question": "Name the secular state with lowest exports whose permanent duplicated item is ERROR1?"
+    },
+    {
+      "id": "9052",
+      "uri": "wd:Q4322516",
+      "question": null
+    },
+    {
+      "id": "3611",
+      "uri": "wd:Q28664827",
+      "question": null
+    },
+    {
+      "id": "4697",
+      "uri": "wd:Q987962",
+      "question": null
+    },
+    {
+      "id": "6036",
+      "uri": "wd:Q27929102",
+      "question": null
+    },
+    {
+      "id": "3439",
+      "uri": "wd:Q29949596",
+      "question": "Which military cemetery has the smallest number of graves with \"error1\"?"
+    }
+  ],
+  "falha_base (nao existe no HDT)": [
+    {
+      "id": "29311",
+      "uri": "wdt:P1112",
+      "question": "Which is the Pokédex number for Pikachu?"
+    },
+    {
+      "id": "28612",
+      "uri": "wdt:P4497",
+      "question": "Which is the Microsoft Store artist ID for Madonna?"
+    },
+    {
+      "id": "1989",
+      "uri": "wdt:P1962",
+      "question": "What type of patron was Napoleon?"
+    },
+    {
+      "id": "26497",
+      "uri": "wdt:P1962",
+      "question": "Who is the Thelonious Monk's patron?"
+    }
+  ]
+}

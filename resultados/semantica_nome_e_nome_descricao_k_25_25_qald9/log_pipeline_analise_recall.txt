@@ -1,0 +1,2055 @@
+📝 PERGUNTA: What is the time zone of Salt Lake City?
+🤖 EXTRAÇÃO LLM: ['Salt Lake City' (Desc: A location possessing a time zone.), 'time zone' (Desc: A region or area defined by a particular time.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Salt_Lake_City']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:timeZone']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who killed Caesar?
+🤖 EXTRAÇÃO LLM: ['Caesar' (Desc: A person who was killed.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Assassins_of_Julius_Caesar']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the highest mountain in Germany?
+🤖 EXTRAÇÃO LLM: ['Germany' (Desc: A geographical location containing mountains.), 'mountain' (Desc: A geographical feature located within Germany.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Germany']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Mountain']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:elevation', 'dbo:locatedInArea']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which American presidents were in office during the Vietnam War?
+🤖 EXTRAÇÃO LLM: ['American presidents' (Desc: Individuals who held the office of president in America.), 'Vietnam War' (Desc: A conflict or war.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Vietnam_War']
+  ❌ ERROU  : ['dbc:Presidents_of_the_United_States']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:commander']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Butch Otter is the governor of which U.S. state?
+🤖 EXTRAÇÃO LLM: ['Butch Otter' (Desc: A person who holds the position of governor.), 'governor' (Desc: A political position within a U.S. state.), 'U.S. state' (Desc: A geographic and political division within the United States.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Butch_Otter']
+  ❌ ERROU  : Nenhum
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:WikicatStatesOfTheUnitedStates']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:governor']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many gold medals did Michael Phelps win at the 2008 Olympics?
+🤖 EXTRAÇÃO LLM: ['Michael Phelps' (Desc: An individual who won gold medals.), 'gold medals' (Desc: A type of award or recognition.), '2008 Olympics' (Desc: An event or competition that occurred in the year 2008.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Michael_Phelps']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:goldMedalist']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which artists were born on the same date as Rachel Stevens?
+🤖 EXTRAÇÃO LLM: ['Rachel Stevens' (Desc: An individual associated with a shared birthdate with other artists.), 'artist' (Desc: A person who shares a birthdate with Rachel Stevens.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Rachel_Stevens']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Artist']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the profession of Frank Herbert?
+🤖 EXTRAÇÃO LLM: ['Frank Herbert' (Desc: A person who has a profession.), 'profession' (Desc: A type of occupation or calling of a person.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Frank_Herbert']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:occupation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Are Taiko some kind of Japanese musical instrument?
+🤖 EXTRAÇÃO LLM: ['Taiko' (Desc: A type of something that is associated with music.), 'Japanese' (Desc: An adjective describing the origin or association of something.), 'musical instrument' (Desc: A type of object or device used for creating music.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Taiko']
+  ❌ ERROU  : Nenhum
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:WikicatJapaneseMusicalInstruments']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many seats does the home stadium of FC Porto have?
+🤖 EXTRAÇÃO LLM: ['FC Porto' (Desc: An entity associated with a home stadium.), 'home stadium' (Desc: A location associated with FC Porto.), 'seats' (Desc: A quantifiable aspect of a home stadium.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:FC_Porto']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:ground', 'dbp:capacity', 'dbo:capacity']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which frequent flyer program has the most airlines?
+🤖 EXTRAÇÃO LLM: ['frequent flyer program' (Desc: A program associated with airlines.), 'airline' (Desc: An entity associated with frequent flyer programs.)]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Airline']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:frequentFlyer']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which European countries have a constitutional monarchy?
+🤖 EXTRAÇÃO LLM: ['European countries' (Desc: A group of countries located in Europe.), 'constitutional monarchy' (Desc: A form of government.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Constitutional_monarchy']
+  ❌ ERROU  : ['dbc:Countries_in_Europe']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:governmentType']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which countries have places with more than two caves?
+🤖 EXTRAÇÃO LLM: ['countries' (Desc: Geopolitical entities containing places.), 'places' (Desc: Locations within countries.), 'caves' (Desc: Geological formations located in places.)]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 50.0%
+  ✅ ACERTOU: ['dbo:Cave']
+  ❌ ERROU  : ['dbo:Country']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:location']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which airports are located in California, USA?
+🤖 EXTRAÇÃO LLM: ['airports' (Desc: Locations or facilities where aircraft take off and land.), 'California' (Desc: A place or region where airports are located.), 'USA' (Desc: A location or region where airports are located.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:California']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Airport']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:location', 'dbo:city', 'dbo:isPartOf', 'dbo:operator']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What are the nicknames of San Francisco?
+🤖 EXTRAÇÃO LLM: ['San Francisco' (Desc: A place that has nicknames.), 'nickname' (Desc: A descriptive name or designation associated with a place.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:San_Francisco']
+  ❌ ERROU  : Nenhum
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is Angela Merkel’s birth name?
+🤖 EXTRAÇÃO LLM: ['Angela Merkel' (Desc: A person who has a birth name.), 'birth name' (Desc: A name given to a person at birth.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Angela_Merkel']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:birthName']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the mayor of Berlin?
+🤖 EXTRAÇÃO LLM: ['mayor' (Desc: A role or title held by a person in charge of Berlin.), 'Berlin' (Desc: A place that has a mayor.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Berlin']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:leader']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which countries in the European Union adopted the Euro?
+🤖 EXTRAÇÃO LLM: ['European Union' (Desc: A group of countries.), 'Euro' (Desc: A currency adopted by some countries.), 'countries' (Desc: Geographic locations or political entities.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Euro']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Country']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:currencyCode', 'dbo:currency']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which software has been published by Mean Hamster Software?
+🤖 EXTRAÇÃO LLM: ['Mean Hamster Software' (Desc: A software publisher.), 'software' (Desc: A type of product published by Mean Hamster Software.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Mean_Hamster_Software']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Software']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:publisher', 'dbo:publisher']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which country was Bill Gates born in?
+🤖 EXTRAÇÃO LLM: ['Bill Gates' (Desc: A person who was born in a country.), 'country' (Desc: A geographical location or political entity.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Bill_Gates']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:isPartOf', 'dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many grand-children did Jacques Cousteau have?
+🤖 EXTRAÇÃO LLM: ['Jacques Cousteau' (Desc: A person who had grand-children.), 'grand-children' (Desc: Descendants of a person, specifically in the grandchild generation.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Jacques_Cousteau']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:child']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all professional skateboarders from Sweden.
+🤖 EXTRAÇÃO LLM: ['skateboarders' (Desc: Individuals who participate in skateboarding, a professional activity.), 'Sweden' (Desc: A geographical location associated with skateboarders.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Sweden']
+  ❌ ERROU  : ['dbr:Skateboarder']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:country', 'dbo:occupation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which monarchs of the United Kingdom were married to a German?
+🤖 EXTRAÇÃO LLM: ['United Kingdom' (Desc: A political entity or realm with monarchs.), 'monarchs' (Desc: Individuals who hold a royal title within the United Kingdom.), 'German' (Desc: A person or group of people associated with marriages to monarchs of the United Kingdom.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbr:Germany']
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:WikicatMonarchsOfTheUnitedKingdom']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all Argentine films.
+🤖 EXTRAÇÃO LLM: ['Argentine' (Desc: A descriptor likely referring to a geographic location or nationality, associated with films.), 'films' (Desc: A form of creative work or media.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Argentina']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Film']
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:ArgentineFilms']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:country', 'dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How did Michael Jackson die?
+🤖 EXTRAÇÃO LLM: ['Michael Jackson' (Desc: A person whose death is being inquired about.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Michael_Jackson']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:deathCause']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which U.S. state has been admitted latest?
+🤖 EXTRAÇÃO LLM: ['U.S. state' (Desc: A political division or entity within the United States.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:States_of_the_United_States']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:admittancedate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which classes does the Millepede belong to?
+🤖 EXTRAÇÃO LLM: ['Millepede' (Desc: An entity belonging to one or more classes.), 'classes' (Desc: Categories or groupings that the Millepede is a member of.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbr:Millipede']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:taxon']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me the homepage of Forbes.
+🤖 EXTRAÇÃO LLM: ['Forbes' (Desc: An entity that has a homepage.), 'homepage' (Desc: A specific location or page associated with Forbes.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Forbes']
+  ❌ ERROU  : Nenhum
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the husband of Amanda Palmer?
+🤖 EXTRAÇÃO LLM: ['Amanda Palmer' (Desc: A person who has a husband.), 'husband' (Desc: A male partner in a marital relationship.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Amanda_Palmer']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who painted The Storm on the Sea of Galilee?
+🤖 EXTRAÇÃO LLM: ['The Storm on the Sea of Galilee' (Desc: A work of art, specifically a painting.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:The_Storm_on_the_Sea_of_Galilee']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:author']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the highest place of Karakoram?
+🤖 EXTRAÇÃO LLM: ['Karakoram' (Desc: A place.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Karakoram']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:highest']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When did Finland join the EU?
+🤖 EXTRAÇÃO LLM: ['Finland' (Desc: A country that joined an organization.), 'EU' (Desc: An organization that Finland joined.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Finland']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:accessioneudate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which actors play in Big Bang Theory?
+🤖 EXTRAÇÃO LLM: ['Big Bang Theory' (Desc: A production or work that involves actors.), 'actors' (Desc: Individuals who participate in the Big Bang Theory.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:The_Big_Bang_Theory']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:starring']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which computer scientist won an oscar?
+🤖 EXTRAÇÃO LLM: ['computer scientist' (Desc: A person who studies or works with computers.), 'Oscar' (Desc: An award given to a computer scientist.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Computer_science']
+  ❌ ERROU  : ['dbr:Academy_Award']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:field', 'dbo:award']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who wrote Harry Potter?
+🤖 EXTRAÇÃO LLM: ['Harry Potter' (Desc: A work, likely a book or series, that has an author.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Harry_Potter']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:author']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all writers that won the Nobel Prize in literature.
+🤖 EXTRAÇÃO LLM: ['Nobel Prize' (Desc: An award given in literature.), 'literature' (Desc: A field or category associated with the Nobel Prize.), 'writer' (Desc: A person who has received the Nobel Prize in literature.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Nobel_Prize_in_Literature']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Writer']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:award']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me English actors starring in Lovesick.
+🤖 EXTRAÇÃO LLM: ['English' (Desc: A nationality or origin associated with actors.), 'actors' (Desc: Individuals who perform in a production.), 'Lovesick' (Desc: A production or work that features actors.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Lovesick_(1983_film)']
+  ❌ ERROU  : ['dbr:United_Kingdom']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:country', 'dbo:starring']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the nick name of Baghdad?
+🤖 EXTRAÇÃO LLM: ['Baghdad' (Desc: A place that has a nickname.), 'nickname' (Desc: An informal or alternative name for a place.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Baghdad']
+  ❌ ERROU  : Nenhum
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: In which city was the president of Montenegro born?
+🤖 EXTRAÇÃO LLM: ['Montenegro' (Desc: A place with a president.), 'president' (Desc: A person holding a leadership position in Montenegro.), 'city' (Desc: A location where someone was born.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:President_of_Montenegro']
+  ❌ ERROU  : ['dbr:Capital_city']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:type', 'dbo:birthPlace', 'dbp:title']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which U.S. state has the highest population density?
+🤖 EXTRAÇÃO LLM: ['U.S. state' (Desc: A political subdivision within the United States, characterized by having a population density.), 'population density' (Desc: A measure associated with U.S. states.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbr:United_States']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:densityrank', 'dbo:capital', 'dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the longest river in China?
+🤖 EXTRAÇÃO LLM: ['river' (Desc: A geographical feature, specifically the longest one within a defined region.), 'China' (Desc: A geographical region containing a river.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:China']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:River']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:country', 'dbp:length']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the area code of Berlin?
+🤖 EXTRAÇÃO LLM: ['Berlin' (Desc: A place that has an associated area code.), 'area code' (Desc: A numerical designation associated with a location, in this case, Berlin.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Berlin']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:areaCode']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many scientists graduated from an Ivy League university?
+🤖 EXTRAÇÃO LLM: ['scientist' (Desc: A person who graduated from an Ivy League university.), 'Ivy League university' (Desc: An institution of higher education.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Ivy_League']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 50.0%
+  ✅ ACERTOU: ['dbo:Scientist']
+  ❌ ERROU  : ['dbo:University']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:almaMater', 'dbo:affiliation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which professional surfers were born in Australia?
+🤖 EXTRAÇÃO LLM: ['professional surfers' (Desc: Individuals who participate in surfing as a profession.), 'Australia' (Desc: A location where professional surfers may have been born.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Australia']
+  ❌ ERROU  : ['dbr:Surfer']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:country', 'dbo:occupation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all Dutch parties.
+🤖 EXTRAÇÃO LLM: ['Dutch parties' (Desc: Groups or organizations operating within the Netherlands.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Netherlands']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:PoliticalParty']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many moons does Mars have?
+🤖 EXTRAÇÃO LLM: ['Mars' (Desc: A celestial body that has moons.), 'moons' (Desc: Celestial objects that orbit Mars.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Mars']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:satellites']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is Batman's real name?
+🤖 EXTRAÇÃO LLM: ['Batman' (Desc: A character or entity with a real name.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Batman']
+  ❌ ERROU  : Nenhum
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is Elon Musk famous for?
+🤖 EXTRAÇÃO LLM: ['Elon Musk' (Desc: A person known for being famous.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Elon_Musk']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:knownFor']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the author of WikiLeaks?
+🤖 EXTRAÇÃO LLM: ['WikiLeaks' (Desc: An entity that has an author.), 'author' (Desc: A person associated with WikiLeaks.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:WikiLeaks']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:author']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Sean Parnell was the governor of which U.S. state?
+🤖 EXTRAÇÃO LLM: ['Sean Parnell' (Desc: An individual who held the position of governor.), 'governor' (Desc: A political position held by an individual.), 'U.S. state' (Desc: A geographical and political division within the United States.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Sean_Parnell']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:region']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many years was the Ford Model T manufactured?
+🤖 EXTRAÇÃO LLM: ['Ford' (Desc: A company involved in the manufacturing of a model.), 'Model T' (Desc: A model manufactured by Ford.), 'years' (Desc: A unit of time associated with the manufacturing period of a model.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Ford_Model_T']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:productionEndYear', 'dbo:productionStartYear']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When was Carlo Giuliani shot?
+🤖 EXTRAÇÃO LLM: ['Carlo Giuliani' (Desc: A person who was shot.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Death_of_Carlo_Giuliani']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:deathDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all animals that are extinct.
+🤖 EXTRAÇÃO LLM: ['animals' (Desc: A general category of living organisms.), 'extinct' (Desc: A state or condition related to animals, implying a lack of current existence.)]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Animal']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:conservationStatus']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who was the wife of President Lincoln?
+🤖 EXTRAÇÃO LLM: ['President Lincoln' (Desc: A person holding the position of President.), 'wife' (Desc: A female individual connected to President Lincoln through marriage.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Abraham_Lincoln']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many awards has Bertrand Russell?
+🤖 EXTRAÇÃO LLM: ['Bertrand Russell' (Desc: An individual who has received awards.), 'awards' (Desc: A form of recognition given to an individual.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Bertrand_Russell']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:awards']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Is Pamela Anderson a vegan?
+🤖 EXTRAÇÃO LLM: ['Pamela Anderson' (Desc: A person potentially associated with being a vegan.), 'vegan' (Desc: A dietary practice or lifestyle.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Pamela_Anderson']
+  ❌ ERROU  : Nenhum
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:WikicatAmericanVegans']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which space probes were sent into orbit around the sun?
+🤖 EXTRAÇÃO LLM: ['space probes' (Desc: Objects or devices sent into orbit.), 'orbit' (Desc: A path around the sun.), 'sun' (Desc: A celestial body that objects orbit.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Missions_to_the_Sun']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:ArtificialSatellite)', 'dbo:Satellite,']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which German cities have more than 250000 inhabitants?
+🤖 EXTRAÇÃO LLM: ['German cities' (Desc: Cities located in Germany.), 'Germany' (Desc: A location containing cities.), 'inhabitants' (Desc: People residing in a city.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Germany']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Town', 'dbo:City']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:populationTotal', 'dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the daughter of Robert Kennedy married to?
+🤖 EXTRAÇÃO LLM: ['Robert Kennedy' (Desc: A person who has a daughter.), 'daughter' (Desc: The female offspring of Robert Kennedy.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Robert_F._Kennedy']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:child', 'dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many students does the Free University of Amsterdam have?
+🤖 EXTRAÇÃO LLM: ['Free University of Amsterdam' (Desc: An institution associated with having students.), 'student' (Desc: A person associated with a university.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Vrije_Universiteit_Amsterdam']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:numberOfStudents']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the revenue of IBM?
+🤖 EXTRAÇÃO LLM: ['IBM' (Desc: An entity possessing revenue.), 'revenue' (Desc: A quantifiable measure associated with IBM.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:IBM']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:revenue']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many James Bond movies do exist?
+🤖 EXTRAÇÃO LLM: ['James Bond' (Desc: A subject associated with a quantity of movies.), 'movies' (Desc: A form of media, likely a collection of films.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:James_Bond_films']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who does the voice of Bart Simpson?
+🤖 EXTRAÇÃO LLM: ['Bart Simpson' (Desc: A person or character who has a voice.), 'voice' (Desc: An auditory representation or performance.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Bart_Simpson']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:voiceactor']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who was Tom Hanks married to?
+🤖 EXTRAÇÃO LLM: ['Tom Hanks' (Desc: A person who is married.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Tom_Hanks']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Through which countries does the Yenisei river flow?
+🤖 EXTRAÇÃO LLM: ['Yenisei river' (Desc: A river that flows through countries.), 'countries' (Desc: Locations that the Yenisei river flows through.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Yenisei_River']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all cars that are produced in Germany.
+🤖 EXTRAÇÃO LLM: ['cars' (Desc: A type of vehicle or mode of transportation.), 'Germany' (Desc: A location where cars are produced.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Germany']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Automobile']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:manufacturer', 'dbo:location', 'dbo:assembly', 'dbo:locationCountry', 'dbo:manufacturer', 'dbp:assembly']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When did Michael Jackson die?
+🤖 EXTRAÇÃO LLM: ['Michael Jackson' (Desc: A person who experienced a death event.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Michael_Jackson']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:deathDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the highest volcano in Africa?
+🤖 EXTRAÇÃO LLM: ['volcano' (Desc: A geographical feature in Africa.), 'Africa' (Desc: A continent containing a volcano.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Countries_in_Africa']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Volcano']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:elevation', 'dbo:locatedInArea']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which poet wrote the most books?
+🤖 EXTRAÇÃO LLM: ['poet' (Desc: A person who writes.), 'books' (Desc: A collection of written works.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Poet']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Book']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:author', 'dbo:occupation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all gangsters from the prohibition era.
+🤖 EXTRAÇÃO LLM: ['gangsters' (Desc: Individuals associated with a specific historical era.), 'prohibition era' (Desc: A specific period in history.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Gangster']
+  ❌ ERROU  : ['dbc:Prohibition-era_gangsters']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:occupation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all spacecrafts that flew to Mars.
+🤖 EXTRAÇÃO LLM: ['spacecrafts' (Desc: Vehicles designed to travel in space.), 'Mars' (Desc: A destination for spacecrafts.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Mars_rovers']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:ArtificialSatellite)', 'dbo:Satellite,']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Show me all Czech movies.
+🤖 EXTRAÇÃO LLM: ['Czech' (Desc: An adjective describing a type of movie.), 'movies' (Desc: A form of entertainment or audiovisual work.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Czech_Republic']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Film']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all taikonauts.
+🤖 EXTRAÇÃO LLM: ['taikonauts' (Desc: Individuals associated with a space program.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbr:China', "dbr:People's_Republic_of_China"]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Astronaut']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:nationality']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which countries have more than ten volcanoes?
+🤖 EXTRAÇÃO LLM: ['countries' (Desc: Geopolitical entities or nations.), 'volcanoes' (Desc: Geological formations with a quantity greater than ten.)]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 50.0%
+  ✅ ACERTOU: ['dbo:Volcano']
+  ❌ ERROU  : ['dbo:Country']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:locatedInArea']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all movies with Tom Cruise.
+🤖 EXTRAÇÃO LLM: ['Tom Cruise' (Desc: A person associated with movies.), 'movies' (Desc: A form of entertainment.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Tom_Cruise']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Film']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:starring', 'dbp:starring']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When did Dracula's creator die?
+🤖 EXTRAÇÃO LLM: ['Dracula' (Desc: A character or entity.), 'creator' (Desc: A person who created Dracula.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Count_Dracula']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:deathDate', 'dbo:creator']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who created English Wikipedia?
+🤖 EXTRAÇÃO LLM: ['English Wikipedia' (Desc: A specific version or language edition of Wikipedia.), 'Wikipedia' (Desc: A platform or project that hosts English Wikipedia.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Wikipedia']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:author']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all female German chancellors.
+🤖 EXTRAÇÃO LLM: ['female' (Desc: A designation referring to a gender.), 'German' (Desc: An adjective referring to a nationality or origin.), 'chancellor' (Desc: A title or position held by a person in government.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Chancellor_of_Germany']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:incumbent']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who owns Aldi?
+🤖 EXTRAÇÃO LLM: ['Aldi' (Desc: An entity that can be owned.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Aldi']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:founders']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which books were written by Danielle Steel?
+🤖 EXTRAÇÃO LLM: ['Danielle Steel' (Desc: A person who wrote books.), 'book' (Desc: A written work.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Danielle_Steel']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Book']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:author']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who was influenced by Socrates?
+🤖 EXTRAÇÃO LLM: ['Socrates' (Desc: A person who influenced others.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Socrates']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:influencedBy']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How deep is Lake Chiemsee?
+🤖 EXTRAÇÃO LLM: ['Lake Chiemsee' (Desc: A lake possessing a depth.), 'depth' (Desc: A characteristic or measurement associated with a lake.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Chiemsee']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:maximumDepth']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which companies work in the aerospace industry as well as in medicine?
+🤖 EXTRAÇÃO LLM: ['aerospace industry' (Desc: An industry that employs companies.), 'medicine' (Desc: A field or area of work that companies are involved in.), 'companies' (Desc: Organizations that operate within the aerospace industry and medicine.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Aerospace']
+  ❌ ERROU  : ['dbr:Medical']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Company']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:industry']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which professional surfers were born on the Philippines?
+🤖 EXTRAÇÃO LLM: ['professional surfers' (Desc: Individuals who engage in surfing as a profession.), 'Philippines' (Desc: A place of birth for professional surfers.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:Philippines']
+  ❌ ERROU  : ['dbr:Surfer']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:occupation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who were the parents of Queen Victoria?
+🤖 EXTRAÇÃO LLM: ['Queen Victoria' (Desc: A person who holds the title of Queen.), 'parents' (Desc: Individuals who are responsible for the upbringing of Queen Victoria.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Queen_Victoria']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:parent']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Are there any castles in the United States?
+🤖 EXTRAÇÃO LLM: ['castles' (Desc: Structures, likely of significant size and architectural design, found in locations.), 'United States' (Desc: A location where castles might be found.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Castles_in_the_United_States']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which languages are spoken in Estonia?
+🤖 EXTRAÇÃO LLM: ['Estonia' (Desc: A place where languages are spoken.), 'languages' (Desc: A means of communication spoken in Estonia.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Estonia']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spokenIn']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me a list of all critically endangered birds.
+🤖 EXTRAÇÃO LLM: ['birds' (Desc: A type of animal.), 'critically endangered' (Desc: A state or classification related to birds.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Critically_endangered_animals']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Bird']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:conservationStatus']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which countries are connected by the Rhine?
+🤖 EXTRAÇÃO LLM: ['Rhine' (Desc: A geographical feature, likely a river or border, connecting countries.), 'countries' (Desc: Geopolitical entities that are linked to the Rhine.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Rhine']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:country', 'dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who was the father of Queen Elizabeth II?
+🤖 EXTRAÇÃO LLM: ['Queen Elizabeth II' (Desc: A person who holds the position of Queen.), 'father' (Desc: A male parent.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Elizabeth_II']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:parent']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all chemical elements.
+🤖 EXTRAÇÃO LLM: ['chemical elements' (Desc: A category of substances.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Chemical_elements']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all American presidents of the last 20 years.
+🤖 EXTRAÇÃO LLM: ['American presidents' (Desc: Individuals holding the office of president within the United States.), 'United States' (Desc: A geopolitical entity.), '20 years' (Desc: A duration of time.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Presidents_of_the_United_States']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Person']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:activeYearsEndDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When is the movie Worst Case Scenario going to be in cinemas in the Netherlands?
+🤖 EXTRAÇÃO LLM: ['Worst Case Scenario' (Desc: A movie scheduled for cinema release.), 'Netherlands' (Desc: A geographical location where the movie 'Worst Case Scenario' will be in cinemas.), 'cinemas' (Desc: A venue where movies are shown.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Worst_Case_Scenario_(film)']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:releaseDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Whom did Lance Bass marry?
+🤖 EXTRAÇÃO LLM: ['Lance Bass' (Desc: A person who is married.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Lance_Bass']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which subsidiary of TUI Travel serves both Glasgow and Dublin?
+🤖 EXTRAÇÃO LLM: ['TUI Travel' (Desc: A company with subsidiaries.), 'subsidiary' (Desc: A division or component of TUI Travel.), 'Glasgow' (Desc: A location served by a subsidiary of TUI Travel.), 'Dublin' (Desc: A location served by a subsidiary of TUI Travel.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 66.7%
+  ✅ ACERTOU: ['dbr:TUI_Travel', 'dbr:Dublin_Airport']
+  ❌ ERROU  : ['dbr:Glasgow_International_Airport']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:targetAirport', 'dbo:subsidiary']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What languages are spoken in Pakistan?
+🤖 EXTRAÇÃO LLM: ['Pakistan' (Desc: A place or region where languages are spoken.), 'languages' (Desc: A form of communication used in Pakistan.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Pakistan']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:language']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the daughter of Bill Clinton married to?
+🤖 EXTRAÇÃO LLM: ['Bill Clinton' (Desc: A person who has a daughter.), 'daughter' (Desc: A female offspring of Bill Clinton.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Bill_Clinton']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:child', 'dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who was on the Apollo 11 mission?
+🤖 EXTRAÇÃO LLM: ['Apollo 11' (Desc: A mission involving people.), 'mission' (Desc: An undertaking or journey involving people.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Apollo_11']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:crewMembers']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the wavelength of Indigo?
+🤖 EXTRAÇÃO LLM: ['Indigo' (Desc: A thing possessing a wavelength.), 'wavelength' (Desc: A property or measurement associated with Indigo.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Indigo']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:wavelength']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all B-sides of the Ramones.
+🤖 EXTRAÇÃO LLM: ['B-sides' (Desc: A type of musical release or content.), 'Ramones' (Desc: A group or entity associated with B-sides.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Ramones']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:bSide', 'dbo:musicalArtist']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who was called Scarface?
+🤖 EXTRAÇÃO LLM: ['Scarface' (Desc: A nickname or alias given to a person.)]
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:alias']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which rivers flow into the North Sea?
+🤖 EXTRAÇÃO LLM: ['North Sea' (Desc: A body of water.), 'rivers' (Desc: Bodies of water that flow into the North Sea.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:North_Sea']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:River']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:riverMouth']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Where is Fort Knox located?
+🤖 EXTRAÇÃO LLM: ['Fort Knox' (Desc: A location.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Fort_Knox']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Place']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:location']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which daughters of British earls died at the same place they were born at?
+🤖 EXTRAÇÃO LLM: ['daughters' (Desc: Female offspring.), 'British earls' (Desc: Individuals holding a hereditary title within the British nobility.), 'place' (Desc: A location associated with birth and death.)]
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:WikicatDaughtersOfBritishEarls']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:deathPlace']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many emperors did China have?
+🤖 EXTRAÇÃO LLM: ['China' (Desc: A place or region associated with emperors.), 'emperor' (Desc: A person or role associated with China.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Emperor_of_China']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:title']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What are the names of the Teenage Mutant Ninja Turtles?
+🤖 EXTRAÇÃO LLM: ['Teenage Mutant Ninja Turtles' (Desc: A group of entities, potentially characters or beings, described as 'teenage mutant'.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Teenage_Mutant_Ninja_Turtles']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:members']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Where does Piccadilly start?
+🤖 EXTRAÇÃO LLM: ['Piccadilly' (Desc: A place or location that has a starting point.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Piccadilly']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:routeStart']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the name of the university where Obama's wife studied?
+🤖 EXTRAÇÃO LLM: ['Obama' (Desc: A person having a wife who studied at a university.), 'university' (Desc: An institution where a wife of Obama studied.), 'wife' (Desc: A female relative of Obama who attended a university.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Barack_Obama']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spouse', 'dbo:almaMater']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When did Paraguay proclaim its independence?
+🤖 EXTRAÇÃO LLM: ['Paraguay' (Desc: A nation that proclaimed independence.), 'independence' (Desc: A state or condition of being self-governing.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Paraguay']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:foundingDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How short is the shortest active NBA player?
+🤖 EXTRAÇÃO LLM: ['NBA' (Desc: An organization or league associated with players.), 'player' (Desc: An individual who participates in the NBA.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:National_Basketball_Association']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:BasketballPlayer']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:height', 'dbo:activeYearsEndYear', 'dbo:league']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Where did Abraham Lincoln die?
+🤖 EXTRAÇÃO LLM: ['Abraham Lincoln' (Desc: A person who died somewhere.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Abraham_Lincoln']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:deathPlace']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When was Jack Wolfskin founded?
+🤖 EXTRAÇÃO LLM: ['Jack Wolfskin' (Desc: An entity that was founded at some point in time.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Jack_Wolfskin']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:foundingYear']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: In which city is the headquarter of Air China?
+🤖 EXTRAÇÃO LLM: ['Air China' (Desc: An entity having a headquarter located in a city.), 'headquarter' (Desc: A location associated with Air China.), 'city' (Desc: A place where a headquarter of Air China is located.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Air_China']
+  ❌ ERROU  : Nenhum
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:City108524735']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:headquarter']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the founding year of the brewery that produces Pilsner Urquell?
+🤖 EXTRAÇÃO LLM: ['Pilsner Urquell' (Desc: A product or brand associated with a brewery.), 'brewery' (Desc: An establishment that produces beer.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Pilsner_Urquell']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:foundingYear', 'dbp:brewery']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When did the Boston Tea Party take place?
+🤖 EXTRAÇÃO LLM: ['Boston Tea Party' (Desc: An event or occurrence.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Boston_Tea_Party']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:date']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which animals are critically endangered?
+🤖 EXTRAÇÃO LLM: ['animals' (Desc: A general term referring to living organisms.), 'critically endangered' (Desc: A state or classification of animals.)]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Animal']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:conservationStatus']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which politicians were married to a German?
+🤖 EXTRAÇÃO LLM: ['politicians' (Desc: Individuals who hold or seek political office.), 'German' (Desc: A person of German nationality or origin.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbr:Germany']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Politician']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthPlace', 'dbo:spouse', 'dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How big is the earth's diameter?
+🤖 EXTRAÇÃO LLM: ['earth' (Desc: A celestial body with a diameter.), 'diameter' (Desc: A measurement representing a size or dimension.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Earth']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:meanRadius']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Is the wife of President Obama called Michelle?
+🤖 EXTRAÇÃO LLM: ['President Obama' (Desc: A person holding the position of President.), 'Michelle' (Desc: The wife of President Obama.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Barack_Obama']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spouse']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which U.S. state has the abbreviation MN?
+🤖 EXTRAÇÃO LLM: ['U.S.' (Desc: A geographical or political entity.), 'state' (Desc: A division or entity within the U.S.), 'MN' (Desc: An abbreviation associated with a U.S. state.)]
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:WikicatStatesOfTheUnitedStates']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:postalabbreviation']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When did Muhammad die?
+🤖 EXTRAÇÃO LLM: ['Muhammad' (Desc: A person about whom a question is asked regarding a time of death.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Muhammad']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:deathDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the atmosphere of the Moon composed of?
+🤖 EXTRAÇÃO LLM: ['Moon' (Desc: A celestial body possessing an atmosphere.), 'atmosphere' (Desc: A composition of elements or gases surrounding a celestial body.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Moon']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:atmosphereComposition']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the governor of Texas?
+🤖 EXTRAÇÃO LLM: ['governor' (Desc: A role or title held by a person in Texas.), 'Texas' (Desc: A place or location with a governor.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Texas']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:governor']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which movies did Kurosawa direct?
+🤖 EXTRAÇÃO LLM: ['Kurosawa' (Desc: A person who directed movies.), 'movies' (Desc: A form of artistic or entertainment work directed by Kurosawa.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Akira_Kurosawa']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Film']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:director']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What was the name of the famous battle in 1836 in San Antonio?
+🤖 EXTRAÇÃO LLM: ['battle' (Desc: A conflict or fight.), '1836' (Desc: A specific year.), 'San Antonio' (Desc: A location where a famous battle occurred.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:San_Antonio']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:MilitaryConflict']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:place', 'dbo:date']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me the official websites of actors of the television show Charmed.
+🤖 EXTRAÇÃO LLM: ['Charmed' (Desc: A television show.), 'actors' (Desc: Individuals who participate in a television show.), 'official websites' (Desc: Web resources related to actors of the television show Charmed.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Charmed']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:starring']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many calories does a baguette have?
+🤖 EXTRAÇÃO LLM: ['baguette' (Desc: A food item.), 'calorie' (Desc: A unit of measurement related to food.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Baguette']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:calories']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all libraries established before 1400.
+🤖 EXTRAÇÃO LLM: ['libraries' (Desc: Institutions or collections of books established at a certain time.), '1400' (Desc: A specific year used to define a timeframe.)]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Library']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:established']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me all Frisian islands that belong to the Netherlands.
+🤖 EXTRAÇÃO LLM: ['Frisian islands' (Desc: A group of islands.), 'Netherlands' (Desc: A location or country that contains Frisian islands.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Netherlands']
+  ❌ ERROU  : Nenhum
+
+🟨 CLASSES YAGO - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['yago:WikicatFrisianIslands']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:country']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which museum exhibits The Scream by Munch?
+🤖 EXTRAÇÃO LLM: ['museum' (Desc: A place that exhibits artworks.), 'The Scream' (Desc: An artwork that is exhibited in a museum.), 'Munch' (Desc: A person associated with The Scream.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:The_Scream']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:museum']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When was the De Beers company founded?
+🤖 EXTRAÇÃO LLM: ['De Beers' (Desc: A company.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:De_Beers']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:foundingYear']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who became president after JFK died?
+🤖 EXTRAÇÃO LLM: ['JFK' (Desc: An individual who previously held the position of president.), 'president' (Desc: A position or role held by a person.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:John_F._Kennedy']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:Person']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:presidentEnd', 'dbp:presidentStart']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who are the parents of the wife of Juan Carlos I?
+🤖 EXTRAÇÃO LLM: ['Juan Carlos I' (Desc: An individual who has a wife.), 'wife' (Desc: A female relative or partner of Juan Carlos I.), 'parents' (Desc: The male and female progenitors of someone's wife.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Juan_Carlos_I_of_Spain']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:spouse', 'dbo:parent']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the novelist of the work a song of ice and fire?
+🤖 EXTRAÇÃO LLM: ['novelist' (Desc: A person who writes novels.), 'a song of ice and fire' (Desc: A work associated with a novelist.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:A_Song_of_Ice_and_Fire']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:author']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: In which studio did the Beatles record their first album?
+🤖 EXTRAÇÃO LLM: ['Beatles' (Desc: A group associated with recording an album.), 'album' (Desc: A recording or collection of music.), 'studio' (Desc: A location where the Beatles recorded their first album.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:The_Beatles']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Album']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:studio', 'dbo:releaseDate', 'dbo:artist']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which beer brewing companies are located in North-Rhine Westphalia?
+🤖 EXTRAÇÃO LLM: ['beer brewing companies' (Desc: Organizations involved in the brewing of beer.), 'North-Rhine Westphalia' (Desc: A geographical location where beer brewing companies are located.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Companies_based_in_North_Rhine-Westphalia']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Brewery']
+  ❌ ERROU  : Nenhum
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: When did princess Diana die?
+🤖 EXTRAÇÃO LLM: ['princess Diana' (Desc: An individual who holds the title of princess.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Diana,_Princess_of_Wales']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:deathDate']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who founded Intel?
+🤖 EXTRAÇÃO LLM: ['Intel' (Desc: An organization that was founded by someone.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Intel']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:founders']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who is the youngest player in the Premier League?
+🤖 EXTRAÇÃO LLM: ['Premier League' (Desc: A league or organization of players.), 'player' (Desc: An individual who participates in the Premier League.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Premier_League']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:birthDate', 'dbo:team', 'dbo:league']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which instruments does Cat Stevens play?
+🤖 EXTRAÇÃO LLM: ['Cat Stevens' (Desc: A person who plays instruments.), 'instruments' (Desc: Objects used to create music.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Cat_Stevens']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:instrument']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many rivers and lakes are in South Carolina?
+🤖 EXTRAÇÃO LLM: ['South Carolina' (Desc: A place containing rivers and lakes.), 'rivers' (Desc: A geographical feature present in South Carolina.), 'lakes' (Desc: A geographical feature present in South Carolina.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 50.0%
+  ✅ ACERTOU: ['dbr:South_Carolina']
+  ❌ ERROU  : ['dbc:Rivers_and_streams_of_South_Carolina']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Lake']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:location']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Who was called Rodzilla?
+🤖 EXTRAÇÃO LLM: ['Rodzilla' (Desc: A name or nickname given to someone.)]
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me the capitals of all countries in Africa.
+🤖 EXTRAÇÃO LLM: ['Africa' (Desc: A geographical region containing countries.), 'country' (Desc: A defined political or geographical entity within Africa.), 'capitals' (Desc: Significant cities located within countries.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Countries_in_Africa']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:capital']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which bridges are of the same type as the Manhattan Bridge?
+🤖 EXTRAÇÃO LLM: ['Manhattan Bridge' (Desc: A bridge, potentially representative of a specific type.), 'bridge' (Desc: A structure, likely used for crossing something.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Manhattan_Bridge']
+  ❌ ERROU  : Nenhum
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Bridge']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:type']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: How many companies were founded by the founder of Facebook?
+🤖 EXTRAÇÃO LLM: ['Facebook' (Desc: A company with a founder.), 'founder' (Desc: A person who established or created a company.), 'companies' (Desc: A collection of organizations or businesses.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Facebook']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:foundedBy']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Show me hiking trails in the Grand Canyon where there's no danger of flash floods.
+🤖 EXTRAÇÃO LLM: ['hiking trails' (Desc: Pathways or routes designed for hiking.), 'Grand Canyon' (Desc: A geographical location containing hiking trails.), 'flash floods' (Desc: A type of danger or hazard associated with hiking trails in the Grand Canyon.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 100.0%
+  ✅ ACERTOU: ['dbr:Grand_Canyon', 'dbr:Flash_flood']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbp:hazards', 'dbp:trailheads']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Which book has the most pages?
+🤖 EXTRAÇÃO LLM: ['book' (Desc: A collection of written or printed pages.), 'pages' (Desc: Components that comprise a book; a measure of the book’s size.)]
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Book']
+  ❌ ERROU  : Nenhum
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:numberOfPages']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What is the largest state in the United States?
+🤖 EXTRAÇÃO LLM: ['state' (Desc: A geographical or political division within the United States.), 'United States' (Desc: A country containing states.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:States_of_the_United_States']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:AdministrativeRegion']
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:areaTotal']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: Give me the websites of companies with more than 500000 employees.
+🤖 EXTRAÇÃO LLM: ['companies' (Desc: A group or organization that possesses websites.), 'website' (Desc: A resource associated with companies.)]
+
+🟦 PROPRIEDADES (dbp / dbo Minúscula) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbo:numberOfEmployees']
+
+--------------------------------------------------------------------------------
+
+📝 PERGUNTA: What were the names of the three ships by Columbus?
+🤖 EXTRAÇÃO LLM: ['Columbus' (Desc: A person associated with ships.), 'ship' (Desc: A type of vessel or craft.)]
+
+🟩 RECURSOS (Instâncias dbr/dbc) - Recall: 0.0%
+  ✅ ACERTOU: Nenhum
+  ❌ ERROU  : ['dbc:Christopher_Columbus', 'dbc:Exploration_ships']
+
+🟪 CLASSES (dbo Maiúscula) - Recall: 100.0%
+  ✅ ACERTOU: ['dbo:Ship']
+  ❌ ERROU  : Nenhum
+
+--------------------------------------------------------------------------------
+
+📈 RESUMO GLOBAL (150 perguntas)
+🟩 RECURSOS (dbr/dbc): 78.57% (121/154)
+🟪 CLASSES (dbo): 53.06% (26/49)
+🟨 CLASSES YAGO: 0.00% (0/9)
+🟦 PROPRIEDADES (dbp/dbo): 0.00% (0/192)

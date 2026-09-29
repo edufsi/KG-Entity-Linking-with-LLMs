@@ -1,6 +1,10 @@
+from numpy.strings import index
+
 import faiss
 from typing import Optional
 import numpy as np
+
+_KEEPALIVE_INVLISTS = []
 
 
 def carregar_indice_faiss(caminho_faiss: str, caminho_ivfdata: Optional[str] = None, mmap: bool = True):
@@ -39,6 +43,10 @@ def carregar_indice_faiss(caminho_faiss: str, caminho_ivfdata: Optional[str] = N
         caminho_ivfdata = str(caminho_ivfdata)
         invlists = faiss.OnDiskInvertedLists(index.nlist, index.code_size, caminho_ivfdata)
         index.replace_invlists(invlists)
+        
+        # 🌟 ADICIONA NA LISTA GLOBAL AO INVÉS DE TENTAR INJETAR NO OBJETO
+        _KEEPALIVE_INVLISTS.append(invlists)
+        
     return index
 
 

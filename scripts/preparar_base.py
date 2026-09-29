@@ -29,7 +29,7 @@ def main():
     args = parser.parse_args()
 
     # Importando as duas funções do FAISS e a do BM25
-    from src.kg_preparation.faiss_builder import construir_faiss_em_lotes, construir_faiss_apenas_nomes_em_lotes
+    from src.kg_preparation.faiss_builder_wikidata import construir_faiss_em_lotes, construir_faiss_apenas_nomes_em_lotes
     from src.retrieval.bm25_utils import construir_e_salvar_bm25
 
     # Cria a pasta de destino caso não exista
@@ -49,6 +49,9 @@ def main():
     else:
         print(f"\n⏭️ Arquivos JSON já existem no disco! Pulando extração.")
 
+
+
+
     # 2. ETAPA DE CONSTRUÇÃO DE ÍNDICES
     tipos_indice = ["entities", "relations"]
 
@@ -65,6 +68,8 @@ def main():
 
         caminho_faiss_completo = f"{args.output_prefix}_{tipo}_faiss.faiss" 
         caminho_faiss_nomes = f"{args.output_prefix}_{tipo}_nomes_faiss.faiss"
+
+        print(caminho_faiss_nomes)
         
         caminho_bm25_completo = f"{args.output_prefix}_{tipo}_index.bm25"
         caminho_bm25_nomes = f"{args.output_prefix}_{tipo}_index_nomes.bm25"
@@ -77,8 +82,10 @@ def main():
         # A. CONSTRUÇÃO DOS ÍNDICES VETORIAIS (FAISS)
         # ==============================================================
         
+        arquivo_checkpoint = caminho_faiss_completo + ".checkpoint"
+
         # A1. FAISS Completo (Nome + Descrição)
-        if not os.path.exists(caminho_faiss_completo):
+        if not os.path.exists(caminho_faiss_completo) or os.path.exists(arquivo_checkpoint):
             print(f"🧠 [FAISS COMPLETO - {tipo}] Construindo tensores semânticos (Nome + Descrição)...")
             construir_faiss_em_lotes(
                 caminho_entrada=caminho_json,
@@ -90,8 +97,12 @@ def main():
         else:
             print(f"⏭️ [FAISS COMPLETO - {tipo}] Arquivo já existe: {caminho_faiss_completo}")
 
+
+
+        arquivo_checkpoint = caminho_faiss_nomes + ".checkpoint"
+
         # A2. FAISS Apenas Nomes
-        if not os.path.exists(caminho_faiss_nomes):
+        if not os.path.exists(caminho_faiss_nomes) or os.path.exists(arquivo_checkpoint):
             print(f"🧠 [FAISS NOMES - {tipo}] Construindo tensores semânticos (Apenas Nomes)...")
             construir_faiss_apenas_nomes_em_lotes(
                 caminho_entrada=caminho_json,
@@ -129,6 +140,7 @@ def main():
             print(f"⏭️ [BM25 NOMES - {tipo}] Arquivo já existe: {caminho_bm25_nomes}")
 
     print("\n🎉 Pipeline de preparação concluído com sucesso! Os 4 índices (FAISS x2, BM25 x2) estão prontos.")
+
 
 if __name__ == "__main__":
     main()

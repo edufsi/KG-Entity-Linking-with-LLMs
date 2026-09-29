@@ -1,0 +1,109 @@
+================================================================================
+📈 VELOCIDADE DE RECUPERACAO (Recall@K) BASEADA NO EXACT MATCH
+================================================================================
+
+🚀 ESTRATÉGIA: fusao_1_4
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 103 URIs)
+   -> Recall @  1 :  50.5%  (52/103)
+   -> Recall @  2 :  70.9%  (73/103)
+   -> Recall @  3 :  81.6%  (84/103)
+   -> Recall @  5 :  99.0%  (102/103)
+   -> Recall @ 10 : 100.0%  (103/103)
+   -> Recall @ 20 : 100.0%  (103/103)
+   -> Recall @ 50 : 100.0%  (103/103)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 109 URIs | Similaridade Levenshtein média: 0.61)
+   -> Recall @  1 :  14.7%  (16/109)
+   -> Recall @  2 :  17.4%  (19/109)
+   -> Recall @  3 :  27.5%  (30/109)
+   -> Recall @  5 :  46.8%  (51/109)
+   -> Recall @ 10 :  57.8%  (63/109)
+   -> Recall @ 20 :  65.1%  (71/109)
+   -> Recall @ 50 :  71.6%  (78/109)
+
+
+🚀 ESTRATÉGIA: 1_IDX-Completo_QRY-Completa
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 103 URIs)
+   -> Recall @  1 :  50.5%  (52/103)
+   -> Recall @  2 :  68.9%  (71/103)
+   -> Recall @  3 :  76.7%  (79/103)
+   -> Recall @  5 :  83.5%  (86/103)
+   -> Recall @ 10 :  90.3%  (93/103)
+   -> Recall @ 20 :  96.1%  (99/103)
+   -> Recall @ 50 :  98.1%  (101/103)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 109 URIs | Similaridade Levenshtein média: 0.61)
+   -> Recall @  1 :  14.7%  (16/109)
+   -> Recall @  2 :  26.6%  (29/109)
+   -> Recall @  3 :  33.0%  (36/109)
+   -> Recall @  5 :  38.5%  (42/109)
+   -> Recall @ 10 :  48.6%  (53/109)
+   -> Recall @ 20 :  55.0%  (60/109)
+   -> Recall @ 50 :  70.6%  (77/109)
+
+
+🚀 ESTRATÉGIA: 2_IDX-Completo_QRY-Nome
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 103 URIs)
+   -> Recall @  1 :  22.3%  (23/103)
+   -> Recall @  2 :  56.3%  (58/103)
+   -> Recall @  3 :  69.9%  (72/103)
+   -> Recall @  5 :  82.5%  (85/103)
+   -> Recall @ 10 :  91.3%  (94/103)
+   -> Recall @ 20 :  97.1%  (100/103)
+   -> Recall @ 50 :  98.1%  (101/103)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 109 URIs | Similaridade Levenshtein média: 0.61)
+   -> Recall @  1 :   6.4%  (7/109)
+   -> Recall @  2 :  17.4%  (19/109)
+   -> Recall @  3 :  23.9%  (26/109)
+   -> Recall @  5 :  29.4%  (32/109)
+   -> Recall @ 10 :  35.8%  (39/109)
+   -> Recall @ 20 :  46.8%  (51/109)
+   -> Recall @ 50 :  55.0%  (60/109)
+
+
+🚀 ESTRATÉGIA: 3_IDX-Nomes_QRY-Completa
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 103 URIs)
+   -> Recall @  1 :  29.1%  (30/103)
+   -> Recall @  2 :  55.3%  (57/103)
+   -> Recall @  3 :  68.0%  (70/103)
+   -> Recall @  5 :  78.6%  (81/103)
+   -> Recall @ 10 :  92.2%  (95/103)
+   -> Recall @ 20 :  99.0%  (102/103)
+   -> Recall @ 50 : 100.0%  (103/103)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 109 URIs | Similaridade Levenshtein média: 0.61)
+   -> Recall @  1 :  12.8%  (14/109)
+   -> Recall @  2 :  21.1%  (23/109)
+   -> Recall @  3 :  25.7%  (28/109)
+   -> Recall @  5 :  34.9%  (38/109)
+   -> Recall @ 10 :  40.4%  (44/109)
+   -> Recall @ 20 :  49.5%  (54/109)
+   -> Recall @ 50 :  59.6%  (65/109)
+
+
+🚀 ESTRATÉGIA: 4_IDX-Nomes_QRY-Nome
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 103 URIs)
+   -> Recall @  1 :  43.7%  (45/103)
+   -> Recall @  2 :  97.1%  (100/103)
+   -> Recall @  3 : 100.0%  (103/103)
+   -> Recall @  5 : 100.0%  (103/103)
+   -> Recall @ 10 : 100.0%  (103/103)
+   -> Recall @ 20 : 100.0%  (103/103)
+   -> Recall @ 50 : 100.0%  (103/103)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 109 URIs | Similaridade Levenshtein média: 0.61)
+   -> Recall @  1 :   4.6%  (5/109)
+   -> Recall @  2 :  21.1%  (23/109)
+   -> Recall @  3 :  33.9%  (37/109)
+   -> Recall @  5 :  44.0%  (48/109)
+   -> Recall @ 10 :  49.5%  (54/109)
+   -> Recall @ 20 :  56.9%  (62/109)
+   -> Recall @ 50 :  59.6%  (65/109)
+
+

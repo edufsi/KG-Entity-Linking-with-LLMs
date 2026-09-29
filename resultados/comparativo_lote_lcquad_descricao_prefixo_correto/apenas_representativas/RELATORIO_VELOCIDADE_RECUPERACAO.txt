@@ -1,0 +1,67 @@
+================================================================================
+📈 VELOCIDADE DE RECUPERACAO (Recall@K) BASEADA NO EXACT MATCH
+================================================================================
+
+🚀 ESTRATÉGIA: 1_IDX-Completo_QRY-Completa
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1057 URIs)
+   -> Recall @  1 :  65.4%  (691/1057)
+   -> Recall @  2 :  78.4%  (829/1057)
+   -> Recall @  3 :  84.4%  (892/1057)
+   -> Recall @  5 :  88.9%  (940/1057)
+   -> Recall @ 10 :  92.2%  (975/1057)
+   -> Recall @ 20 :  94.9%  (1003/1057)
+   -> Recall @ 50 :  96.4%  (1019/1057)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 644 URIs | Similaridade Levenshtein média: 0.70)
+   -> Recall @  1 :  29.8%  (192/644)
+   -> Recall @  2 :  42.2%  (272/644)
+   -> Recall @  3 :  48.4%  (312/644)
+   -> Recall @  5 :  56.5%  (364/644)
+   -> Recall @ 10 :  62.4%  (402/644)
+   -> Recall @ 20 :  66.6%  (429/644)
+   -> Recall @ 50 :  73.0%  (470/644)
+
+
+🚀 ESTRATÉGIA: 4_IDX-Nomes_QRY-Nome
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1057 URIs)
+   -> Recall @  1 :  91.2%  (964/1057)
+   -> Recall @  2 :  98.5%  (1041/1057)
+   -> Recall @  3 :  99.7%  (1054/1057)
+   -> Recall @  5 : 100.0%  (1057/1057)
+   -> Recall @ 10 : 100.0%  (1057/1057)
+   -> Recall @ 20 : 100.0%  (1057/1057)
+   -> Recall @ 50 : 100.0%  (1057/1057)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 644 URIs | Similaridade Levenshtein média: 0.70)
+   -> Recall @  1 :  30.9%  (199/644)
+   -> Recall @  2 :  47.2%  (304/644)
+   -> Recall @  3 :  55.1%  (355/644)
+   -> Recall @  5 :  63.7%  (410/644)
+   -> Recall @ 10 :  71.3%  (459/644)
+   -> Recall @ 20 :  77.2%  (497/644)
+   -> Recall @ 50 :  83.5%  (538/644)
+
+
+🚀 ESTRATÉGIA: 5_Hibrido_Supremo_1_e_4
+--------------------------------------------------------------------------------
+🟩 QUANDO HOUVE EXACT MATCH DA MENÇÃO (Total: 1057 URIs)
+   -> Recall @  1 :  65.4%  (691/1057)
+   -> Recall @  2 :  94.1%  (995/1057)
+   -> Recall @  3 :  97.5%  (1031/1057)
+   -> Recall @  5 :  99.8%  (1055/1057)
+   -> Recall @ 10 : 100.0%  (1057/1057)
+   -> Recall @ 20 : 100.0%  (1057/1057)
+   -> Recall @ 50 : 100.0%  (1057/1057)
+
+🟥 QUANDO A MENÇÃO FALHOU (SÓ APROXIMOU) (Total: 644 URIs | Similaridade Levenshtein média: 0.70)
+   -> Recall @  1 :  29.8%  (192/644)
+   -> Recall @  2 :  49.5%  (319/644)
+   -> Recall @  3 :  57.6%  (371/644)
+   -> Recall @  5 :  67.7%  (436/644)
+   -> Recall @ 10 :  76.9%  (495/644)
+   -> Recall @ 20 :  82.0%  (528/644)
+   -> Recall @ 50 :  84.3%  (543/644)
+
+

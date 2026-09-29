@@ -1,0 +1,310 @@
+{
+  "metodologia": {
+    "classificacao": "Uma entidade e facil quando o melhor n-grama da pergunta esta dentro do limite de Levenshtein proporcional ao tamanho do label; caso contrario, e dificil.",
+    "acerto": "A entidade foi recuperada em alguma lista de candidatos ate o K configurado para aquela estrategia.",
+    "mencoes_llm": "Contagem de entidades_geradas na primeira etapa, por pergunta processada."
+  },
+  "resumo_por_estrategia": {
+    "01_Base_BC_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "01_Base_BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "01_Base_FC_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "01_Base_FN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "02_Hibrido_BC-BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "02_Hibrido_FC-BC_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "02_Hibrido_FC-BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "02_Hibrido_FC-FN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "02_Hibrido_FN-BC_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "02_Hibrido_FN-BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "03_Hibrido_FC-BC-BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "03_Hibrido_FC-FN-BC_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "03_Hibrido_FC-FN-BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "03_Hibrido_FN-BC-BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    },
+    "04_Hibrido_FC-FN-BC-BN_K50": {
+      "mencoes_extraidas_llm": {
+        "total": 15144,
+        "perguntas": 5979,
+        "media_por_pergunta": 2.5329
+      },
+      "entidades_do_gabarito_por_dificuldade": {
+        "facil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        },
+        "dificil": {
+          "total": 0,
+          "recuperadas_no_top_k": 0,
+          "recall_recuperacao_no_top_k": null
+        }
+      },
+      "entidades_sem_label_para_classificacao": 8534
+    }
+  },
+  "duplas_entidade_gabarito_mencao_pergunta": []
+}

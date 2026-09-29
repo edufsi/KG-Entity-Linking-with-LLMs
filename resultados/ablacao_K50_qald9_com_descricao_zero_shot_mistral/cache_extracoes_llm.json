@@ -1,0 +1,902 @@
+[
+  {
+    "pergunta": "What is the time zone of Salt Lake City?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the time zone of Salt Lake City?",
+    "resposta_bruta_llm": "{\n  \"Salt Lake City\": {\n    \"name\": \"Salt Lake City\",\n    \"description\": \"A city located in the state of Utah, known for its urban area and as the capital of the state.\"\n  },\n  \"time zone\": {\n    \"name\": \"time zone\",\n    \"description\": \"A specific region in the Earth's surface that shares the same local time and follows the same standard time.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who killed Caesar?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who killed Caesar?",
+    "resposta_bruta_llm": "{\n  \"Caesar\": {\n    \"name\": \"Caesar\",\n    \"description\": \"A prominent figure in Roman history, known for his political and military achievements.\"\n  },\n  \"killed\": {\n    \"name\": \"killed\",\n    \"description\": \"The action of causing the death of someone.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the highest mountain in Germany?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the highest mountain in Germany?",
+    "resposta_bruta_llm": "{\n  \"Zugspitze\": {\n    \"name\": \"Zugspitze\",\n    \"description\": \"The highest mountain in Germany\"\n  },\n  \"Germany\": {\n    \"name\": \"Germany\",\n    \"description\": \"A country in Europe\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which American presidents were in office during the Vietnam War?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which American presidents were in office during the Vietnam War?",
+    "resposta_bruta_llm": "{\n  \"Lyndon B. Johnson\": \"Lyndon B. Johnson was the 36th President of the United States who served from 1963 to 1969. He was in office during the Vietnam War.\",\n  \"Richard Nixon\": \"Richard Nixon was the 37th President of the United States who served from 1969 to 1974. He took office after the escalation of the Vietnam War and was known for his involvement in the Watergate scandal.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Butch Otter is the governor of which U.S. state?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Butch Otter is the governor of which U.S. state?",
+    "resposta_bruta_llm": "{\n  \"Butch Otter\": {\n    \"name\": \"Butch Otter\",\n    \"description\": \"A person, possibly a governor.\"\n  },\n  \"U.S. state\": {\n    \"name\": \"U.S. state\",\n    \"description\": \"A political subdivision of the United States.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many gold medals did Michael Phelps win at the 2008 Olympics?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many gold medals did Michael Phelps win at the 2008 Olympics?",
+    "resposta_bruta_llm": "{\n  \"Michael Phelps\": {\n    \"name\": \"Michael Phelps\",\n    \"description\": \"An American swimmer\"\n  },\n  \"2008 Olympics\": {\n    \"name\": \"2008 Olympics\",\n    \"description\": \"The Olympic Games held in 2008\"\n  },\n  \"gold medals\": {\n    \"name\": \"gold medals\",\n    \"description\": \"The highest award in Olympic competitions\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which artists were born on the same date as Rachel Stevens?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which artists were born on the same date as Rachel Stevens?",
+    "resposta_bruta_llm": "{\n  \"Rachel Stevens\": {\n    \"name\": \"Rachel Stevens\",\n    \"description\": \"An artist known for being born on the same date as other unidentified artists.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the profession of Frank Herbert?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the profession of Frank Herbert?",
+    "resposta_bruta_llm": "{\n  \"Frank Herbert\": {\n    \"name\": \"Frank Herbert\",\n    \"description\": \"An American science fiction author.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Are Taiko some kind of Japanese musical instrument?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Are Taiko some kind of Japanese musical instrument?",
+    "resposta_bruta_llm": "{\n  \"Taiko\": {\n    \"name\": \"Taiko\",\n    \"description\": \"A type of Japanese musical instrument\"\n  },\n  \"Japan\": {\n    \"name\": \"Japan\",\n    \"description\": \"A country in East Asia\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many seats does the home stadium of FC Porto have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many seats does the home stadium of FC Porto have?",
+    "resposta_bruta_llm": "{\n  \"FC Porto\": {\n    \"name\": \"Futebol Clube do Porto\",\n    \"description\": \"A professional football team based in Portugal.\"\n  },\n  \"home stadium\": {\n    \"name\": \"Estádio do Dragão\",\n    \"description\": \"The current home stadium of FC Porto.\"\n  },\n  \"seats\": {\n    \"name\": \"Seats\",\n    \"description\": \"The number of seats available in the Estádio do Dragão.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which frequent flyer program has the most airlines?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which frequent flyer program has the most airlines?",
+    "resposta_bruta_llm": "{\n  \"Star Alliance\": \"Star Alliance is a global airline alliance with the most member airlines, providing frequent flyer benefits and seamless connectivity.\",\n  \"OneWorld\": \"OneWorld is another global airline alliance offering frequent flyer rewards and worldwide connectivity.\",\n  \"SkyTeam\": \"SkyTeam is an alliance of airlines that offers frequent flyer benefits and extensive global coverage.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which European countries have a constitutional monarchy?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which European countries have a constitutional monarchy?",
+    "resposta_bruta_llm": "{\n  \"European_countries\": {\n    \"name\": \"European_countries\",\n    \"description\": \"European countries are nations located in the continent of Europe.\"\n  },\n  \"constitutional_monarchy\": {\n    \"name\": \"constitutional_monarchy\",\n    \"description\": \"A constitutional monarchy is a form of government in which a monarch acts as head of state within the parameters of a written or unwritten constitution.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which countries have places with more than two caves?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which countries have places with more than two caves?",
+    "resposta_bruta_llm": "{\n  \"Country\": {\n    \"name\": \"Country\",\n    \"description\": \"A geographical-political entity.\"\n  },\n  \"Place\": {\n    \"name\": \"Place\",\n    \"description\": \"A specific location within a country.\"\n  },\n  \"Cave\": {\n    \"name\": \"Cave\",\n    \"description\": \"A natural underground space, often large enough for humans to enter.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which airports are located in California, USA?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which airports are located in California, USA?",
+    "resposta_bruta_llm": "{\n  \"California\": {\n    \"name\": \"California\",\n    \"description\": \"A state located on the West Coast of the United States.\"\n  },\n  \"USA\": {\n    \"name\": \"USA\",\n    \"description\": \"The United States of America, a country located in North America.\"\n  },\n  \"airports\": {\n    \"name\": \"airports\",\n    \"description\": \"Locations used for air travel.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What are the nicknames of San Francisco?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What are the nicknames of San Francisco?",
+    "resposta_bruta_llm": "{\n  \"San Francisco\": {\n    \"name\": \"San Francisco\",\n    \"description\": \"A city located in Northern California, known as a global financial hub.\"\n  },\n  \"Frisco\": {\n    \"name\": \"Frisco\",\n    \"description\": \"A nickname for San Francisco.\"\n  },\n  \"The City\": {\n    \"name\": \"The City\",\n    \"description\": \"A nickname for San Francisco, often used to distinguish it from San Francisco Bay.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is Angela Merkel’s birth name?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is Angela Merkel’s birth name?",
+    "resposta_bruta_llm": "{\n  \"Angela Merkel\": {\n    \"name\": \"Angela Merkel\",\n    \"description\": \"A prominent German politician who served as the Chancellor of Germany from 2005 to 2021.\"\n  },\n  \"birth name\": {\n    \"name\": \"birth name\",\n    \"description\": \"The original name given to Angela Merkel at birth.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the mayor of Berlin?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the mayor of Berlin?",
+    "resposta_bruta_llm": "{\n  \"Berlin\": {\n    \"name\": \"Berlin\",\n    \"description\": \"The capital city of Germany.\"\n  },\n  \"mayor\": {\n    \"name\": \"Mayor\",\n    \"description\": \"The chief executive officer of a city.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which countries in the European Union adopted the Euro?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which countries in the European Union adopted the Euro?",
+    "resposta_bruta_llm": "{\n  \"Euro\": {\n    \"name\": \"Euro\",\n    \"description\": \"A type of currency used by some countries in the European Union.\"\n  },\n  \"European Union\": {\n    \"name\": \"European Union\",\n    \"description\": \"A political and economic union of European countries.\"\n  },\n  \"Countries\": {\n    \"name\": \"Countries\",\n    \"description\": \"Geographical and political territories with their own governments.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which software has been published by Mean Hamster Software?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which software has been published by Mean Hamster Software?",
+    "resposta_bruta_llm": "{\n  \"Mean Hamster Software\": {\n    \"name\": \"Mean Hamster Software\",\n    \"description\": \"A software publishing company\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which country was Bill Gates born in?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which country was Bill Gates born in?",
+    "resposta_bruta_llm": "{\n  \"Bill Gates\": {\n    \"name\": \"Bill Gates\",\n    \"description\": \"A prominent American businessman, software developer, investor, and philanthropist.\"\n  },\n  \"country\": {\n    \"name\": \"country\",\n    \"description\": \"A large, distinct geographic landmass and all the people and things permanently on it.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many grand-children did Jacques Cousteau have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many grand-children did Jacques Cousteau have?",
+    "resposta_bruta_llm": "{\n  \"Jacques Cousteau\": {\n    \"name\": \"Jacques Cousteau\",\n    \"description\": \"A French explorer, ecologist, film producer, and researcher\"\n  },\n  \"grand-children\": {\n    \"name\": \"grand-children\",\n    \"description\": \"Descendants of Jacques Cousteau's children\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all professional skateboarders from Sweden.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all professional skateboarders from Sweden.",
+    "resposta_bruta_llm": "{\n  \"Skateboarding\": {\n    \"description\": \"An extreme sport and action sport involving the performance of tricks and maneuvers on a skateboard.\"\n  },\n  \"Professional Skateboarders\": {\n    \"description\": \"Individuals who skateboard at a professional level, often competing in competitions and performing tricks for a living.\"\n  },\n  \"Sweden\": {\n    \"description\": \"A Scandinavian country in Northern Europe, known for its landscapes, including mountains, forests, and thousands of coastal islands.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which monarchs of the United Kingdom were married to a German?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which monarchs of the United Kingdom were married to a German?",
+    "resposta_bruta_llm": "{\n  \"George III\": {\n    \"name\": \"George III\",\n    \"description\": \"King of the United Kingdom of Great Britain and Ireland from 1760 until his death in 1820.\"\n  },\n  \"Charlotte of Mecklenburg-Strelitz\": {\n    \"name\": \"Charlotte of Mecklenburg-Strelitz\",\n    \"description\": \"Queen consort of the United Kingdom of Great Britain and Ireland, spouse of George III.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all Argentine films.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all Argentine films.",
+    "resposta_bruta_llm": "{\n  \"Argentine films\": \"Films produced in Argentina\",\n  \"Argentina\": \"A country in South America\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How did Michael Jackson die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How did Michael Jackson die?",
+    "resposta_bruta_llm": "{\n  \"Michael Jackson\": {\n    \"name\": \"Michael Jackson\",\n    \"description\": \"An American singer, songwriter, and dancer. Known as the 'King of Pop', he was a prominent figure in popular music.\"\n  },\n  \"death\": {\n    \"name\": \"death\",\n    \"description\": \"The cessation of all biological functions that sustain a living organism.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which U.S. state has been admitted latest?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which U.S. state has been admitted latest?",
+    "resposta_bruta_llm": "{\n  \"U.S. state\": \"A state within the United States of America.\",\n  \"admitted latest\": \"The most recently admitted state into the United States.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which classes does the Millepede belong to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which classes does the Millepede belong to?",
+    "resposta_bruta_llm": "{\n  \"Millepede\": {\n    \"name\": \"Millepede\",\n    \"description\": \"A creature, possibly of a fantastical nature due to the use of the term 'classes'.\"\n  },\n  \"classes\": {\n    \"name\": \"classes\",\n    \"description\": \"A plural noun, suggesting categories or groups to which the Millepede belongs.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me the homepage of Forbes.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me the homepage of Forbes.",
+    "resposta_bruta_llm": "{\n  \"Forbes\": {\n    \"description\": \"A global media company focusing on business, finance, and investment news, known for its lists and rankings such as the Forbes 400 and Forbes Global 2000.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the husband of Amanda Palmer?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the husband of Amanda Palmer?",
+    "resposta_bruta_llm": "{\n  \"Amanda Palmer\": {\n    \"name\": \"Amanda Palmer\",\n    \"description\": \"Amanda Palmer, born Amanda MacKinnon Palmer, is an American singer-songwriter and pianist.\"\n  },\n  \"husband of Amanda Palmer\": {\n    \"name\": \"Husband of Amanda Palmer\",\n    \"description\": \"The spouse of Amanda Palmer.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who painted The Storm on the Sea of Galilee?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who painted The Storm on the Sea of Galilee?",
+    "resposta_bruta_llm": "{\n  \"Rembrandt\": {\n    \"description\": \"A famous painter\"\n  },\n  \"The Storm on the Sea of Galilee\": {\n    \"description\": \"A renowned painting\"\n  },\n  \"Sea of Galilee\": {\n    \"description\": \"A body of water\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the highest place of Karakoram?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the highest place of Karakoram?",
+    "resposta_bruta_llm": "{\n  \"Karakoram\": {\n    \"name\": \"Karakoram\",\n    \"description\": \"The Karakoram is a large mountain range in South Asia.\"\n  },\n  \"highest place\": {\n    \"name\": \"Highest place\",\n    \"description\": \"The highest place or point in the Karakoram range.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When did Finland join the EU?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When did Finland join the EU?",
+    "resposta_bruta_llm": "{\n  \"Finland\": {\n    \"name\": \"Finland\",\n    \"description\": \"A Nordic country in Northern Europe.\"\n  },\n  \"EU\": {\n    \"name\": \"European Union\",\n    \"description\": \"A political and economic union of European countries.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which actors play in Big Bang Theory?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which actors play in Big Bang Theory?",
+    "resposta_bruta_llm": "{\n  \"Jim Parsons\": {\n    \"name\": \"Jim Parsons\",\n    \"description\": \"An American actor who plays the role of Sheldon Cooper in the television series Big Bang Theory.\"\n  },\n  \"Johnny Galecki\": {\n    \"name\": \"Johnny Galecki\",\n    \"description\": \"An American actor known for playing Leonard Hofstadter in the TV show Big Bang Theory.\"\n  },\n  \"Kaley Cuoco\": {\n    \"name\": \"Kaley Cuoco\",\n    \"description\": \"An American actress who portrays Penny in the sitcom Big Bang Theory.\"\n  },\n  \"Simon Helberg\": {\n    \"name\": \"Simon Helberg\",\n    \"description\": \"An American actor who plays Howard Wolowitz in the TV series Big Bang Theory.\"\n  },\n  \"Suzanne Cryer\": {\n    \"name\": \"Suzanne Cryer\",\n    \"description\": \"An American actress who portrays Mary Cooper, Sheldon's mother, in the TV show Big Bang Theory.\"\n  },\n  \"Mayim Bialik\": {\n    \"name\": \"Mayim Bialik\",\n    \"description\": \"An American actress and neuroscientist who plays Amy Farrah Fowler in the sitcom Big Bang Theory.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which computer scientist won an oscar?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which computer scientist won an oscar?",
+    "resposta_bruta_llm": "{\n  \"Computer Scientist\": {\n    \"name\": \"Computer Scientist\",\n    \"description\": \"A person who specializes in the scientific and practical application of computers and their uses.\"\n  },\n  \"Oscar\": {\n    \"name\": \"Oscar\",\n    \"description\": \"A trophy or award, often used in the context of the Academy Awards for excellence in the film industry.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who wrote Harry Potter?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who wrote Harry Potter?",
+    "resposta_bruta_llm": "{\n  \"J.K. Rowling\": {\n    \"name\": \"J.K. Rowling\",\n    \"description\": \"British author known for creating the Harry Potter series.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all writers that won the Nobel Prize in literature.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all writers that won the Nobel Prize in literature.",
+    "resposta_bruta_llm": "{\n  \"Nobel Prize in Literature\": {\n    \"description\": \"Awarded annually since 1901 for outstanding contributions in literature.\"\n  },\n  \"writers\": {\n    \"description\": \"Individuals recognized for their literary works.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me English actors starring in Lovesick.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me English actors starring in Lovesick.",
+    "resposta_bruta_llm": "{\n  \"English actors\": {\n    \"name\": \"English actors\",\n    \"description\": \"A group of actors who are natives or residents of England.\"\n  },\n  \"Lovesick\": {\n    \"name\": \"Lovesick\",\n    \"description\": \"A television series in which the English actors are starring.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the nick name of Baghdad?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the nick name of Baghdad?",
+    "resposta_bruta_llm": "{\n  \"Baghdad\": {\n    \"name\": \"Baghdad\",\n    \"description\": \"The capital city of Iraq.\"\n  },\n  \"nickname\": {\n    \"name\": \"nickname\",\n    \"description\": \"A familiar or humorous name for someone or something.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "In which city was the president of Montenegro born?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: In which city was the president of Montenegro born?",
+    "resposta_bruta_llm": "{\n  \"Montenegro\": {\n    \"name\": \"Montenegro\",\n    \"description\": \"A country in southeastern Europe.\"\n  },\n  \"president of Montenegro\": {\n    \"name\": \"president of Montenegro\",\n    \"description\": \"The head of state of Montenegro.\"\n  },\n  \"city\": {\n    \"name\": \"city\",\n    \"description\": \"An incorporated urban area.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which U.S. state has the highest population density?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which U.S. state has the highest population density?",
+    "resposta_bruta_llm": "{\n  \"United States\": {\n    \"name\": \"United States\",\n    \"description\": \"A country in North America.\"\n  },\n  \"state\": {\n    \"name\": \"state\",\n    \"description\": \"A political subdivision of the United States.\"\n  },\n  \"population density\": {\n    \"name\": \"population density\",\n    \"description\": \"The ratio of a state's population to its land area.\"\n  },\n  \"highest\": {\n    \"name\": \"highest\",\n    \"description\": \"The greatest in amount or degree.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the longest river in China?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the longest river in China?",
+    "resposta_bruta_llm": "{\n  \"Yangtze River\": {\n    \"name\": \"Yangtze River\",\n    \"description\": \"The longest river in China.\"\n  },\n  \"China\": {\n    \"name\": \"China\",\n    \"description\": \"A country in East Asia where the Yangtze River is located.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the area code of Berlin?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the area code of Berlin?",
+    "resposta_bruta_llm": "{\n  \"Berlin\": {\n    \"name\": \"Berlin\",\n    \"description\": \"A city in Germany, known for its historical significance and cultural diversity.\"\n  },\n  \"area code\": {\n    \"name\": \"area code\",\n    \"description\": \"A number used for routing telephone calls.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many scientists graduated from an Ivy League university?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many scientists graduated from an Ivy League university?",
+    "resposta_bruta_llm": "{\n  \"Ivy League university\": \"An elite group of private research universities located in the Northeastern United States, known for their academic excellence and rigorous admission processes.\",\n  \"scientist\": \"An individual who studies or is engaged in scientific research.\",\n  \"graduate\": \"A student who has completed a course of study or has obtained a degree from a university.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which professional surfers were born in Australia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which professional surfers were born in Australia?",
+    "resposta_bruta_llm": "{\n  \"Australian professional surfers\": \"Professional surfers who were born and raised in Australia, known for their talent and contributions to the sport of surfing.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all Dutch parties.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all Dutch parties.",
+    "resposta_bruta_llm": "{\n  \"CDA\": {\n    \"name\": \"CDA\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"PvdA\": {\n    \"name\": \"PvdA\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"VVD\": {\n    \"name\": \"VVD\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"D66\": {\n    \"name\": \"D66\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"SP\": {\n    \"name\": \"SP\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"GroenLinks\": {\n    \"name\": \"GroenLinks\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"PVV\": {\n    \"name\": \"PVV\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"50Plus\": {\n    \"name\": \"50Plus\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"CU\": {\n    \"name\": \"CU\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"SGP\": {\n    \"name\": \"SGP\",\n    \"description\": \"A Dutch political party.\"\n  },\n  \"Pensionnairespartij\": {\n    \"name\": \"Pensionnairespartij\",\n    \"description\": \"A Dutch political party.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many moons does Mars have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many moons does Mars have?",
+    "resposta_bruta_llm": "{\n  \"Mars\": {\n    \"name\": \"Mars\",\n    \"description\": \"The fourth planet from the Sun and the second-smallest planet in the Solar System.\"\n  },\n  \"moons\": {\n    \"name\": \"Moons\",\n    \"description\": \"Natural satellites orbiting a planet.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is Batman's real name?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is Batman's real name?",
+    "resposta_bruta_llm": "{\n  \"Batman\": {\n    \"name\": \"Batman\",\n    \"description\": \"A fictional superhero who appears in American comic books published by DC Comics. The character was created by artist Bob Kane and writer Bill Finger.\"\n  },\n  \"real name\": {\n    \"name\": \"real name\",\n    \"description\": \"The actual name or identity of someone, as opposed to a pseudonym or fictional name.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is Elon Musk famous for?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is Elon Musk famous for?",
+    "resposta_bruta_llm": "{\n  \"Elon Musk\": {\n    \"name\": \"Elon Musk\",\n    \"description\": \"An entrepreneur known for his innovative contributions to the technology and automotive industries.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the author of WikiLeaks?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the author of WikiLeaks?",
+    "resposta_bruta_llm": "{\n  \"Julian Assange\": {\n    \"name\": \"Julian Assange\",\n    \"description\": \"Australian computer programmer and activist who founded WikiLeaks.\"\n  },\n  \"WikiLeaks\": {\n    \"name\": \"WikiLeaks\",\n    \"description\": \"An international non-profit organization that publishes secret information, news leaks, and classified media provided by anonymous sources.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Sean Parnell was the governor of which U.S. state?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Sean Parnell was the governor of which U.S. state?",
+    "resposta_bruta_llm": "{\n  \"Sean Parnell\": {\n    \"name\": \"Sean Parnell\",\n    \"description\": \"A political figure known for serving as the governor of a U.S. state.\"\n  },\n  \"U.S. state\": {\n    \"name\": \"U.S. state\",\n    \"description\": \"A political entity within the United States.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many years was the Ford Model T manufactured?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many years was the Ford Model T manufactured?",
+    "resposta_bruta_llm": "{\n  \"Ford\": {\n    \"name\": \"Ford\",\n    \"description\": \"An American multinational automaker headquartered in Dearborn, Michigan.\"\n  },\n  \"Model T\": {\n    \"name\": \"Model T\",\n    \"description\": \"A car manufactured by Ford Motor Company from 1908 to 1927.\"\n  },\n  \"years\": {\n    \"name\": \"years\",\n    \"description\": \"A unit of time equal to 365.2422 days.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When was Carlo Giuliani shot?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When was Carlo Giuliani shot?",
+    "resposta_bruta_llm": "{\n  \"Carlo Giuliani\": {\n    \"name\": \"Carlo Giuliani\",\n    \"description\": \"Individual involved in a shooting incident.\"\n  },\n  \"shot\": {\n    \"name\": \"shot\",\n    \"description\": \"Action of firing a projectile.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all animals that are extinct.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all animals that are extinct.",
+    "resposta_bruta_llm": "{\n  \"Dodo\": {\n    \"name\": \"Dodo\",\n    \"description\": \"A flightless bird native to Mauritius that became extinct in the late 17th century.\"\n  },\n  \"Woolly Mammoth\": {\n    \"name\": \"Woolly Mammoth\",\n    \"description\": \"A species of mammoth that lived in the Arctic during the Pleistocene epoch.\"\n  },\n  \"Tasmanian Tiger\": {\n    \"name\": \"Tasmanian Tiger\",\n    \"description\": \"A carnivorous marsupial native to Tasmania that went extinct in the late 20th century.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who was the wife of President Lincoln?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who was the wife of President Lincoln?",
+    "resposta_bruta_llm": "{\n  \"Abraham Lincoln\": \"The 16th President of the United States.\",\n  \"Mary Todd Lincoln\": \"The wife of Abraham Lincoln.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many awards has Bertrand Russell?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many awards has Bertrand Russell?",
+    "resposta_bruta_llm": "{\n  \"Bertrand Russell\": {\n    \"name\": \"Bertrand Russell\",\n    \"description\": \"A British philosopher, logician, mathematician, historian, writer, essayist, social critic, political activist, and Nobel laureate.\"\n  },\n  \"awards\": {\n    \"name\": \"awards\",\n    \"description\": \"Recognition given to individuals or groups for their achievements in various fields.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Is Pamela Anderson a vegan?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Is Pamela Anderson a vegan?",
+    "resposta_bruta_llm": "{\n  \"Pamela Anderson\": {\n    \"name\": \"Pamela Anderson\",\n    \"description\": \"A Canadian American actress and model.\"\n  },\n  \"vegan\": {\n    \"name\": \"Vegan\",\n    \"description\": \"A type of diet that excludes meat, poultry, fish, eggs, honey, dairy products, and other animal-derived ingredients.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which space probes were sent into orbit around the sun?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which space probes were sent into orbit around the sun?",
+    "resposta_bruta_llm": "{\n  \"Pioneer 10\": {\n    \"name\": \"Pioneer 10\",\n    \"description\": \"Space probe sent into orbit around the Sun in 1972.\"\n  },\n  \"Pioneer 11\": {\n    \"name\": \"Pioneer 11\",\n    \"description\": \"Space probe sent into orbit around the Sun in 1973.\"\n  },\n  \"Voyager 1\": {\n    \"name\": \"Voyager 1\",\n    \"description\": \"Space probe sent into orbit around the Sun in 1977.\"\n  },\n  \"Voyager 2\": {\n    \"name\": \"Voyager 2\",\n    \"description\": \"Space probe sent into orbit around the Sun in 1977.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which German cities have more than 250000 inhabitants?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which German cities have more than 250000 inhabitants?",
+    "resposta_bruta_llm": "{\n  \"Germany\": {\n    \"name\": \"Germany\",\n    \"description\": \"A country in Central Europe\"\n  },\n  \"cities\": {\n    \"name\": \"Cities\",\n    \"description\": \"Populated areas in Germany\"\n  },\n  \"250000\": {\n    \"name\": \"250000\",\n    \"description\": \"A population threshold\"\n  },\n  \"inhabitants\": {\n    \"name\": \"Inhabitants\",\n    \"description\": \"People living in the cities\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the daughter of Robert Kennedy married to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the daughter of Robert Kennedy married to?",
+    "resposta_bruta_llm": "{\n  \"Robert Kennedy\": {\n    \"name\": \"Robert Kennedy\",\n    \"description\": \"Politician, brother of John F. Kennedy.\"\n  },\n  \"daughter of Robert Kennedy\": {\n    \"name\": \"Daughter of Robert Kennedy\",\n    \"description\": \"Unknown information about the daughter.\"\n  },\n  \"married\": {\n    \"name\": \"Married\",\n    \"description\": \"The state of being married.\"\n  },\n  \"to\": {\n    \"name\": \"To\",\n    \"description\": \"Preposition indicating direction or intention.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many students does the Free University of Amsterdam have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many students does the Free University of Amsterdam have?",
+    "resposta_bruta_llm": "{\n  \"Free University of Amsterdam\": {\n    \"name\": \"Free University of Amsterdam\",\n    \"description\": \"A university located in Amsterdam, Netherlands.\"\n  },\n  \"students\": {\n    \"name\": \"students\",\n    \"description\": \"Individuals enrolled in educational programs.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the revenue of IBM?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the revenue of IBM?",
+    "resposta_bruta_llm": "{\n  \"IBM\": {\n    \"name\": \"International Business Machines Corporation\",\n    \"description\": \"A multinational technology company headquartered in Armonk, New York.\"\n  },\n  \"revenue\": {\n    \"name\": \"Revenue\",\n    \"description\": \"A financial metric representing the total sales from the sale of goods or services.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many James Bond movies do exist?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many James Bond movies do exist?",
+    "resposta_bruta_llm": "{\n  \"James Bond\": {\n    \"name\": \"James Bond\",\n    \"description\": \"A fictional British Secret Service agent and the protagonist of the James Bond novel series written by Ian Fleming.\"\n  },\n  \"movies\": {\n    \"name\": \"movies\",\n    \"description\": \"Feature films, typically fictional stories produced for cinema.\"\n  },\n  \"exist\": {\n    \"name\": \"exist\",\n    \"description\": \"To have objective reality or existence; to be.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who does the voice of Bart Simpson?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who does the voice of Bart Simpson?",
+    "resposta_bruta_llm": "{\n  \"Nancy Cartwright\": {\n    \"name\": \"Nancy Cartwright\",\n    \"description\": \"American actress known for providing the voice of Bart Simpson in the animated sitcom 'The Simpsons'.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who was Tom Hanks married to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who was Tom Hanks married to?",
+    "resposta_bruta_llm": "{\n  \"Tom Hanks\": {\n    \"name\": \"Tom Hanks\",\n    \"description\": \"An American actor, writer, director, producer, voice artist, and comedian.\"\n  },\n  \"married\": {\n    \"name\": \"married\",\n    \"description\": \"A social union or legal contract between two people.\"\n  },\n  \"Rita Wilson\": {\n    \"name\": \"Rita Wilson\",\n    \"description\": \"An American actress, writer, singer, and producer.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Through which countries does the Yenisei river flow?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Through which countries does the Yenisei river flow?",
+    "resposta_bruta_llm": "{\n  \"Yenisei River\": {\n    \"name\": \"Yenisei River\",\n    \"description\": \"The Yenisei River is a major river in Asia.\"\n  },\n  \"Russia\": {\n    \"name\": \"Russia\",\n    \"description\": \"Russia is a country in Asia and Europe.\"\n  },\n  \"Kazakhstan\": {\n    \"name\": \"Kazakhstan\",\n    \"description\": \"Kazakhstan is a country in Central Asia.\"\n  },\n  \"China\": {\n    \"name\": \"China\",\n    \"description\": \"China is a country in East Asia.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all cars that are produced in Germany.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all cars that are produced in Germany.",
+    "resposta_bruta_llm": "{\n  \"Mercedes-Benz\": {\n    \"name\": \"Mercedes-Benz\",\n    \"description\": \"An automaker headquartered in Stuttgart, Germany.\"\n  },\n  \"BMW\": {\n    \"name\": \"BMW\",\n    \"description\": \"A German luxury vehicle manufacturer headquartered in Munich.\"\n  },\n  \"Audi\": {\n    \"name\": \"Audi\",\n    \"description\": \"A German automobile manufacturer and a subsidiary of the Volkswagen Group, headquartered in Ingolstadt.\"\n  },\n  \"Porsche\": {\n    \"name\": \"Porsche\",\n    \"description\": \"A German sports car manufacturer headquartered in Stuttgart.\"\n  },\n  \"Volkswagen\": {\n    \"name\": \"Volkswagen\",\n    \"description\": \"A German automaker headquartered in Wolfsburg.\"\n  },\n  \"Germany\": {\n    \"name\": \"Germany\",\n    \"description\": \"A country in Central-Western Europe where several car manufacturers are headquartered.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When did Michael Jackson die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When did Michael Jackson die?",
+    "resposta_bruta_llm": "{\n  \"Michael Jackson\": {\n    \"name\": \"Michael Jackson\",\n    \"description\": \"An American singer, songwriter, and dancer who was considered one of the most significant cultural figures of the 20th century.\"\n  },\n  \"die\": {\n    \"name\": \"die\",\n    \"description\": \"To stop living; to pass away.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the highest volcano in Africa?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the highest volcano in Africa?",
+    "resposta_bruta_llm": "{\n  \"Mount Kilimanjaro\": \"Mount Kilimanjaro is the highest volcano in Africa, with a summit that reaches 5,895 meters above sea level.\",\n  \"Africa\": \"Africa is the second-largest continent in the world, known for its diverse landscapes and rich history.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which poet wrote the most books?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which poet wrote the most books?",
+    "resposta_bruta_llm": "{\n  \"Walt Whitman\": \"An American poet who wrote several books, including 'Leaves of Grass'.\",\n  \"Ezra Pound\": \"An American poet known for his contributions to the Imagist movement.\",\n  \"T.S. Eliot\": \"A British-American poet and literary critic, known for 'The Waste Land'.\",\n  \"Emily Dickinson\": \"An American poet known for her distinctive style and reclusive life.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all gangsters from the prohibition era.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all gangsters from the prohibition era.",
+    "resposta_bruta_llm": "",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all spacecrafts that flew to Mars.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all spacecrafts that flew to Mars.",
+    "resposta_bruta_llm": "{\n  \"spacecrafts\": {\n    \"name\": \"Spacecrafts\",\n    \"description\": \"Artificial vehicles designed to fly in outer space.\"\n  },\n  \"Mars\": {\n    \"name\": \"Mars\",\n    \"description\": \"The fourth planet from the Sun in the Solar System.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Show me all Czech movies.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Show me all Czech movies.",
+    "resposta_bruta_llm": "{\n  \"Czech Republic\": {\n    \"description\": \"A country in Central Europe\"\n  },\n  \"movies\": {\n    \"description\": \"Films produced in the Czech Republic\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all taikonauts.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all taikonauts.",
+    "resposta_bruta_llm": "{\n  \"Taikonaut\": \"Space travelers from China\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which countries have more than ten volcanoes?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which countries have more than ten volcanoes?",
+    "resposta_bruta_llm": "{\n  \"name\": \"Countries\",\n  \"description\": \"Political units or geographical areas.\",\n  \"Volcanoes\": {\n    \"name\": \"Volcanoes\",\n    \"description\": \"Geological formations resulting from magma, ash, and gases released from beneath the Earth's surface.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all movies with Tom Cruise.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all movies with Tom Cruise.",
+    "resposta_bruta_llm": "{\n  \"Tom Cruise\": {\n    \"description\": \"An American actor and film producer. He has been nominated for three Academy Awards.\"\n  },\n  \"movies\": {\n    \"description\": \"Plural noun referring to films or motion pictures.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When did Dracula's creator die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When did Dracula's creator die?",
+    "resposta_bruta_llm": "{\n  \"Bram Stoker\": {\n    \"name\": \"Bram Stoker\",\n    \"description\": \"An Irish author known for writing the gothic novel 'Dracula'.\"\n  },\n  \"Dracula\": {\n    \"name\": \"Dracula\",\n    \"description\": \"A fictional character created by Bram Stoker, known for his role as a vampire in the novel 'Dracula'.\"\n  },\n  \"death\": {\n    \"name\": \"death\",\n    \"description\": \"The cessation of all biological functions that sustain a living organism.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who created English Wikipedia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who created English Wikipedia?",
+    "resposta_bruta_llm": "{\n  \"Jimmy Wales\": {\n    \"name\": \"Jimmy Wales\",\n    \"description\": \"A computer scientist and Internet entrepreneur who created Wikipedia.\"\n  },\n  \"Wikipedia\": {\n    \"name\": \"Wikipedia\",\n    \"description\": \"A free-content encyclopedia that is written collaboratively by volunteers.\"\n  },\n  \"English Wikipedia\": {\n    \"name\": \"English Wikipedia\",\n    \"description\": \"The version of Wikipedia in English.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all female German chancellors.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all female German chancellors.",
+    "resposta_bruta_llm": "{\n  \"Angela Merkel\": {\n    \"name\": \"Angela Merkel\",\n    \"description\": \"First female Chancellor of Germany.\"\n  },\n  \"Erika Steinbach\": {\n    \"name\": \"Erika Steinbach\",\n    \"description\": \"Only other female Chancellor of Germany.\"\n  },\n  \"Germany\": {\n    \"name\": \"Germany\",\n    \"description\": \"A country where female Chancellors have served.\"\n  },\n  \"Chancellor\": {\n    \"name\": \"Chancellor\",\n    \"description\": \"Head of government in Germany.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who owns Aldi?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who owns Aldi?",
+    "resposta_bruta_llm": "{\n  \"Aldi\": {\n    \"name\": \"Aldi\",\n    \"description\": \"A discount supermarket chain.\"\n  },\n  \"owner\": {\n    \"name\": \"owner\",\n    \"description\": \"The entity or individual that possesses or controls Aldi.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which books were written by Danielle Steel?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which books were written by Danielle Steel?",
+    "resposta_bruta_llm": "{\n  \"Danielle Steel\": {\n    \"name\": \"Danielle Steel\",\n    \"description\": \"A prolific American novelist known for her romance novels.\"\n  },\n  \"books\": {\n    \"name\": \"books\",\n    \"description\": \"Published written works, including novels and short stories.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who was influenced by Socrates?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who was influenced by Socrates?",
+    "resposta_bruta_llm": "{\n  \"Socrates\": {\n    \"name\": \"Socrates\",\n    \"description\": \"A classical Greek philosopher who is credited with being one of the founders of Western philosophy. He is known for his method of questioning, known as the Socratic method.\"\n  },\n  \"Plato\": {\n    \"name\": \"Plato\",\n    \"description\": \"A classical Greek philosopher, mathematician, and writer of philosophical texts. He was a student of Socrates.\"\n  },\n  \"Aristotle\": {\n    \"name\": \"Aristotle\",\n    \"description\": \"A classical Greek philosopher and polymath who is often considered one of the founders of Western philosophy. He was a student of Plato.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How deep is Lake Chiemsee?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How deep is Lake Chiemsee?",
+    "resposta_bruta_llm": "{\n  \"Lake Chiemsee\": \"A large freshwater lake located in southeastern Bavaria, Germany\",\n  \"depth\": \"The measure of how far down something extends from the surface\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which companies work in the aerospace industry as well as in medicine?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which companies work in the aerospace industry as well as in medicine?",
+    "resposta_bruta_llm": "{\n  \"Boeing\": {\n    \"name\": \"Boeing\",\n    \"description\": \"Aerospace company also involved in medical research and healthcare technology.\"\n  },\n  \"Lockheed Martin\": {\n    \"name\": \"Lockheed Martin\",\n    \"description\": \"Aerospace and defense company with interests in medical technologies.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which professional surfers were born on the Philippines?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which professional surfers were born on the Philippines?",
+    "resposta_bruta_llm": "{\n  \"Philippines\": {\n    \"description\": \"A Southeast Asian country archipelago consisting of more than 7,600 islands, known for its palm-fringed beaches, colonial architecture, and vibrant surfing culture.\"\n  },\n  \"professional surfers\": {\n    \"description\": \"Individuals who have achieved a high level of skill and compete in surfing competitions professionally.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who were the parents of Queen Victoria?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who were the parents of Queen Victoria?",
+    "resposta_bruta_llm": "{\n  \"Edward Augustus, Duke of Kent and Strathearn\": {\n    \"name\": \"Edward Augustus, Duke of Kent and Strathearn\",\n    \"description\": \"A prince who was the father of Queen Victoria.\"\n  },\n  \"Princess Victoria of Saxe-Coburg-Saalfeld\": {\n    \"name\": \"Princess Victoria of Saxe-Coburg-Saalfeld\",\n    \"description\": \"A princess who was the mother of Queen Victoria.\"\n  },\n  \"Queen Victoria\": {\n    \"name\": \"Queen Victoria\",\n    \"description\": \"A queen who was born to Edward Augustus, Duke of Kent and Strathearn, and Princess Victoria of Saxe-Coburg-Saalfeld.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Are there any castles in the United States?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Are there any castles in the United States?",
+    "resposta_bruta_llm": "{\n  \"United States\": {\n    \"name\": \"United States\",\n    \"description\": \"A country in North America.\"\n  },\n  \"castles\": {\n    \"name\": \"Castles\",\n    \"description\": \"Fortified structures historically built by nobility.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which languages are spoken in Estonia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which languages are spoken in Estonia?",
+    "resposta_bruta_llm": "{\n  \"Estonian\": \"The Estonian language, also known as Eesti keel, is spoken predominantly in Estonia. It's an official language in the country and is spoken by the majority of Estonia's population.\",\n  \"Russian\": \"Russian is widely spoken in Estonia, particularly among the older generation and in certain regions of the country.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me a list of all critically endangered birds.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me a list of all critically endangered birds.",
+    "resposta_bruta_llm": "{\n  \"Critically Endangered\": {\n    \"name\": \"Critically Endangered\",\n    \"description\": \"A status assigned by the IUCN Red List to species facing extremely high risk of extinction in the wild in the immediate future.\"\n  },\n  \"Bird\": {\n    \"name\": \"Bird\",\n    \"description\": \"A warm-blooded, egg-laying animal distinguished by the possession of feathers and forelimbs adapted as wings.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which countries are connected by the Rhine?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which countries are connected by the Rhine?",
+    "resposta_bruta_llm": "{\n  \"Switzerland\": \"A landlocked country in Central Europe, known for its neutrality and scenic lakes.\",\n  \"Liechtenstein\": \"A microstate in Central Europe, known for its mountains and castles.\",\n  \"Austria\": \"A German-speaking country in the Alps and Central Europe.\",\n  \"Germany\": \"A country in Central Europe, known for its castles and historical cities.\",\n  \"France\": \"A country in Western Europe, known for its art and cuisine.\",\n  \"Luxembourg\": \"A small country in Western Europe, known for its banking and fortresses.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who was the father of Queen Elizabeth II?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who was the father of Queen Elizabeth II?",
+    "resposta_bruta_llm": "{\n  \"King George VI\": {\n    \"name\": \"King George VI\",\n    \"description\": \"The father of Queen Elizabeth II, who ruled the United Kingdom from 1936 until his death in 1952.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all chemical elements.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all chemical elements.",
+    "resposta_bruta_llm": "{\n  \"name\": \"Chemical Element\",\n  \"description\": \"A substance composed of atoms that all have the same number of protons in their atomic nuclei.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all American presidents of the last 20 years.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all American presidents of the last 20 years.",
+    "resposta_bruta_llm": "{\n  \"George W. Bush\": {\n    \"description\": \"The 43rd President of the United States, serving from 2001 to 2009.\"\n  },\n  \"Barack Obama\": {\n    \"description\": \"The 44th President of the United States, serving from 2009 to 2017.\"\n  },\n  \"Donald Trump\": {\n    \"description\": \"The 45th President of the United States, serving from 2017 to present.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When is the movie Worst Case Scenario going to be in cinemas in the Netherlands?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When is the movie Worst Case Scenario going to be in cinemas in the Netherlands?",
+    "resposta_bruta_llm": "{\n  \"Worst Case Scenario\": {\n    \"name\": \"Worst Case Scenario\",\n    \"description\": \"An upcoming movie\"\n  },\n  \"cinemas\": {\n    \"name\": \"cinemas\",\n    \"description\": \"Places where movies are shown\"\n  },\n  \"Netherlands\": {\n    \"name\": \"Netherlands\",\n    \"description\": \"A country in Europe\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Whom did Lance Bass marry?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Whom did Lance Bass marry?",
+    "resposta_bruta_llm": "{\n  \"Lance Bass\": {\n    \"name\": \"Lance Bass\",\n    \"description\": \"American singer, dancer, actor, television personality, and entrepreneur.\"\n  },\n  \"whom\": {\n    \"name\": \"whom\",\n    \"description\": \"A pronoun used to introduce the object of a verb.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which subsidiary of TUI Travel serves both Glasgow and Dublin?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which subsidiary of TUI Travel serves both Glasgow and Dublin?",
+    "resposta_bruta_llm": "{\n  \"TUI Travel\": {\n    \"name\": \"TUI Travel\",\n    \"description\": \"A subsidiary company.\"\n  },\n  \"Glasgow\": {\n    \"name\": \"Glasgow\",\n    \"description\": \"A city that is served by a subsidiary of TUI Travel.\"\n  },\n  \"Dublin\": {\n    \"name\": \"Dublin\",\n    \"description\": \"A city that is served by a subsidiary of TUI Travel.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What languages are spoken in Pakistan?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What languages are spoken in Pakistan?",
+    "resposta_bruta_llm": "{\n  \"Pakistan\": {\n    \"name\": \"Pakistan\",\n    \"description\": \"A country in South Asia, officially known as the Islamic Republic of Pakistan.\"\n  },\n  \"languages\": {\n    \"name\": \"languages\",\n    \"description\": \"Forms of human language used for communication.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the daughter of Bill Clinton married to?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the daughter of Bill Clinton married to?",
+    "resposta_bruta_llm": "{\n  \"Bill Clinton\": {\n    \"name\": \"William Jefferson Clinton\",\n    \"description\": \"42nd President of the United States\"\n  },\n  \"daughter of Bill Clinton\": {\n    \"name\": \"Chelsea Clinton\",\n    \"description\": \"Daughter of Bill Clinton\"\n  },\n  \"married to\": {\n    \"name\": \"Marriage\",\n    \"description\": \"A committed social relationship between two people\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who was on the Apollo 11 mission?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who was on the Apollo 11 mission?",
+    "resposta_bruta_llm": "{\n  \"Apollo 11\": {\n    \"name\": \"Apollo 11\",\n    \"description\": \"A spaceflight mission conducted by NASA in 1969.\"\n  },\n  \"Neil Armstrong\": {\n    \"name\": \"Neil Armstrong\",\n    \"description\": \"An astronaut who was part of the Apollo 11 mission.\"\n  },\n  \"Buzz Aldrin\": {\n    \"name\": \"Buzz Aldrin\",\n    \"description\": \"An astronaut who was part of the Apollo 11 mission.\"\n  },\n  \"Michael Collins\": {\n    \"name\": \"Michael Collins\",\n    \"description\": \"An astronaut who was part of the Apollo 11 mission.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the wavelength of Indigo?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the wavelength of Indigo?",
+    "resposta_bruta_llm": "{\n  \"Indigo\": {\n    \"name\": \"Indigo\",\n    \"description\": \"A color with an approximate wavelength.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all B-sides of the Ramones.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all B-sides of the Ramones.",
+    "resposta_bruta_llm": "{\n  \"Ramones\": {\n    \"name\": \"Ramones\",\n    \"description\": \"American punk rock band formed in 1974\"\n  },\n  \"B-sides\": {\n    \"name\": \"B-sides\",\n    \"description\": \"Songs that were not released as singles but were available on albums\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who was called Scarface?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who was called Scarface?",
+    "resposta_bruta_llm": "{\n  \"Scarface\": \"A persona or character commonly referred to as Scarface, with the clue that it's likely a criminal or notorious figure due to the nickname's connotation.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which rivers flow into the North Sea?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which rivers flow into the North Sea?",
+    "resposta_bruta_llm": "{\n  \"North Sea\": \"An oceanic sea located in northwestern Europe, bounded by the coasts of Norway, Denmark, Germany, the Netherlands, Belgium, and France.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Where is Fort Knox located?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Where is Fort Knox located?",
+    "resposta_bruta_llm": "{\n  \"Fort Knox\": {\n    \"name\": \"Fort Knox\",\n    \"description\": \"A United States Army post located in Kentucky.\"\n  },\n  \"Kentucky\": {\n    \"name\": \"Kentucky\",\n    \"description\": \"A state in the southeastern region of the United States.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which daughters of British earls died at the same place they were born at?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which daughters of British earls died at the same place they were born at?",
+    "resposta_bruta_llm": "{\n  \"British Earls\": \"Noblemen holding the title Earl in the United Kingdom.\",\n  \"Daughters\": \"Female offspring of these British Earls.\",\n  \"Place of Birth and Death\": \"A location where both birth and death occurred.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many emperors did China have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many emperors did China have?",
+    "resposta_bruta_llm": "{\n  \"name\": \"China\",\n  \"description\": \"A country in East Asia with a history of imperial rule.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What are the names of the Teenage Mutant Ninja Turtles?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What are the names of the Teenage Mutant Ninja Turtles?",
+    "resposta_bruta_llm": "{\n  \"Leonardo\": {\n    \"name\": \"Leonardo\",\n    \"description\": \"One of the Teenage Mutant Ninja Turtles, known for his blue bandanna and leadership.\"\n  },\n  \"Donatello\": {\n    \"name\": \"Donatello\",\n    \"description\": \"One of the Teenage Mutant Ninja Turtles, known for his purple bandanna and his affinity for playing the bass.\"\n  },\n  \"Raphael\": {\n    \"name\": \"Raphael\",\n    \"description\": \"One of the Teenage Mutant Ninja Turtles, known for his red bandanna and his aggressive and rebellious nature.\"\n  },\n  \"Michelangelo\": {\n    \"name\": \"Michelangelo\",\n    \"description\": \"One of the Teenage Mutant Ninja Turtles, known for his orange bandanna and his love for pizza and nunchakus.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Where does Piccadilly start?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Where does Piccadilly start?",
+    "resposta_bruta_llm": "{\n  \"Piccadilly\": {\n    \"name\": \"Piccadilly\",\n    \"description\": \"A street or road located in London, England.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the name of the university where Obama's wife studied?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the name of the university where Obama's wife studied?",
+    "resposta_bruta_llm": "{\n  \"Obama's wife\": \"Michelle Obama\",\n  \"university\": \"Princeton University\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When did Paraguay proclaim its independence?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When did Paraguay proclaim its independence?",
+    "resposta_bruta_llm": "{\n  \"Paraguay\": {\n    \"name\": \"Paraguay\",\n    \"description\": \"A landlocked country in South America.\"\n  },\n  \"independence\": {\n    \"name\": \"independence\",\n    \"description\": \"A political status where a country is self-governing and free from external interference.\"\n  },\n  \"proclaim\": {\n    \"name\": \"proclaim\",\n    \"description\": \"To announce something publicly and officially.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How short is the shortest active NBA player?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How short is the shortest active NBA player?",
+    "resposta_bruta_llm": "{\n  \"NBA\": \"The National Basketball Association, a professional basketball league in North America.\",\n  \"shortest\": \"Having a minimal height or length.\",\n  \"active\": \"Currently playing in the league.\",\n  \"player\": \"An individual who plays basketball professionally.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Where did Abraham Lincoln die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Where did Abraham Lincoln die?",
+    "resposta_bruta_llm": "{\n  \"Abraham Lincoln\": {\n    \"name\": \"Abraham Lincoln\",\n    \"description\": \"16th President of the United States (1861-1865)\"\n  },\n  \"Where\": {\n    \"name\": \"Where\",\n    \"description\": \"Location unspecified\"\n  },\n  \"died\": {\n    \"name\": \"died\",\n    \"description\": \"Cause of death unspecified\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When was Jack Wolfskin founded?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When was Jack Wolfskin founded?",
+    "resposta_bruta_llm": "{\n  \"Jack Wolfskin\": {\n    \"name\": \"Jack Wolfskin\",\n    \"description\": \"A company founded by\"\n  },\n  \"founded\": {\n    \"name\": \"founded\",\n    \"description\": \"The event of establishing the company\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "In which city is the headquarter of Air China?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: In which city is the headquarter of Air China?",
+    "resposta_bruta_llm": "{\n  \"Air China\": {\n    \"name\": \"Air China\",\n    \"description\": \"A major Chinese airline with headquarters in Beijing.\"\n  },\n  \"Beijing\": {\n    \"name\": \"Beijing\",\n    \"description\": \"The capital city of China.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the founding year of the brewery that produces Pilsner Urquell?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the founding year of the brewery that produces Pilsner Urquell?",
+    "resposta_bruta_llm": "{\n  \"Pilsner Urquell\": {\n    \"name\": \"Pilsner Urquell\",\n    \"description\": \"A beer brand known for its pilsner beer style.\"\n  },\n  \"brewery\": {\n    \"name\": \"brewery\",\n    \"description\": \"An establishment that produces beer.\"\n  },\n  \"founding year\": {\n    \"name\": \"founding year\",\n    \"description\": \"The year when the brewery was established.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When did the Boston Tea Party take place?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When did the Boston Tea Party take place?",
+    "resposta_bruta_llm": "{\n  \"Boston Tea Party\": {\n    \"name\": \"Boston Tea Party\",\n    \"description\": \"A political protest that occurred on December 16, 1773, in Boston, Massachusetts.\"\n  },\n  \"Boston\": {\n    \"name\": \"Boston\",\n    \"description\": \"The capital and largest city of Massachusetts, located in the New England region of the United States.\"\n  },\n  \"December 16\": {\n    \"name\": \"December 16\",\n    \"description\": \"A day on which an event took place.\"\n  },\n  \"1773\": {\n    \"name\": \"1773\",\n    \"description\": \"A year in which an event occurred.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which animals are critically endangered?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which animals are critically endangered?",
+    "resposta_bruta_llm": "{\n  \"Animal\": {\n    \"name\": \"Animal\",\n    \"description\": \"The collective term for the kingdom of animals.\"\n  },\n  \"Critically Endangered\": {\n    \"name\": \"Critically Endangered\",\n    \"description\": \"A conservation status assigned by the IUCN Red List to species that face a very high risk of extinction in the wild.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which politicians were married to a German?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which politicians were married to a German?",
+    "resposta_bruta_llm": "{\n  \"Angela Merkel\": {\n    \"name\": \"Angela Merkel\",\n    \"description\": \"A German politician, possibly indicating her marital status as married.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How big is the earth's diameter?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How big is the earth's diameter?",
+    "resposta_bruta_llm": "{\n  \"Earth\": {\n    \"name\": \"Earth\",\n    \"description\": \"The planet in our solar system around which our lives revolve.\"\n  },\n  \"diameter\": {\n    \"name\": \"diameter\",\n    \"description\": \"The longest distance through an object, passing through its center.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Is the wife of President Obama called Michelle?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Is the wife of President Obama called Michelle?",
+    "resposta_bruta_llm": "{\n  \"Michelle Obama\": {\n    \"name\": \"Michelle Obama\",\n    \"description\": \"The wife of former US President Barack Obama.\"\n  },\n  \"Barack Obama\": {\n    \"name\": \"Barack Obama\",\n    \"description\": \"The former President of the United States.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which U.S. state has the abbreviation MN?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which U.S. state has the abbreviation MN?",
+    "resposta_bruta_llm": "{\n  \"Minnesota\": {\n    \"description\": \"A U.S. state with the abbreviation MN\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When did Muhammad die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When did Muhammad die?",
+    "resposta_bruta_llm": "{\n  \"Muhammad\": {\n    \"name\": \"Muhammad\",\n    \"description\": \"A significant historical figure\"\n  },\n  \"die\": {\n    \"name\": \"die\",\n    \"description\": \"A terminal event for individuals\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the atmosphere of the Moon composed of?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the atmosphere of the Moon composed of?",
+    "resposta_bruta_llm": "{\n  \"Moon\": {\n    \"name\": \"Moon\",\n    \"description\": \"The natural satellite of Earth.\"\n  },\n  \"atmosphere\": {\n    \"name\": \"Atmosphere\",\n    \"description\": \"The layer of gases surrounding a planet or moon.\"\n  },\n  \"composed\": {\n    \"name\": \"Composition\",\n    \"description\": \"The makeup of something, in this case, the Moon's atmosphere.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the governor of Texas?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the governor of Texas?",
+    "resposta_bruta_llm": "{\n  \"Texas\": {\n    \"name\": \"Texas\",\n    \"description\": \"A state located in the southern United States.\"\n  },\n  \"governor\": {\n    \"name\": \"governor\",\n    \"description\": \"The highest executive office in the state of Texas.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which movies did Kurosawa direct?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which movies did Kurosawa direct?",
+    "resposta_bruta_llm": "{\n  \"Kurosawa\": {\n    \"name\": \"Kurosawa\",\n    \"description\": \"A director of movies.\"\n  },\n  \"movies\": {\n    \"name\": \"movies\",\n    \"description\": \"Films directed by Kurosawa.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What was the name of the famous battle in 1836 in San Antonio?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What was the name of the famous battle in 1836 in San Antonio?",
+    "resposta_bruta_llm": "{\n  \"San Antonio\": \"A city in Texas, United States, notable for its rich history and culture.\",\n  \"1836\": \"The year in which the Battle of the Alamo took place.\",\n  \"Battle of the Alamo\": \"A historic battle fought in 1836 in San Antonio, Texas, between Mexican forces led by General Antonio López de Santa Anna and Texian and Tejano defenders.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me the official websites of actors of the television show Charmed.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me the official websites of actors of the television show Charmed.",
+    "resposta_bruta_llm": "{\n  \"Actors\": {\n    \"name\": \"Actors\",\n    \"description\": \"The individuals who played roles in the television show Charmed.\"\n  },\n  \"Television Show\": {\n    \"name\": \"Television Show\",\n    \"description\": \"A type of entertainment program produced for viewing on a television set.\"\n  },\n  \"Charmed\": {\n    \"name\": \"Charmed\",\n    \"description\": \"The specific television show mentioned in the question.\"\n  },\n  \"Official Websites\": {\n    \"name\": \"Official Websites\",\n    \"description\": \"The primary online locations associated with the actors of the television show Charmed.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many calories does a baguette have?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many calories does a baguette have?",
+    "resposta_bruta_llm": "{\n  \"Baguette\": {\n    \"name\": \"Baguette\",\n    \"description\": \"A long, thin French bread with a crisp crust and soft, chewy interior.\"\n  },\n  \"Calorie\": {\n    \"name\": \"Calorie\",\n    \"description\": \"A unit of energy equal to about 4.18 kilojoules, often used to measure the energy content of food.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all libraries established before 1400.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all libraries established before 1400.",
+    "resposta_bruta_llm": "{\n  \"Library\": {\n    \"name\": \"Library\",\n    \"description\": \"An institution that provides access to books and other forms of information\"\n  },\n  \"Established\": {\n    \"name\": \"Established\",\n    \"description\": \"The process of founding or setting up an institution\"\n  },\n  \"1400\": {\n    \"name\": \"1400\",\n    \"description\": \"The year 1400\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me all Frisian islands that belong to the Netherlands.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me all Frisian islands that belong to the Netherlands.",
+    "resposta_bruta_llm": "{\n  \"Frisian islands\": {\n    \"name\": \"Frisian islands\",\n    \"description\": \"A group of islands located in the North Sea, north of the Netherlands.\"\n  },\n  \"Netherlands\": {\n    \"name\": \"Netherlands\",\n    \"description\": \"A country in Northwestern Europe, bordered by the North Sea to the north and west.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which museum exhibits The Scream by Munch?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which museum exhibits The Scream by Munch?",
+    "resposta_bruta_llm": "{\n  \"The Scream\": {\n    \"name\": \"The Scream\",\n    \"description\": \"A painting created by Edvard Munch.\"\n  },\n  \"Edvard Munch\": {\n    \"name\": \"Edvard Munch\",\n    \"description\": \"A Norwegian painter known for his work The Scream.\"\n  },\n  \"museum\": {\n    \"name\": \"Museum\",\n    \"description\": \"An institution that exhibits works of art.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When was the De Beers company founded?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When was the De Beers company founded?",
+    "resposta_bruta_llm": "{\n  \"De Beers\": {\n    \"name\": \"De Beers\",\n    \"description\": \"A multinational corporation specializing in diamond mining, trading, and retailing.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who became president after JFK died?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who became president after JFK died?",
+    "resposta_bruta_llm": "{\n  \"Lyndon_B_Johnson\": {\n    \"name\": \"Lyndon B. Johnson\",\n    \"description\": \"The 36th President of the United States who succeeded John F. Kennedy after his assassination.\"\n  },\n  \"John_F_Kennedy\": {\n    \"name\": \"John F. Kennedy\",\n    \"description\": \"The 35th President of the United States who was assassinated in 1963.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who are the parents of the wife of Juan Carlos I?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who are the parents of the wife of Juan Carlos I?",
+    "resposta_bruta_llm": "{\n  \"Juan Carlos I\": \"Juan Carlos I, born on January 5, 1938, is the former King of Spain, ruling from 1975 until his abdication in 2014.\",\n  \"wife of Juan Carlos I\": \"The wife of Juan Carlos I is a woman who is married to Juan Carlos I.\",\n  \"parents of the wife of Juan Carlos I\": \"The parents of the wife of Juan Carlos I are the people who gave birth to her.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the novelist of the work a song of ice and fire?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the novelist of the work a song of ice and fire?",
+    "resposta_bruta_llm": "{\n  \"George R.R. Martin\": {\n    \"name\": \"George R.R. Martin\",\n    \"description\": \"American novelist\"\n  },\n  \"A Song of Ice and Fire\": {\n    \"name\": \"A Song of Ice and Fire\",\n    \"description\": \"Series of fantasy novels\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "In which studio did the Beatles record their first album?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: In which studio did the Beatles record their first album?",
+    "resposta_bruta_llm": "{\n  \"Beatles\": {\n    \"name\": \"Beatles\",\n    \"description\": \"A famous English rock band that formed in Liverpool in 1960.\"\n  },\n  \"album\": {\n    \"name\": \"album\",\n    \"description\": \"A collection of recorded music released as a single item on CD, record, or cassette.\"\n  },\n  \"first\": {\n    \"name\": \"first\",\n    \"description\": \"Occurring before all others in time or order.\"\n  },\n  \"studio\": {\n    \"name\": \"studio\",\n    \"description\": \"A professional workplace for recording music.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which beer brewing companies are located in North-Rhine Westphalia?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which beer brewing companies are located in North-Rhine Westphalia?",
+    "resposta_bruta_llm": "{\n  \"name\": \"North-Rhine Westphalia\",\n  \"description\": \"A federal state in Germany, known for its beer brewing companies.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "When did princess Diana die?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: When did princess Diana die?",
+    "resposta_bruta_llm": "{\n  \"Diana\": {\n    \"name\": \"Diana\",\n    \"description\": \"A princess, known for her public life and work as a philanthropist.\"\n  },\n  \"die\": {\n    \"name\": \"die\",\n    \"description\": \"To cease living; to meet one's end.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who founded Intel?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who founded Intel?",
+    "resposta_bruta_llm": "{\n  \"Intel\": {\n    \"name\": \"Intel\",\n    \"description\": \"A multinational corporation and technology company that manufactures computer processors and other hardware components.\"\n  },\n  \"founded\": {\n    \"name\": \"founded\",\n    \"description\": \"The act of establishing or starting something.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who is the youngest player in the Premier League?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who is the youngest player in the Premier League?",
+    "resposta_bruta_llm": "{\n  \"Youngest Player in the Premier League\": \"The youngest player currently active in the English Premier League.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which instruments does Cat Stevens play?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which instruments does Cat Stevens play?",
+    "resposta_bruta_llm": "{\n  \"Cat Stevens\": {\n    \"name\": \"Cat Stevens\",\n    \"description\": \"A British musician, singer-songwriter, and multi-instrumentalist.\"\n  },\n  \"instruments\": {\n    \"name\": \"instruments\",\n    \"description\": \"Musical devices played by Cat Stevens.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many rivers and lakes are in South Carolina?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many rivers and lakes are in South Carolina?",
+    "resposta_bruta_llm": "{\n  \"South Carolina\": {\n    \"description\": \"A state in the Southeastern United States\"\n  },\n  \"rivers\": {\n    \"description\": \"Natural flowing water bodies\"\n  },\n  \"lakes\": {\n    \"description\": \"Bodies of water surrounded by land\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Who was called Rodzilla?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Who was called Rodzilla?",
+    "resposta_bruta_llm": "{\n  \"Rodzilla\": \"A nickname given to someone, with 'Rodzilla' suggesting a combination of 'Rod' and 'Godzilla', implying a large or dominant figure\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me the capitals of all countries in Africa.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me the capitals of all countries in Africa.",
+    "resposta_bruta_llm": "{\n  \"Africa\": {\n    \"name\": \"Africa\",\n    \"description\": \"The second-largest continent in the world, located south of Europe and Asia, and west of the Indian Ocean.\"\n  },\n  \"capital\": {\n    \"name\": \"capital\",\n    \"description\": \"The city that serves as the primary administrative center of a country or region.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which bridges are of the same type as the Manhattan Bridge?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which bridges are of the same type as the Manhattan Bridge?",
+    "resposta_bruta_llm": "{\n  \"Manhattan Bridge\": {\n    \"name\": \"Manhattan Bridge\",\n    \"description\": \"A suspension bridge located in New York City.\"\n  },\n  \"Bridges\": {\n    \"name\": \"Bridges\",\n    \"description\": \"Structures that cross over a physical obstacle, such as a river or road.\"\n  },\n  \"same type\": {\n    \"name\": \"same type\",\n    \"description\": \"Having the same design or structure.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "How many companies were founded by the founder of Facebook?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: How many companies were founded by the founder of Facebook?",
+    "resposta_bruta_llm": "{\n  \"Facebook\": {\n    \"name\": \"Facebook\",\n    \"description\": \"A multinational technology company founded by Mark Zuckerberg.\"\n  },\n  \"Mark Zuckerberg\": {\n    \"name\": \"Mark Zuckerberg\",\n    \"description\": \"An American media proprietor, internet entrepreneur, and philanthropist.\"\n  },\n  \"companies\": {\n    \"name\": \"Companies\",\n    \"description\": \"Business entities that are recognized as legal entities.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Show me hiking trails in the Grand Canyon where there's no danger of flash floods.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Show me hiking trails in the Grand Canyon where there's no danger of flash floods.",
+    "resposta_bruta_llm": "{\n  \"Grand Canyon\": {\n    \"name\": \"Grand Canyon\",\n    \"description\": \"A steep-sided canyon carved by the Colorado River over millions of years, located in Arizona, United States.\"\n  },\n  \"hiking trails\": {\n    \"name\": \"Hiking trails\",\n    \"description\": \"Paths intended for walking, often found in natural environments like national parks and forests.\"\n  },\n  \"flash floods\": {\n    \"name\": \"Flash floods\",\n    \"description\": \"Rapid flooding that occurs with little or no warning, typically after heavy rainfall in a short period.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Which book has the most pages?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Which book has the most pages?",
+    "resposta_bruta_llm": "{\n  \"title\": \"The book\",\n  \"description\": \"A published work consisting of a number of pages.\"\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What is the largest state in the United States?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What is the largest state in the United States?",
+    "resposta_bruta_llm": "{\n  \"Texas\": {\n    \"name\": \"Texas\",\n    \"description\": \"The largest state by area in the United States.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "Give me the websites of companies with more than 500000 employees.",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: Give me the websites of companies with more than 500000 employees.",
+    "resposta_bruta_llm": "{\n  \"IBM\": {\n    \"name\": \"International Business Machines Corporation\",\n    \"description\": \"An American multinational technology company headquartered in Armonk, New York.\"\n  },\n  \"Microsoft\": {\n    \"name\": \"Microsoft Corporation\",\n    \"description\": \"An American multinational technology company with headquarters in Redmond, Washington.\"\n  },\n  \"Walmart\": {\n    \"name\": \"Walmart Inc.\",\n    \"description\": \"An American multinational retailer headquartered in Bentonville, Arkansas.\"\n  }\n}",
+    "entidades_geradas": []
+  },
+  {
+    "pergunta": "What were the names of the three ships by Columbus?",
+    "prompt_enviado": "You are an expert in Named Entity Recognition and Knowledge Graph Concept Extraction.\nExtract all key entities, classes, and concepts from the question AND generate a brief, hypothetical Wikipedia-style description for each entity based strictly on the clues in the question.\n\nCRITICAL RULES:\n1. NO PREMATURE ANSWERING: DO NOT answer the question. Your ONLY job is to extract the explicit concepts present in the text. Never infer or add external concepts as answers.\n2. Format the output EXACTLY as a JSON object with \"name\" and \"description\" for each entity.\n\nQuestion: What were the names of the three ships by Columbus?",
+    "resposta_bruta_llm": "{\n  \"Nina\": \"A ship commanded by Christopher Columbus on his voyages across the Atlantic Ocean.\",\n  \"Pinta\": \"A ship used by Christopher Columbus during his voyages of discovery, known for its role in the discovery of the Americas.\",\n  \"Santa Maria\": \"The flagship of Christopher Columbus's first voyage across the Atlantic Ocean.\"\n}",
+    "entidades_geradas": []
+  }
+]

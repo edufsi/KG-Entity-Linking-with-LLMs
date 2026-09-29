@@ -37,17 +37,34 @@ def main():
     
     print(f"📂 Carregando arquivo HDT ({args.hdt})... Isso pode levar um minuto para a Wikidata!")
     hdt_doc = HDTDocument(args.hdt)
-    
+
+    print("Carregou!")
     caminho_entidades = f"{args.prefix}_entities.json"
     caminho_relacoes = f"{args.prefix}_relations.json"
     
-    # Carrega as chaves (wd:Q... e wdt:P...) que nós extraímos para o nosso FAISS/BM25
+    # ==============================================================
+    # SOLUÇÃO OOM-SAFE: Extrair chaves como Texto (Streaming)
+    # ==============================================================
+    todas_extraidas = set()
+    
+    print("⏳ Lendo chaves do JSON de Entidades (Streaming de texto puro)...")
     with open(caminho_entidades, 'r', encoding='utf-8') as f:
-        todas_extraidas = set(json.load(f).keys())
+        for linha in f:
+            linha = linha.strip()
+            # O formato salvo foi: "wd:Q123": {"name"...
+            if linha.startswith('"wd:') or linha.startswith('"wdt:'):
+                chave = linha.split('"')[1]
+                todas_extraidas.add(chave)
+                
+    print("⏳ Lendo chaves do JSON de Relações (Streaming de texto puro)...")
     with open(caminho_relacoes, 'r', encoding='utf-8') as f:
-        todas_extraidas = todas_extraidas.union(set(json.load(f).keys()))
+        for linha in f:
+            linha = linha.strip()
+            if linha.startswith('"wd:') or linha.startswith('"wdt:'):
+                chave = linha.split('"')[1]
+                todas_extraidas.add(chave)
         
-    print(f"✅ {len(todas_extraidas)} URIs curtas (Q-nodes e P-nodes) carregadas dos índices JSON.")
+    print(f"✅ {len(todas_extraidas)} URIs curtas (Q-nodes e P-nodes) mantidas na RAM com sucesso.")
     
     with open(args.benchmark, 'r', encoding='utf-8') as f:
         dataset = json.load(f)
@@ -113,3 +130,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+"""
+python scripts/audit_data/audit_hdt_wikidata.py --benchmark data/raw/lcquad2-uris-test-data.json --prefix /mnt/e/data/indexes/wikidata-2019/wikidata_2019 --hdt /mnt/e/data/indexes/wikidata-2019/latest-all-19-Jun-2019.hdt --output relatorio_auditoria_wikidata.json
+"""
